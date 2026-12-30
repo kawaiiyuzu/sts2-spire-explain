@@ -1,0 +1,59 @@
+{
+  "addon_version": "0.4.0",
+  "target_spire_advisor": "1.9.0",
+  "target_game_hint": "STS2 v0.115.x",
+  "replace_on_game_patch": [
+    {
+      "file": "SpireExplainPanel/ingame_panel.json",
+      "why": "官方内部类名和字段名、Python 位置、面板外观；安装后的主配置"
+    },
+    {
+      "file": "SpireExplainPanel/engine/vocab/vocab.json",
+      "why": "卡牌/枚举名与 id"
+    },
+    {
+      "file": "SpireExplainPanel/engine/vocab/catalog.json",
+      "why": "卡牌类型、费用等静态属性"
+    },
+    {
+      "file": "SpireExplainPanel/engine/vocab/removal-ratings.json",
+      "why": "删牌评分"
+    },
+    {
+      "file": "SpireAdvisor/models/*.pt",
+      "why": "SpireNet 权重"
+    },
+    {
+      "file": "SpireExplainPanel/engine/spire_explain/data/zh_labels.json",
+      "why": "新增枚举中文名"
+    },
+    {
+      "file": "SpireExplainPanel/engine/spire_explain/data/explain_rules.json",
+      "why": "讲解阈值与声明文案"
+    },
+    {
+      "file": "SpireExplainPanel/engine/spire_explain/data/zh_cards.json",
+      "why": "卡牌和药水的中文名。补丁新增卡牌时在 cards / potions 里补一行"
+    },
+    {
+      "file": "SpireExplainPanel/engine/spire_explain/data/card_effects.json",
+      "why": "卡牌中文效果、伤害、格挡、抽牌等结构化信息，以及路线说明"
+    },
+    {
+      "file": "SpireExplainPanel/engine/spire_explain/data/zh_options.json",
+      "why": "事件、遗物、药水、商店、营地等选项的中文名称和效果"
+    },
+    {
+      "file": "SpireExplainPanel/engine/spire/",
+      "why": "独立保存的局面解析代码；官方局面格式变化时按新版更新"
+    }
+  ],
+  "do_not_hardcode_in_py": [
+    "具体卡牌名",
+    "角色名",
+    "牌面数值",
+    "MapPoint/CardType 中文名",
+    "删牌评分",
+    "中文卡名"
+  ]
+}

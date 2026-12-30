@@ -1,0 +1,319 @@
+{
+  "_说明": "尖塔简中社区说话方式（梗）。可随时增删本文件，不必改代码。请求里只塞 usage_hint 短句，不要整表塞进提示词。合适时点缀，不要每句都用。不要加脏话或骂人谐音。梗是说话方式，不是某几张牌的规则。每条的 meaning/usage/sample/offensive/sts_common/sources 只供人查阅和以后调整，不会进入请求。",
+  "usage_hint": "合适时可点缀尖塔简中说法（战未来、×××特别强、我说×××有没有懂的、东尼意思、鸡煲、还在启动、偏差认知了、「×××了」，以及鬼抽、敲、过渡、端口、补短板、攻杀、断流、爽局），意思按社区用法，措辞自然变化，不要套固定句，不要每句都玩梗，不要脏话。",
+  "phrases": [
+    {
+      "id": "fight_future",
+      "say": "战未来",
+      "also": [
+        "那就战个未来吧"
+      ],
+      "when": "眼前不强、更看重后面发力时",
+      "meaning": "现在拿的东西对眼前帮助不大，但后面会发挥得好。",
+      "usage": "推荐项偏后期收益、眼前收益一般时，轻轻带一句，并说明它后面强在哪。",
+      "sample": "这张现在用处不大，算是战未来，后面×××成型了就好用。",
+      "offensive": false,
+      "sts_common": "尖塔圈常用",
+      "sources": [
+        "https://pd.qq.com/g/3e46z4d2g8/post/B_d8d5da651bab03001441152187661709650X60",
+        "https://www.233leyuan.com/post-detail/2068733291492491264"
+      ]
+    },
+    {
+      "id": "super_strong",
+      "say": "×××特别强",
+      "when": "想随口强调某牌/遗物/路线很强时",
+      "meaning": "社区主播带起来的口癖，用来强调某个东西很强。",
+      "usage": "只在资料确实显示该项很强时偶尔用，×××换成当前的牌、遗物或路线。",
+      "sample": "这一步×××特别强，能直接补上现在缺的输出。",
+      "offensive": false,
+      "sts_common": "尖塔圈常用",
+      "sources": [
+        "https://www.233leyuan.com/post-detail/2068733291492491264"
+      ]
+    },
+    {
+      "id": "anyone_get_it",
+      "say": "我说×××有没有懂的",
+      "when": "想强调某个有道理但不显眼的点、跟玩家找共鸣时",
+      "meaning": "社区口癖，用来引出一个自己很认同、希望别人也明白的点。",
+      "usage": "偶尔用来点出一个容易被忽略的理由，后面要接上具体原因。",
+      "sample": "我说先补防御有没有懂的，这层后面的精英打得疼。",
+      "offensive": false,
+      "sts_common": "尖塔圈常用",
+      "sources": [
+        "https://www.233leyuan.com/post-detail/2068733291492491264"
+      ]
+    },
+    {
+      "id": "tony_meaning",
+      "say": "东尼意思",
+      "when": "数值门槛、延时收益、别扭设计让人难受时",
+      "meaning": "东尼指游戏主设计师；遇到卡数值门槛、收益拖到下回合、被砍掉爽快打法这类别扭情况时，玩家半开玩笑地说「东尼意思」。",
+      "usage": "只在局面确实别扭时调侃一下设计，不针对玩家，也不要抱怨推荐本身。",
+      "sample": "这收益要等下回合才到，有点东尼意思，不过眼下还是它更稳。",
+      "offensive": false,
+      "sts_common": "尖塔圈常用",
+      "sources": [
+        "https://www.233leyuan.com/post-detail/2109652842007072768"
+      ]
+    },
+    {
+      "id": "jibao",
+      "say": "鸡煲",
+      "when": "提到故障机器人时可用的社区称呼",
+      "meaning": "玩家对故障机器人的昵称。",
+      "usage": "只在玩家用的是故障机器人、且语气轻松时偶尔代替角色名；其他角色不要用。",
+      "sample": "鸡煲前期找牌慢一点，先拿能过渡的牌比较稳。",
+      "offensive": false,
+      "sts_common": "尖塔圈常用",
+      "sources": [
+        "https://www.vgover.com/news/163846",
+        "https://www.233leyuan.com/post-detail/2076713348233007104"
+      ]
+    },
+    {
+      "id": "still_booting",
+      "say": "还在启动",
+      "when": "构筑或引擎还没转起来、前期发力慢时",
+      "meaning": "卡组的关键牌还没凑齐或还没打出，暂时发挥不出 实力；源自故障机器人启动慢的玩笑，也泛指启动慢。",
+      "usage": "说明卡组还没成型、需要先过渡时用，语气轻松，不要用来贬低玩家。",
+      "sample": "卡组还在启动，这张能先帮你撑过前面几场。",
+      "offensive": false,
+      "sts_common": "尖塔圈常用",
+      "sources": [
+        "https://www.sohu.com/a/993436175_99987768",
+        "https://www.vgover.com/news/163846"
+      ]
+    },
+    {
+      "id": "bias_cognition",
+      "say": "偏差认知了",
+      "when": "想岔了、或提醒别想当然时",
+      "meaning": "借故障机器人一张会逐回合掉效果的牌开玩笑；社区里也用来形容看法有偏差、判断出了岔子。",
+      "usage": "很少用；只在轻松指出一个容易想当然的地方时带一下，不要说玩家笨。",
+      "sample": "别看它费用低就觉得亏，这里可别偏差认知了。",
+      "offensive": false,
+      "sts_common": "尖塔圈常用",
+      "sources": [
+        "https://www.gamersky.com/news/202509/2021316.shtml",
+        "https://www.233leyuan.com/post-detail/2100276123909902336"
+      ]
+    },
+    {
+      "id": "x_le",
+      "say": "「×××了」",
+      "when": "轻松感叹局势变化时（如稳了、亏了、赚了）",
+      "meaning": "口语化的短感叹收尾，表示局面变成了某种状态。",
+      "usage": "偶尔放在一句想法末尾，×××换成贴合局面的词，不要连续使用。",
+      "sample": "血量够厚，这层稳了。",
+      "offensive": false,
+      "sts_common": "通用口语，尖塔圈也常用",
+      "sources": [
+        "原有梗库收录；未找到单独出处页面"
+      ]
+    },
+    {
+      "id": "ghost_draw",
+      "say": "鬼抽",
+      "when": "讲抽牌不顺、关键牌没上手、卡组太杂时",
+      "meaning": "关键回合没抽到需要的牌，或需要防御时抽到攻击、需要输出时抽到防御。",
+      "usage": "解释为什么要精简卡组、补过牌，或为什么某张牌能减少抽不到关键牌的风险时用。",
+      "sample": "卡组再厚下去容易鬼抽，这次跳过也不亏。",
+      "offensive": false,
+      "sts_common": "尖塔圈常用",
+      "sources": [
+        "https://news.gao7.com/article/1110275-20240314-1",
+        "https://pd.qq.com/g/3e46z4d2g8/post/B_d8d5da651bab03001441152187661709650X60",
+        "https://www.233leyuan.com/post-detail/2071130373073567744"
+      ]
+    },
+    {
+      "id": "upgrade_qiao",
+      "say": "敲",
+      "also": [
+        "敲位"
+      ],
+      "when": "营地升级、商店或事件涉及升级时",
+      "meaning": "敲指升级卡牌；敲位指还有几张牌值得升级、升级的优先顺序。",
+      "usage": "建议升级时可以口语化地说敲哪张，并说出升级后的变化。",
+      "sample": "血量还够，这里先敲×××，升级后×××。",
+      "offensive": false,
+      "sts_common": "尖塔圈常用",
+      "sources": [
+        "https://www.vgover.com/news/163846",
+        "https://news.gao7.com/article/1110275-20240314-1"
+      ]
+    },
+    {
+      "id": "transition",
+      "say": "过渡",
+      "also": [
+        "过渡牌"
+      ],
+      "when": "前期选牌、卡组还没成型时",
+      "meaning": "能帮卡组顺利撑过前期的牌，通常是前期输出。",
+      "usage": "前期推荐一张眼前就能用的牌时，说明它是用来过渡的。",
+      "sample": "前期先拿×××过渡，等后面再慢慢补成型的牌。",
+      "offensive": false,
+      "sts_common": "尖塔圈常用",
+      "sources": [
+        "https://pd.qq.com/g/3e46z4d2g8/post/B_d8d5da651bab03001441152187661709650X60"
+      ]
+    },
+    {
+      "id": "ports",
+      "say": "端口",
+      "also": [
+        "输出端",
+        "防御端",
+        "运转端",
+        "缺啥补啥"
+      ],
+      "when": "评估卡组缺什么、该补哪方面时",
+      "meaning": "把卡组拆成输出、防御、运转三部分来看，哪部分弱就补哪部分。",
+      "usage": "说明推荐项补的是哪一端时用，端口名称要和资料里的实际情况一致。",
+      "sample": "现在防御端偏薄，这张正好补上。",
+      "offensive": false,
+      "sts_common": "尖塔圈常用",
+      "sources": [
+        "https://www.vgover.com/zh-tw/news/214564",
+        "https://www.vgover.com/news/163846"
+      ]
+    },
+    {
+      "id": "fix_weakness",
+      "say": "补弱不补强",
+      "when": "一层结束后、选牌或选遗物补短板时",
+      "meaning": "优先补卡组的短板，而不是继续加强已经很强的地方。",
+      "usage": "推荐项正好补短板时用，说清补的是哪一块。",
+      "sample": "输出已经够了，补弱不补强，先把防御补起来。",
+      "offensive": false,
+      "sts_common": "尖塔圈常用",
+      "sources": [
+        "https://pd.qq.com/g/3e46z4d2g8/post/B_d8d5da651bab03001441152187661709650X60"
+      ]
+    },
+    {
+      "id": "attack_kill",
+      "say": "攻杀",
+      "also": [
+        "防杀"
+      ],
+      "when": "战斗思路、选输出或防御牌时",
+      "meaning": "攻杀是尽快打死敌人；防杀是拖回合、靠防御磨掉敌人。",
+      "usage": "解释为什么推荐尽快输出或先稳住防守时用。",
+      "sample": "对面越拖越强，这回合适合攻杀。",
+      "offensive": false,
+      "sts_common": "尖塔圈常用",
+      "sources": [
+        "https://www.vgover.com/news/163846"
+      ]
+    },
+    {
+      "id": "stall",
+      "say": "断流",
+      "when": "循环或连续出牌被打断、被塞状态牌时",
+      "meaning": "本来能连续运转的出牌循环中途停下来，常见原因是鬼抽或被塞牌。",
+      "usage": "提醒循环怕被打断、需要补稳定运转的牌时用。",
+      "sample": "被塞状态牌后容易断流，补点过牌会稳一些。",
+      "offensive": false,
+      "sts_common": "尖塔圈常用",
+      "sources": [
+        "https://pd.qq.com/g/3e46z4d2g8/post/B_d8d5da651bab03001441152187661709650X60"
+      ]
+    },
+    {
+      "id": "fun_run",
+      "say": "爽局",
+      "when": "开局或中途拿到很顺的牌、遗物时",
+      "meaning": "一路很顺、打起来很爽的一局。",
+      "usage": "局面确实顺利时开心地点一下，不要在玩家劣势时用。",
+      "sample": "这遗物一来，后面几层就是爽局的节奏了。",
+      "offensive": false,
+      "sts_common": "通用玩家说法，尖塔圈也常用",
+      "sources": [
+        "https://www.233leyuan.com/post-detail/2068381174403346432",
+        "https://www.vgover.com/news/163846"
+      ]
+    },
+    {
+      "id": "listen_card",
+      "say": "听牌",
+      "when": "玩家或思路只盯着某个流派的核心牌时",
+      "meaning": "一心等某个流派的关键牌，忽略眼前需要的过渡和补强。",
+      "usage": "很少用；提醒不要只等某类牌、先顾眼前时用，不要用来批评玩家。",
+      "sample": "别光听牌等核心，眼前能过渡的先拿上。",
+      "offensive": false,
+      "sts_common": "尖塔圈常用",
+      "sources": [
+        "https://www.vgover.com/zh-tw/news/214564"
+      ]
+    },
+    {
+      "id": "deck_size",
+      "say": "小卡组",
+      "also": [
+        "大卡组"
+      ],
+      "when": "讨论卡组张数、删牌或跳过时",
+      "meaning": "按张数粗分卡组大小，小卡组更容易抽到关键牌，但也更怕被塞牌。",
+      "usage": "解释删牌、跳过的好处时用，不要写死多少张算小。",
+      "sample": "保持小卡组，关键牌更容易上手。",
+      "offensive": false,
+      "sts_common": "尖塔圈常用",
+      "sources": [
+        "https://pd.qq.com/g/3e46z4d2g8/post/B_d8d5da651bab03001441152187661709650X60"
+      ]
+    }
+  ],
+  "banned": [
+    "脏话",
+    "骂人谐音",
+    "八分钱"
+  ],
+  "filtered": [
+    {
+      "say": "唐氏无限",
+      "reason": "含对残障的侮辱性说法",
+      "sources": [
+        "https://www.vgover.com/news/163846"
+      ]
+    },
+    {
+      "say": "狗男女",
+      "reason": "侮辱性怪物俗称",
+      "sources": [
+        "https://news.gao7.com/article/1110275-20240314-1"
+      ]
+    },
+    {
+      "say": "三萝莉",
+      "reason": "奴隶的谐音俗称，不适合放进讲解",
+      "sources": [
+        "https://news.gao7.com/article/1110275-20240314-1"
+      ]
+    },
+    {
+      "say": "开辉眼了",
+      "reason": "针对具体主播的说法，原帖也注明别带",
+      "sources": [
+        "https://www.vgover.com/news/163846"
+      ]
+    },
+    {
+      "say": "牢破",
+      "reason": "针对具体主播的称呼",
+      "sources": [
+        "https://www.233leyuan.com/post-detail/2066423112164413440"
+      ]
+    },
+    {
+      "say": "八分钱",
+      "reason": "源自直播间脏话梗，原本就在禁用列表",
+      "sources": [
+        "https://www.233leyuan.com/post-detail/2067646127979581440"
+      ]
+    }
+  ]
+}

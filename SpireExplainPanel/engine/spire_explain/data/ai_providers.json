@@ -1,0 +1,149 @@
+{
+  "_说明": "可选 AI 讲解支持的厂商列表。以后新增厂商只需在 providers 里加一项，不用改代码。format 可选 openai（OpenAI 兼容接口）、anthropic（Claude 原生接口）、gemini（Google 原生接口）。model 是默认模型名，可在 ai_explain.json 里改。verified 表示接口地址是否已对照官方文档核对。",
+  "providers": {
+    "deepseek": {
+      "name": "DeepSeek",
+      "format": "openai",
+      "base_url": "https://api.deepseek.com",
+      "model": "deepseek-flash",
+      "key_env": "DEEPSEEK_API_KEY",
+      "extra_body": {
+        "thinking": {
+          "type": "disabled"
+        }
+      },
+      "verified": "接口地址和模型名已核对官方文档"
+    },
+    "openai": {
+      "name": "OpenAI",
+      "format": "openai",
+      "base_url": "https://api.openai.com/v1",
+      "model": "gpt-6-luna",
+      "key_env": "OPENAI_API_KEY",
+      "verified": "模型名来自官方模型页（GPT-6 Luna，适合大量、低成本调用）；接口地址为通用地址，未在本次打开的页面中直接看到"
+    },
+    "xai": {
+      "name": "xAI",
+      "format": "openai",
+      "base_url": "https://api.x.ai/v1",
+      "model": "grok-4.7",
+      "key_env": "XAI_API_KEY",
+      "verified": "OpenAI 兼容的 Chat Completions（/v1/chat/completions）和默认模型 grok-4.7 已对照 xAI 官方文档核实；官方文档现把 Chat Completions 标为旧版但仍可用。地址按要求使用 https://api.x.ai/v1（该地址实测存在，未带密钥访问返回 401）；当前官方文档示例写的是 https://api.grok.com/v1，如连不上可改用它"
+    },
+    "qwen": {
+      "name": "通义千问（阿里云百炼）",
+      "format": "openai",
+      "base_url": "https://dashscope.aliyuncs.com/compatible-mode/v1",
+      "model": "qwen4-max",
+      "key_env": "DASHSCOPE_API_KEY",
+      "verified": "已核对官方文档；官方也提供业务空间专属域名 https://{WorkspaceId}.cn-beijing.maas.aliyuncs.com/compatible-mode/v1，可自行替换"
+    },
+    "kimi": {
+      "name": "Kimi（月之暗面）",
+      "format": "openai",
+      "base_url": "https://api.moonshot.cn/v1",
+      "model": "kimi-k3.2-flash",
+      "key_env": "MOONSHOT_API_KEY",
+      "verified": "接口地址已核对官方文档；模型名来自官方文档页列出的模型"
+    },
+    "glm": {
+      "name": "智谱 GLM",
+      "format": "openai",
+      "base_url": "https://open.bigmodel.cn/api/paas/v4",
+      "model": "glm-5.4",
+      "key_env": "ZHIPU_API_KEY",
+      "verified": "已核对官方文档"
+    },
+    "doubao": {
+      "name": "豆包（火山方舟）",
+      "format": "openai",
+      "base_url": "https://ark.cn-beijing.volces.com/api/v3",
+      "model": "doubao-seed-2-2-turbo-261215",
+      "key_env": "ARK_API_KEY",
+      "verified": "已核对官方文档；火山方舟有时要求填接入点 ID（ep-开头），届时把 model 改成接入点 ID"
+    },
+    "siliconflow": {
+      "name": "硅基流动",
+      "format": "openai",
+      "base_url": "https://api.siliconflow.cn/v1",
+      "model": "deepseek-ai/DeepSeek-V4-Flash",
+      "key_env": "SILICONFLOW_API_KEY",
+      "verified": "已核对官方文档"
+    },
+    "minimax": {
+      "name": "MiniMax",
+      "format": "openai",
+      "base_url": "https://api.minimax.cn/v1",
+      "model": "MiniMax-M3.1-Flash",
+      "key_env": "MINIMAX_API_KEY",
+      "verified": "已核对官方文档"
+    },
+    "baichuan": {
+      "name": "百川智能",
+      "format": "openai",
+      "base_url": "https://api.baichuan-ai.com/v1",
+      "model": "Baichuan4-Turbo",
+      "key_env": "BAICHUAN_API_KEY",
+      "verified": "未核对：官方文档页本次无法读取，地址来自搜索摘要，模型名请以百川控制台为准"
+    },
+    "yi": {
+      "name": "零一万物",
+      "format": "openai",
+      "base_url": "https://api.lingyiwanwu.com/v1",
+      "model": "yi-lightning",
+      "key_env": "YI_API_KEY",
+      "verified": "接口地址和模型名见于官方文档页"
+    },
+    "stepfun": {
+      "name": "阶跃星辰",
+      "format": "openai",
+      "base_url": "https://api.stepfun.com/v1",
+      "model": "step-5",
+      "key_env": "STEPFUN_API_KEY",
+      "verified": "已核对官方文档"
+    },
+    "openrouter": {
+      "name": "OpenRouter",
+      "format": "openai",
+      "base_url": "https://openrouter.ai/api/v1",
+      "model": "deepseek/deepseek-flash",
+      "key_env": "OPENROUTER_API_KEY",
+      "verified": "接口地址已核对官方文档；模型名请在 OpenRouter 模型列表中确认"
+    },
+    "ollama": {
+      "name": "本地 Ollama",
+      "format": "openai",
+      "base_url": "http://localhost:11434/v1",
+      "model": "qwen3:8b",
+      "key_env": "",
+      "key_optional": true,
+      "verified": "接口地址已核对官方文档；模型名填你本机已下载的模型"
+    },
+    "anthropic": {
+      "name": "Anthropic Claude",
+      "format": "anthropic",
+      "base_url": "https://api.anthropic.com",
+      "model": "claude-haiku-4-5",
+      "key_env": "ANTHROPIC_API_KEY",
+      "anthropic_version": "2023-06-01",
+      "verified": "接口地址已核对官方文档；模型名是官方文档列出的别名"
+    },
+    "gemini": {
+      "name": "Google Gemini",
+      "format": "gemini",
+      "base_url": "https://generativelanguage.googleapis.com/v1beta",
+      "model": "gemini-4-neon",
+      "key_env": "GEMINI_API_KEY",
+      "verified": "接口路径已核对官方文档；域名是通用地址；模型名来自官方模型页（Neon，主打快速完成任务）"
+    },
+    "custom": {
+      "name": "其他 OpenAI 兼容接口",
+      "format": "openai",
+      "base_url": "",
+      "model": "",
+      "key_env": "",
+      "key_optional": true,
+      "verified": "自定义：在 ai_explain.json 里填写 base_url 和 model"
+    }
+  }
+}
