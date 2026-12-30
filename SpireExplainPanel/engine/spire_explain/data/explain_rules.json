@@ -1,0 +1,271 @@
+{
+  "meta": {
+    "description": "讲解文案阈值与卡组评估阈值。改数值不需要改 Python。",
+    "model_fields_used": [
+      "pwin",
+      "value",
+      "floors_pred",
+      "hp_pred",
+      "entropy_norm",
+      "actions[].row/prob/logit/delta_logit/banned",
+      "ux_guard_event/ux_guard_reason",
+      "frame: ACTIONS/CARDS/MAP_NODES/OPTIONS/SEATS/GLOBAL"
+    ],
+    "honesty": "中文句子由本层根据模型数字与局面整理，不是模型原文。"
+  },
+  "disclaimer": "说明：下面的解释是根据模型的选择、卡牌效果和当前卡组整理出来的，不是模型自己写出的句子。推荐始终以官方 SpireAdvisor 给出的结果为准。",
+  "probability": {
+    "close_gap": 0.08,
+    "confident_gap": 0.35,
+    "top_k": 5,
+    "entropy_concentrated_max": 0.25,
+    "entropy_diffuse_min": 0.75
+  },
+  "deck_assess": {
+    "weak_rating_max": 3,
+    "strong_rating_min": 4,
+    "list_limit": 5,
+    "thick_deck_min": 35,
+    "basics_ratio_or_count": {
+      "ratio": 0.333,
+      "min_count": 6
+    },
+    "min_deck_for_composition_notes": 12,
+    "comment": "官方删牌评分：越低越容易被删牌规则优先删除。strong_rating_min 以上视为保留价值较高。"
+  },
+  "paths": {
+    "comment": "相对安装根目录的候选；实际以官方 hash 匹配文件为准。",
+    "localization_candidates": [
+      "vocab/fair-localization-eng.json"
+    ],
+    "removal_ratings_candidates": [
+      "vocab/removal-ratings.json",
+      "vocab/v01131/removal-ratings.json"
+    ]
+  },
+  "situation": {
+    "hp_low_ratio": 0.4,
+    "hp_high_ratio": 0.7,
+    "comment": "血量比例低于 hp_low_ratio 记为偏低，高于 hp_high_ratio 记为比较充足。只影响讲解措辞。"
+  },
+  "situation_note": "以上是根据模型的选择、卡牌效果和当前卡组整理的解释，不是模型自己说出的理由。",
+  "roles": {
+    "damage": {
+      "name": "输出",
+      "short": "输出牌",
+      "fields": [],
+      "types": [
+        "Attack"
+      ],
+      "powers": [
+        "中毒",
+        "灾厄"
+      ],
+      "patterns": [
+        "造成[^。]*伤害",
+        "给予[^。]*中毒"
+      ],
+      "low_share": 0.3,
+      "good_share": 0.4,
+      "low": "正面输出的手段不多",
+      "strong": "直接造成伤害的牌比较多",
+      "need": "稳定的输出牌",
+      "benefit": "伤害可以更快结束战斗"
+    },
+    "block": {
+      "name": "防御",
+      "short": "格挡牌",
+      "fields": [],
+      "powers": [
+        "敏捷",
+        "覆甲"
+      ],
+      "patterns": [
+        "获得[^。]*格挡"
+      ],
+      "low_share": 0.35,
+      "good_share": 0.4,
+      "low": "能提供格挡的牌不多",
+      "strong": "能提供格挡的牌不少，挡下伤害比较稳",
+      "need": "额外的格挡牌",
+      "benefit": "格挡可以减少掉血"
+    },
+    "draw": {
+      "name": "过牌",
+      "short": "能过牌的牌",
+      "fields": [],
+      "patterns": [
+        "抽[0-9一二两三四五六七八九十X]+张",
+        "抽牌直到",
+        "抽相同数量的牌",
+        "抽你的[^。]*张牌",
+        "从(?:你的)?抽牌堆中选择[^。]*放入你的手牌",
+        "将你抽牌堆中的一张牌放入你的手牌"
+      ],
+      "low_share": 0.12,
+      "good_share": 0.2,
+      "low": "过牌手段少，抽到关键牌的机会有限",
+      "strong": "过牌手段充足，比较容易抽到需要的牌",
+      "need": "能抽牌的牌",
+      "benefit": "抽牌能让你更快找到需要的牌"
+    },
+    "energy": {
+      "name": "能量",
+      "short": "加能量的牌",
+      "fields": [],
+      "powers": [],
+      "patterns": [
+        "获得[0-9X一二两三]+点能量",
+        "获得[0-9X一二两三]+颗辉星"
+      ],
+      "low_share": 0.0,
+      "good_share": 0.15,
+      "low": "几乎没有额外获得能量的手段",
+      "strong": "有额外获得能量的手段",
+      "need": "额外能量",
+      "benefit": "多出来的能量可以用来打更多牌"
+    },
+    "debuff": {
+      "name": "削弱敌人",
+      "short": "能削弱敌人的牌",
+      "fields": [],
+      "powers": [
+        "易伤",
+        "虚弱"
+      ],
+      "patterns": [],
+      "low_share": 0.0,
+      "good_share": 0.15,
+      "low": "目前没有削弱敌人的手段",
+      "strong": "有不少能削弱敌人的牌",
+      "need": "削弱敌人的牌",
+      "benefit": "易伤能放大伤害，虚弱能降低敌人的输出"
+    },
+    "scale": {
+      "name": "持续成长",
+      "short": "能持续强化的牌",
+      "fields": [],
+      "types": [
+        "Power"
+      ],
+      "powers": [
+        "力量",
+        "集中"
+      ],
+      "patterns": [],
+      "low_share": 0.05,
+      "good_share": 0.15,
+      "low": "缺少能在整场战斗里持续发挥作用的牌",
+      "strong": "已经有几张能在战斗中持续发挥作用的牌",
+      "need": "能力牌",
+      "benefit": "这类效果能让后面的回合更强"
+    }
+  },
+  "explain_v3": {
+    "dead_types": [
+      "Curse",
+      "Status",
+      "Quest"
+    ],
+    "non_basic_focus_roles": [
+      "block",
+      "damage"
+    ],
+    "high_cost": 3,
+    "low_cost": 1,
+    "basics_high_ratio": 0.5,
+    "rating_good_min": 4,
+    "rating_weak_max": 2,
+    "thick_deck_min": 30,
+    "skip_keys": [
+      "CARD_REWARD_ALT:SKIP"
+    ],
+    "reroll_keys": [
+      "CARD_REWARD_ALT:REROLL"
+    ],
+    "max_alternatives": 3,
+    "option_effects": {
+      "REST_OPTION:HEAL": "回复生命，减少后面几场战斗的压力。",
+      "REST_OPTION:SMITH": "升级一张已有的牌，之后整局都会更强。",
+      "SHOP_ENTRY:CARD_REMOVAL": "从卡组里删掉一张牌，让剩下的牌更容易被抽到。"
+    },
+    "verb_effects": {
+      "END_TURN": "结束这个回合，剩下的手牌之后再处理。",
+      "USE_POTION": "喝掉这瓶药水，换来眼前的效果。",
+      "DISCARD_POTION": "丢掉这瓶药水，腾出药水栏。",
+      "PROCEED": "继续往下走，离开当前界面。",
+      "CONFIRM_SELECTION": "确认现在选中的牌。",
+      "CANCEL": "取消这次选择，卡组保持不变。",
+      "UNDO_END_TURN": "撤回刚才的结束回合。",
+      "CRYSTAL_CLICK": "在水晶球界面点击一个位置，查看或揭开对应内容。"
+    },
+    "few_nonbasic_max": 2,
+    "next_node_notes": {
+      "RestSite": "去营地可以回血或升级",
+      "Treasure": "可以拿到宝箱里的遗物和金币",
+      "Shop": "可以进商店花钱调整卡组"
+    },
+    "medium_deck_min": 20
+  },
+  "unremovable": {
+    "keywords": [
+      "永恒"
+    ],
+    "card_note": "{name}带{keyword}",
+    "section": "带{keyword}的牌：{details}。",
+    "only_unremovable": "目前没有其他偏弱、可以优先删除的牌。",
+    "average_lowered": "其中带{keyword}的牌拉低了平均评分：当前平均 {avg:g}，只算其余牌则是 {other:g}。",
+    "only_eternal_rated": "现在有评分的牌都带{keyword}，平均评分只反映这些牌。",
+    "offered": "评分 {rating:g}；这张牌带{keyword}",
+    "added": "这张牌带{keyword}。",
+    "panel_title": "带永恒的牌"
+  },
+  "card_select_presets": {
+    "_说明": "选牌操作的本地说明。按局面子类型取文字，可替换。不要写死卡名。",
+    "subs": {
+      "1": "这次要从一组牌里选出一张。",
+      "2": "这次要从奖励牌里选出一张。",
+      "3": "这次要从战斗牌堆里选出一张牌。",
+      "4": "这次要从手牌里选出一张牌。",
+      "5": "这次要从手牌里选出一张牌弃掉。",
+      "6": "这次要从手牌里选出一张牌升级。",
+      "7": "这次要从卡组里选出一张牌升级。",
+      "8": "这次要从卡组里选出一张牌，把它变成另一张牌。",
+      "9": "这次要从卡组里选出一张牌附魔。",
+      "10": "这次要从卡组里选出一张牌删掉。",
+      "11": "这次要从卡组里选出一张牌。",
+      "12": "这次要从给出的牌里选出一张。"
+    },
+    "fallback": "这次要选一张牌。",
+    "removal_eternal": "{name}带{keyword}，无法删除。",
+    "removal_rating": "{name}的评分是 {rating:g}，卡组平均评分是 {avg:g}。",
+    "removal_low": "它的评分比卡组平均低，删掉以后，剩下的牌平均评分会升高。",
+    "removal_high": "它的评分比卡组平均高，删掉以后，剩下的牌平均评分会降低。",
+    "removal_same": "它的评分和卡组平均差不多，删掉以后平均评分变化不大。",
+    "upgrade_note": "升级后具体变成什么样，可以看这张牌升级后的牌面。",
+    "other_prefix": "另一个选项是"
+  },
+  "score_line_presets": {
+    "take_up": "{title}评分 {rating:g}，卡组平均评分 {avg:g}，拿了之后平均评分会升高。",
+    "take_down": "{title}评分 {rating:g}，卡组平均评分 {avg:g}，拿了之后平均评分会降低。",
+    "take_same": "{title}评分 {rating:g}，卡组平均评分 {avg:g}，拿了之后平均评分基本不变。",
+    "remove_up": "{title}评分 {rating:g}，卡组平均评分 {avg:g}，删掉它以后平均评分会升高。",
+    "remove_down": "{title}评分 {rating:g}，卡组平均评分 {avg:g}，删掉它以后平均评分会降低。",
+    "remove_same": "{title}评分 {rating:g}，卡组平均评分 {avg:g}，删掉它以后平均评分基本不变。",
+    "remove_eternal": "{title}：评分 {rating:g}；这张牌带{keyword}，无法删除。",
+    "select": "{title}评分 {rating:g}，卡组平均评分 {avg:g}。",
+    "plain": "{title}评分 {rating:g}。",
+    "missing": "{title}暂时还没有评分。"
+  },
+  "deck_summary": {
+    "_说明": "本地卡组评估的小标题和句子。结合卡牌评分。平实说明，不带人格语气。",
+    "overview_title": "整体情况",
+    "strength_title": "优势方面",
+    "weakness_title": "不足之处",
+    "next_title": "后续补充",
+    "overview": "当前卡组共 {total} 张，其中已升级 {upgraded} 张{rating}。",
+    "overview_rating": "，平均评分 {avg:g}",
+    "overview_basics": "基础牌有 {basics} 张。",
+    "next_rating": "之后优先考虑评分高于当前平均 {avg:g} 的牌。"
+  }
+}

@@ -1,0 +1,385 @@
+{
+  "text": {
+    "recommendation": "{action}",
+    "no_recommendation": "这步暂时还没读到推荐",
+    "why": "为什么这样选",
+    "strength": "优势方面",
+    "weakness": "不足之处",
+    "next": "后续补充",
+    "deck_title": "当前卡组（{total} 张）",
+    "unknown": "暂时无法读取卡组数据。",
+    "model_data": "模型数据基本就定在这一步了（大约 {prob}）。",
+    "model_data_second": "模型数据更看好它，大概有 {prob} 的把握；旁边还有{second}（大约 {second_prob}）。",
+    "disclaimer": "推荐来自模型数据，这里只解释为什么。",
+    "alternative": "另一边的话，{option}",
+    "pwin": "按现在的局面，模型估计这局大约还有 {pwin} 的通关机会。",
+    "deck_context": "卡组大概 {total} 张，强弱看旁边的卡组评估。",
+    "tab_explain": "思路讲解",
+    "tab_deck": "卡组评估",
+    "hidden_hint": "面板已隐藏，按 {key} 再显示",
+    "overview": "整体情况"
+  },
+  "limits": {
+    "max_reasons": 6,
+    "min_reasons": 3,
+    "reason_chars": 120,
+    "deck_chars": 280
+  },
+  "selection": {
+    "exclude": [
+      "^模型数据：",
+      "^以上是根据",
+      "^模型给这个选项"
+    ],
+    "drop": [],
+    "groups": [
+      {
+        "patterns": [
+          "^没拿的"
+        ],
+        "max": 2
+      }
+    ],
+    "secondary": [
+      "^走这一步之后",
+      "^跳过可以让",
+      "^跳过会让",
+      "^另一条路"
+    ],
+    "replacements": [
+      [
+        "^放进你现在的卡组：",
+        ""
+      ],
+      [
+        "^结合你现在的情况：",
+        ""
+      ],
+      [
+        "，具体数值可以看上面的牌面效果",
+        ""
+      ],
+      [
+        "从卡组对照看，",
+        ""
+      ],
+      [
+        "^推荐前往",
+        "走"
+      ],
+      [
+        "^推荐拿",
+        "拿"
+      ],
+      [
+        "^推荐(?!的是)",
+        ""
+      ],
+      [
+        "^没选的",
+        "另一个选项是"
+      ]
+    ],
+    "prefer_secondary": [
+      "^另一条路"
+    ]
+  },
+  "deck_prefixes": {
+    "overview": "整体情况：",
+    "strength": "优势方面：",
+    "weakness": "不足之处：",
+    "next": "后续补充："
+  },
+  "ui": {
+    "title": "AI 思路讲解",
+    "collapse": "收起",
+    "expand": "思路讲解",
+    "waiting": "等待 AI 给出推荐…",
+    "font": "res://themes/fonts/zhs/source_han_serif_sc_medium_shared.tres",
+    "system_fonts": [
+      "Microsoft YaHei",
+      "微软雅黑",
+      "Noto Sans CJK SC",
+      "SimHei"
+    ],
+    "reference_width": 1920,
+    "reference_height": 1080,
+    "width": 480,
+    "left": 24,
+    "top": 112,
+    "max_height": 720,
+    "font_size": 20,
+    "heading_size": 22,
+    "recommend_size": 32,
+    "footer_size": 17,
+    "layer": 89,
+    "poll_seconds": 0.25,
+    "start_collapsed": false,
+    "colors": {
+      "background": "#0e1116dc",
+      "accent": "#dcb965",
+      "text": "#f5eddc",
+      "good": "#78d685",
+      "bad": "#ff6b6b",
+      "muted": "#c8c3b8",
+      "recommend": "#ffe7a3",
+      "next": "#9ed4df",
+      "tab_on": "#dcb965",
+      "tab_off": "#6f6a60"
+    },
+    "deck_label_width": 86,
+    "drag_hint": "按住面板可拖动 · 拖边缘缩放",
+    "title_size": 26,
+    "hand_reserved": 272,
+    "tab_explain": "思路讲解",
+    "tab_deck": "卡组评估",
+    "resize_hint": "拖边缘或角落缩放",
+    "toggle_key": "F1",
+    "toggle_key_code": 4194305,
+    "start_tab": "explain",
+    "keep_visible_ms": 2500,
+    "min_width": 320,
+    "max_width": 1200,
+    "min_height": 180,
+    "height": 420,
+    "corner_radius": 10,
+    "border_width": 2,
+    "content_margin": 14,
+    "layout_file": "panel_layout.json",
+    "font_follow_min": 0.7,
+    "font_follow_max": 1.6,
+    "font_px_min": 12,
+    "font_px_max": 42,
+    "combat_api_button": "局内怎么打",
+    "combat_api_hint": "只对当前这一步调用 API，不会一直自动调用",
+    "chat_placeholder": "跟讲解说点什么…（回车发送）",
+    "chat_send": "发送",
+    "chat_waiting": "正在回复…",
+    "token_fallback": "本局 token：合计 0（输入 0 / 输出 0）",
+    "deck_api_button": "用 API 分析卡组",
+    "deck_api_title": "接口分析",
+    "tone_options": [
+      {
+        "id": "default",
+        "name": "默认"
+      },
+      {
+        "id": "cute",
+        "name": "可爱"
+      },
+      {
+        "id": "calm",
+        "name": "沉稳"
+      },
+      {
+        "id": "tsundere",
+        "name": "毒舌"
+      },
+      {
+        "id": "gentle",
+        "name": "温柔"
+      },
+      {
+        "id": "hotblood",
+        "name": "热血"
+      },
+      {
+        "id": "ojou",
+        "name": "傲娇"
+      },
+      {
+        "id": "analyst",
+        "name": "冷静分析"
+      },
+      {
+        "id": "humor",
+        "name": "幽默"
+      }
+    ],
+    "yellow_text_size": 26,
+    "yellow_font_px_min": 22,
+    "yellow_font_px_max": 56,
+    "preset_show": "展开讲解",
+    "preset_hide": "收起讲解",
+    "font_choice": "default",
+    "_说明_font_choice": "讲解面板字体。default 为现在的游戏自带字体（思源宋体）。可选：yahei 微软雅黑、dengxian 等线、hei 黑体、song 宋体、kai 楷体、fangsong 仿宋、noto_sans Noto Sans SC、noto_serif Noto Serif SC。也可以直接写系统里已安装的字体名。改完重启游戏生效。",
+    "font_choices": {
+      "default": {
+        "name": "默认（游戏自带思源宋体）",
+        "kind": "game"
+      },
+      "yahei": {
+        "name": "微软雅黑",
+        "kind": "system",
+        "names": [
+          "Microsoft YaHei",
+          "微软雅黑"
+        ]
+      },
+      "dengxian": {
+        "name": "等线",
+        "kind": "system",
+        "names": [
+          "DengXian",
+          "等线"
+        ]
+      },
+      "hei": {
+        "name": "黑体",
+        "kind": "system",
+        "names": [
+          "SimHei",
+          "黑体"
+        ]
+      },
+      "song": {
+        "name": "宋体",
+        "kind": "system",
+        "names": [
+          "SimSun",
+          "宋体"
+        ]
+      },
+      "kai": {
+        "name": "楷体",
+        "kind": "system",
+        "names": [
+          "KaiTi",
+          "楷体"
+        ]
+      },
+      "fangsong": {
+        "name": "仿宋",
+        "kind": "system",
+        "names": [
+          "FangSong",
+          "仿宋"
+        ]
+      },
+      "noto_sans": {
+        "name": "Noto Sans SC",
+        "kind": "system",
+        "names": [
+          "Noto Sans SC"
+        ]
+      },
+      "noto_serif": {
+        "name": "Noto Serif SC",
+        "kind": "system",
+        "names": [
+          "Noto Serif SC"
+        ]
+      }
+    },
+    "yellow_color": "default",
+    "_说明_yellow_color": "黄框颜色。default 为现在的黄色。可选：gold 金黄、orange 橙色、green 绿色、cyan 青色、blue 蓝色、purple 紫色、pink 粉色、white 浅白。也可以直接写颜色代码，例如 #7ec8ff。只改黄框和黄框里的字，不影响面板其他颜色。改完重启游戏生效。",
+    "yellow_colors": {
+      "default": {
+        "name": "默认黄",
+        "accent": "#dcb965",
+        "text": "#ffe7a3"
+      },
+      "gold": {
+        "name": "金黄",
+        "accent": "#f0c040",
+        "text": "#fff1b8"
+      },
+      "orange": {
+        "name": "橙色",
+        "accent": "#f0a050",
+        "text": "#ffd9b0"
+      },
+      "green": {
+        "name": "绿色",
+        "accent": "#78d685",
+        "text": "#c8f5cf"
+      },
+      "cyan": {
+        "name": "青色",
+        "accent": "#5fc9d6",
+        "text": "#c4f1f6"
+      },
+      "blue": {
+        "name": "蓝色",
+        "accent": "#6aa8f0",
+        "text": "#cfe3ff"
+      },
+      "purple": {
+        "name": "紫色",
+        "accent": "#b48cf0",
+        "text": "#e6d8ff"
+      },
+      "pink": {
+        "name": "粉色",
+        "accent": "#f08cb4",
+        "text": "#ffd6e6"
+      },
+      "white": {
+        "name": "浅白",
+        "accent": "#e8e2d4",
+        "text": "#ffffff"
+      }
+    },
+    "coop_api_button": "让 API 分析",
+    "coop_api_waiting": "正在用接口分析联机局面…",
+    "coop_api_title": "接口分析",
+    "coop_api_failed": "这次没有完成接口分析，下面仍是本地预设判断。",
+    "coop_api_hint": "联机时默认显示本地预设。点「让 API 分析」才会调用接口。",
+    "coop_page_advice": "建议",
+    "coop_waiting": "正在读取队友的卡组…"
+  },
+  "source": {
+    "advisor_assembly": "SpireAdvisor",
+    "entry_type": "SpireAdvisor.Entry",
+    "loop_field": "Loop",
+    "reply_field": "_reply",
+    "serial_field": "_serial",
+    "shown_serial_field": "_shownSerial",
+    "state_field": "_shownState",
+    "hud_field": "_hud",
+    "hidden_states": [
+      "NoRun",
+      "Multiplayer"
+    ],
+    "font_type": "SpireAdvisor.Ui.Hud",
+    "font_field": "BodyFont",
+    "hud_panel_field": "_panel",
+    "client_type": "SpireAdvisor.Net.AdvisorClient",
+    "request_type": "SpireAdvisor.Net.Request",
+    "post_method": "Post",
+    "request_frame_field": "Frame",
+    "request_serial_field": "Serial",
+    "harmony_assembly": "0Harmony",
+    "harmony_type": "HarmonyLib.Harmony",
+    "harmony_method_type": "HarmonyLib.HarmonyMethod",
+    "harmony_patch_method": "Patch"
+  },
+  "worker": {
+    "python": "",
+    "python_candidates": [
+      "{mod}/runtime/python.exe",
+      "{advisor_venv}/Scripts/python.exe",
+      "{advisor_home}/py311/python.exe"
+    ],
+    "script": "engine/worker.py",
+    "timeout_ms": 30000,
+    "vocab_dirs": [
+      "vocab",
+      "vocab/v01131"
+    ],
+    "request_fields": {
+      "id": "id",
+      "frame": "frame",
+      "reply": "reply"
+    },
+    "error_title": "暂时无法生成讲解",
+    "error_heading": "原因",
+    "error_intro": "模型数据的推荐不受影响。",
+    "error_footer": "详细配置位于 mods/SpireExplainPanel/ingame_panel.json。",
+    "incompatible": "官方 SpireAdvisor 的内部字段已变化，需要更新讲解模组的适配配置。",
+    "missing_frame": "没有读取到这次推荐对应的局面，进入下一步后会自动重试。",
+    "no_python": "没有找到可用的 Python（需要 numpy）。请先正常启动一次官方 SpireAdvisor，准备好 Python 环境。",
+    "timeout": "讲解程序响应超时。",
+    "exited": "讲解程序已退出。"
+  }
+}
