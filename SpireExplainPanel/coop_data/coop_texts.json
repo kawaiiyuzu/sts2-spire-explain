@@ -111,7 +111,7 @@
     ],
     "advice_mate_picky": [
       "{who}的基础牌还多，接下来的牌更要挑着拿。",
-      "{who}的卡组还没成型，选牌宁缺毋滥。"
+      "{who}的卡组还没成型，选牌要挑着拿，不合适的可以跳过。"
     ],
     "advice_none_self": [
       "按卡组现有方向继续选强牌就好。",
@@ -172,7 +172,7 @@
     "cross_payoff": "，尤其是{cards}",
     "none": [
       "目前还没有联机专属牌或跨人的状态联动，看到联机专属牌可以留意。",
-      "队伍之间暂时没有直接配合的牌，各打各的也行，但联机牌会更强。"
+      "队伍之间暂时没有直接配合的牌。现在各打各的也可以，拿到联机专属牌后配合会更好。"
     ]
   },
   "advice": {
@@ -219,11 +219,50 @@
     "rest_other": "还可以选择：{options}",
     "event_line": "{option}：{notes}",
     "event_no_note": "按选项说明决定即可",
-    "event_hint": "事件选项只按文字提示利弊，具体选哪个还要看当时的生命和卡组。"
+    "event_hint": "事件选项只按文字提示利弊，具体选哪个还要看当时的生命和卡组。",
+    "title_map": "路线选择",
+    "map_line": "可选：{room} ×{n}",
+    "map_none": "地图开着，但暂时没读到可走的点。",
+    "map_best": "更建议走「{room}」。{reason}",
+    "map_why_rest": "血线偏低，优先回血或锻造更稳。",
+    "map_why_unknown": "问号房信息收益高，值得先探。",
+    "map_why_elite": "血量还行时精英奖励更肥。",
+    "map_why_shop": "金币够用，商店能补关键牌或遗物。",
+    "map_why_treasure": "宝箱直接给遗物，性价比通常不错。",
+    "map_why_default": "按当前可选点里更常见、更稳的路线走。",
+    "title_treasure": "宝箱遗物",
+    "treasure_chest": "建议先开箱子，再看遗物选项。",
+    "treasure_line": "{name}：{note}",
+    "treasure_no_note": "资料里没有单独说明。",
+    "treasure_best": "更建议拿「{name}」。",
+    "title_bundle": "卡包选择",
+    "bundle_none": "这里没有可选的卡包。",
+    "bundle_line": "卡包 {n}（{id}）",
+    "bundle_best": "更建议选卡包 {n}；具体牌面以游戏内预览为准。",
+    "bundle_skip": "如果都能跳过且牌面都不合适，可以考虑跳过。",
+    "title_crystal": "水晶球",
+    "crystal_hint": "还有占卜次数时，优先点还没翻开、看起来收益更高的格；次数用完再离开。",
+    "title_reward": "战后奖励",
+    "reward_gold": "金币 +{n}",
+    "reward_potion": "药水：{name}",
+    "reward_relic": "遗物：{name}",
+    "reward_card": "选牌奖励（点开后会再给具体牌）",
+    "reward_hint": "先领完想要的奖励；选牌点进去后会有单独的选牌建议。",
+    "title_transform": "变化选牌",
+    "title_enchant": "附魔选牌",
+    "title_remove": "移除选牌",
+    "title_choose_card": "选一张牌",
+    "title_card_select": "选牌",
+    "card_select_none": "这里没有可选的牌。",
+    "card_select_pick_remove": "更建议移除「{name}」（评分偏低或更拖后腿的那张）。",
+    "card_select_pick_transform": "更建议变化「{name}」（优先处理评分偏低的牌）。",
+    "card_select_pick_enchant": "更建议附魔「{name}」（优先强化高价值牌）。",
+    "card_select_pick": "更建议选择「{name}」。",
+    "card_select_skip": "如果可以跳过且没有合适的牌，可以考虑跳过。"
   },
   "status_comment": {
     "vulnerable_none": [
-      "输出放大不起来，后面选牌要优先补。",
+      "输出不容易被放大，后面选牌要优先补易伤。",
       "打精英和首领会比较吃力。"
     ],
     "vulnerable_low": [
@@ -243,7 +282,7 @@
       "敌人的攻击得硬吃，格挡压力大。"
     ],
     "weak_low": [
-      "偶尔能压一下敌人的伤害。",
+      "偶尔能降低一点敌人的伤害。",
       "数量偏少，承伤会多一些。"
     ],
     "weak_mid": [
@@ -255,11 +294,11 @@
       "敌人的伤害基本都能压下来。"
     ],
     "strength_down_none": [
-      "没有直接压敌人力量的手段，遇到多段攻击要多留格挡。",
-      ""
+      "没有能直接降低敌人力量的手段，遇到多段攻击时要多留格挡。",
+      "缺少降低敌人力量的牌，敌人蓄力时会更难应付。"
     ],
     "strength_down_low": [
-      "关键回合能压一下敌人的伤害。",
+      "关键回合能降低一点敌人的伤害。",
       "能应付一两次大招。"
     ],
     "strength_down_mid": [
@@ -268,13 +307,13 @@
     ],
     "strength_down_good": [
       "很充足，敌人的大招也能压下来。",
-      "压力量的手段很多，承伤压力小。"
+      "降低敌人力量的手段很多，承伤压力小。"
     ]
   },
   "advice_team": {
     "title": "团队建议补充",
     "status_vulnerable": [
-      "能施加易伤的牌：{count_text}，输出放大不起来。",
+      "能施加易伤的牌：{count_text}，输出不容易被放大。",
       "挂易伤的牌：{count_text}，打首领会偏慢。"
     ],
     "status_weak": [
