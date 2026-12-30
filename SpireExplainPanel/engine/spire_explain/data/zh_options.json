@@ -1,0 +1,7368 @@
+{
+  "meta": {
+    "description": "事件、遗物、药水、商店、营地等选项的中文名称和效果。游戏更新后可替换。",
+    "source": "游戏 v0.115.0 简体中文文本（经 Spire Codex 提取）",
+    "game_version": "v0.115.0",
+    "license": "Spire Codex：PolyForm Noncommercial License 1.0.0，https://polyformproject.org/licenses/noncommercial/1.0.0 。Required Notice: Copyright © 2025-present Peter Lord and Spire Codex contributors."
+  },
+  "relic": {
+    "KALEIDOSCOPE": {
+      "name": "万花筒",
+      "text": "拾起时，获得2次来自其他角色的卡牌奖励。",
+      "rarity": "先古遗物"
+    },
+    "TRI_BOOMERANG": {
+      "name": "三刃回旋镖",
+      "text": "从你的牌组中选择3张攻击牌。为这些牌附魔：本能。",
+      "rarity": "先古遗物"
+    },
+    "RINGING_TRIANGLE": {
+      "name": "三角铃鼓",
+      "text": "在每场战斗的第一回合保留你的手牌。",
+      "rarity": "商店遗物"
+    },
+    "UNCEASING_TOP": {
+      "name": "不休陀螺",
+      "text": "在你的回合，当你没有手牌时，抽一张牌。",
+      "rarity": "稀有遗物"
+    },
+    "UNSETTLING_LAMP": {
+      "name": "不安油灯",
+      "text": "你在每场战斗中第一次打出能给予敌人负面状态的牌时，将其效果翻倍。",
+      "rarity": "稀有遗物"
+    },
+    "UNDYING_SIGIL": {
+      "name": "不死符文",
+      "text": "当敌人的灾厄层数大于等于其生命值时，它造成的伤害降低50%。",
+      "rarity": "商店遗物"
+    },
+    "BOOKMARK": {
+      "name": "书签",
+      "text": "每回合结束时，随机一张被保留的牌在被打出前的耗能减少1。",
+      "rarity": "稀有遗物"
+    },
+    "BOOK_OF_FIVE_RINGS": {
+      "name": "五轮书",
+      "text": "你每将5张牌加入你的牌组时，回复20点生命。",
+      "rarity": "普通遗物"
+    },
+    "GLITTER": {
+      "name": "亮片",
+      "text": "为之后的所有卡牌奖励附魔：华彩。",
+      "rarity": "先古遗物"
+    },
+    "MEMBERSHIP_CARD": {
+      "name": "会员卡",
+      "text": "所有商品打折50%！",
+      "rarity": "商店遗物"
+    },
+    "WHISPERING_EARRING": {
+      "name": "低语耳环",
+      "text": "在每个回合开始时，获得1点能量。瓦库将接管你的第一回合。",
+      "rarity": "先古遗物"
+    },
+    "EMBER_TEA": {
+      "name": "余烬茶",
+      "text": "在接下来的5场战斗开始时，获得2点力量。",
+      "rarity": "事件遗物"
+    },
+    "JUZU_BRACELET": {
+      "name": "佛珠手链",
+      "text": "你在?房间中不会再遭遇常规战斗。",
+      "rarity": "普通遗物"
+    },
+    "PAELS_TEARS": {
+      "name": "佩尔之泪",
+      "text": "如果你在拥有未花费的1点能量情况下结束回合，则下个回合额外获得2点能量。",
+      "rarity": "先古遗物"
+    },
+    "PAELS_CLAW": {
+      "name": "佩尔之爪",
+      "text": "拾起时，为所有的“防御”附魔：黏糊。",
+      "rarity": "先古遗物"
+    },
+    "PAELS_TOOTH": {
+      "name": "佩尔之牙",
+      "text": "拾起时，从你的牌组中选择5张牌移除。在每场战斗结束时，将其中随机1张牌升级然后返还。",
+      "rarity": "先古遗物"
+    },
+    "PAELS_EYE": {
+      "name": "佩尔之眼",
+      "text": "你在每场战斗中第一次没有打出任何牌就结束回合时，消耗所有手牌然后进行一个额外回合。",
+      "rarity": "先古遗物"
+    },
+    "PAELS_WING": {
+      "name": "佩尔之翼",
+      "text": "你可以将你的卡牌奖励献祭给佩尔。每献祭2次，就能获得一件遗物。",
+      "rarity": "先古遗物"
+    },
+    "PAELS_FLESH": {
+      "name": "佩尔之肉",
+      "text": "从你的第3回合开始，在回合开始时额外获得1点能量。",
+      "rarity": "先古遗物"
+    },
+    "PAELS_BLOOD": {
+      "name": "佩尔之血",
+      "text": "在你的回合开始时，额外抽1张牌",
+      "rarity": "先古遗物"
+    },
+    "PAELS_HORN": {
+      "name": "佩尔之角",
+      "text": "拾起时，将2张放松加入你的牌组。",
+      "rarity": "先古遗物"
+    },
+    "PAELS_GROWTH": {
+      "name": "佩尔的增生组织",
+      "text": "拾起时，从牌组中选择一张牌，为其附魔：克隆。",
+      "rarity": "先古遗物"
+    },
+    "PAELS_LEGION": {
+      "name": "佩尔的士兵",
+      "text": "将你从一张卡牌中获得的格挡翻倍，然后此遗物会休眠2回合。",
+      "rarity": "先古遗物"
+    },
+    "BOOK_REPAIR_KNIFE": {
+      "name": "修书小刀",
+      "text": "每当有一名不是“爪牙”的敌人死于灾厄时，回复3点生命。",
+      "rarity": "罕见遗物"
+    },
+    "EXERCISE_MAT": {
+      "name": "健身垫",
+      "text": "每场战斗开始时，拥有6点拉伸。",
+      "rarity": "普通遗物"
+    },
+    "SYMBIOTIC_VIRUS": {
+      "name": "共生病毒",
+      "text": "在每场战斗开始时，生成1个黑暗充能球。",
+      "rarity": "罕见遗物"
+    },
+    "ICE_CREAM": {
+      "name": "冰淇淋",
+      "text": "多余的能量可以留到下一回合。",
+      "rarity": "稀有遗物"
+    },
+    "FROZEN_EGG": {
+      "name": "冻结之蛋",
+      "text": "每当你获得能力牌时，将其升级。",
+      "rarity": "稀有遗物"
+    },
+    "BAG_OF_PREPARATION": {
+      "name": "准备背包",
+      "text": "在每场战斗开始时，额外抽2张牌。",
+      "rarity": "普通遗物"
+    },
+    "FENCING_MANUAL": {
+      "name": "击剑指南",
+      "text": "在每场战斗开始时，铸造10。",
+      "rarity": "普通遗物"
+    },
+    "MEAT_CLEAVER": {
+      "name": "切肉刀",
+      "text": "你可以在休息处进行烹饪。",
+      "rarity": "先古遗物"
+    },
+    "CLAWS": {
+      "name": "利爪",
+      "text": "拾起时，将至多6张牌变化为撕咬。",
+      "rarity": "先古遗物"
+    },
+    "RAZOR_TOOTH": {
+      "name": "剃刀牙",
+      "text": "你打出攻击牌和技能牌时，将其在本场战斗内升级。",
+      "rarity": "稀有遗物"
+    },
+    "WHITTLING_KNIFE": {
+      "name": "削木刀",
+      "text": "你每次洗牌抽牌堆时，获得5点瞄准。",
+      "rarity": "罕见遗物"
+    },
+    "SLING_OF_COURAGE": {
+      "name": "勇气投石索",
+      "text": "在与精英敌人战斗时，获得2点力量。",
+      "rarity": "商店遗物"
+    },
+    "CHEMICAL_X": {
+      "name": "化学物X",
+      "text": "耗能为X的牌的效果数值增加2点。",
+      "rarity": "商店遗物"
+    },
+    "CROSSBOW": {
+      "name": "十字弓",
+      "text": "在你的回合开始时，将一张随机攻击牌加入你的手牌。这张牌在本回合可以免费打出。",
+      "rarity": "先古遗物"
+    },
+    "SILKEN_TRESS": {
+      "name": "华美发束",
+      "text": "拾起时，失去所有金币。为你的第一次卡牌奖励中的所有牌附魔：华彩。",
+      "rarity": "先古遗物"
+    },
+    "BEAUTIFUL_BRACELET": {
+      "name": "华美手镯",
+      "text": "拾起时，为你牌组中的随机4张牌附魔：迅捷2。",
+      "rarity": "先古遗物"
+    },
+    "DISTINGUISHED_CAPE": {
+      "name": "卓越斗篷",
+      "text": "拾起时，将2张随机诅咒牌和3张灵体加入你的牌组。",
+      "rarity": "先古遗物"
+    },
+    "PUMPKIN_CANDLE": {
+      "name": "南瓜蜡烛",
+      "text": "在每个回合开始时获得1点能量。这件遗物会在5场战斗后熄灭。可以在休息处为其添火。",
+      "rarity": "先古遗物"
+    },
+    "CHARONS_ASHES": {
+      "name": "卡戎之灰",
+      "text": "每当你消耗一张牌，对所有敌人造成3点伤害。",
+      "rarity": "稀有遗物"
+    },
+    "SCROLL_BOXES": {
+      "name": "卷轴箱",
+      "text": "拾起时，从2个卡牌包中选择1包加入你的牌组。",
+      "rarity": "先古遗物"
+    },
+    "HISTORY_COURSE": {
+      "name": "历史课",
+      "text": "在你的回合开始时，打出一张你上一回合最后打出的攻击牌的复制品。",
+      "rarity": "事件遗物"
+    },
+    "STONE_CALENDAR": {
+      "name": "历石",
+      "text": "在第7回合结束时，对所有敌人造成52点伤害。",
+      "rarity": "稀有遗物"
+    },
+    "SERE_TALON": {
+      "name": "原初之爪",
+      "text": "拾起时，失去9点最大生命值，将3张许愿加入你的牌组。",
+      "rarity": "先古遗物"
+    },
+    "NUNCHAKU": {
+      "name": "双截棍",
+      "text": "你每打出10张攻击牌，获得1点能量。",
+      "rarity": "罕见遗物"
+    },
+    "RADIANT_PEARL": {
+      "name": "发光珍珠",
+      "text": "在每场战斗开始时，将1张冷光加入你的手牌。",
+      "rarity": "先古遗物"
+    },
+    "THE_BOOT": {
+      "name": "发条靴",
+      "text": "每当你造成小于等于4点未被格挡的攻击伤害时，将伤害提升为5。",
+      "rarity": "事件遗物"
+    },
+    "ARCHAIC_TOOTH": {
+      "name": "古老牙齿",
+      "text": "拾起时，将一张初始卡牌变化为先古版本。",
+      "rarity": "先古遗物"
+    },
+    "VENERABLE_TEA_SET": {
+      "name": "古茶具套装",
+      "text": "到达休息处后的下一场战斗开始时额外获得2点能量。",
+      "rarity": "普通遗物"
+    },
+    "FAKE_VENERABLE_TEA_SET": {
+      "name": "古茶具套装？？？",
+      "text": "到达休息处后的下一场战斗开始时额外获得1点能量。",
+      "rarity": "事件遗物"
+    },
+    "OLD_COIN": {
+      "name": "古钱币",
+      "text": "拾起时，获得300金币。",
+      "rarity": "稀有遗物"
+    },
+    "CALLING_BELL": {
+      "name": "召唤铃铛",
+      "text": "拾起时，获得一个独特的诅咒和3件遗物。",
+      "rarity": "先古遗物"
+    },
+    "LASTING_CANDY": {
+      "name": "吃不完的糖",
+      "text": "每两场战斗，你的卡牌奖励就会额外包含一张能力牌。",
+      "rarity": "罕见遗物"
+    },
+    "TWINE": {
+      "name": "合股线",
+      "text": "每当你让一支箭矢松脱时，获得4点格挡。",
+      "rarity": "稀有遗物"
+    },
+    "CHANDELIER": {
+      "name": "吊灯",
+      "text": "在你的第三回合开始时，获得3点能量。",
+      "rarity": "稀有遗物"
+    },
+    "REGALITE": {
+      "name": "君王矿石",
+      "text": "每回合你第一次生成一张牌时，获得4点格挡。",
+      "rarity": "罕见遗物"
+    },
+    "FAKE_MERCHANTS_RUG": {
+      "name": "商人的地毯？？？",
+      "text": "低劣的仿制品。没有任何作用。",
+      "rarity": "事件遗物"
+    },
+    "SIGNET_RING": {
+      "name": "图章戒指",
+      "text": "拾起时，获得888金币。",
+      "rarity": "先古遗物"
+    },
+    "BOWLER_HAT": {
+      "name": "圆顶礼帽",
+      "text": "额外获得25%的金币。",
+      "rarity": "罕见遗物"
+    },
+    "GREMLIN_HORN": {
+      "name": "地精之角",
+      "text": "每当有一名敌人死亡时，获得1点能量并抽1张牌。",
+      "rarity": "罕见遗物"
+    },
+    "STURDY_CLAMP": {
+      "name": "坚固钳子",
+      "text": "可以跨回合保留最多10点格挡。",
+      "rarity": "稀有遗物"
+    },
+    "TANXS_WHISTLE": {
+      "name": "坦克斯的哨子",
+      "text": "拾起时，将1张吹哨加入你的牌组。",
+      "rarity": "先古遗物"
+    },
+    "GIRYA": {
+      "name": "壶铃",
+      "text": "你现在能在休息处获得力量。（最多3次）",
+      "rarity": "稀有遗物"
+    },
+    "DOLLYS_MIRROR": {
+      "name": "多利之镜",
+      "text": "拾起时，从你的牌组中选择一张牌进行复制。",
+      "rarity": "商店遗物"
+    },
+    "BIG_HAT": {
+      "name": "大帽子",
+      "text": "在每场战斗开始时，将2张随机虚无牌加入你的手牌。",
+      "rarity": "稀有遗物"
+    },
+    "BIG_MUSHROOM": {
+      "name": "大蘑菇",
+      "text": "拾起时，将你的最大生命值提升20。在每场战斗开始时，少抽2张牌。",
+      "rarity": "事件遗物"
+    },
+    "CAULDRON": {
+      "name": "大锅",
+      "text": "拾起时，制作5瓶随机药水。",
+      "rarity": "商店遗物"
+    },
+    "BIIIG_HUG": {
+      "name": "大～抱抱",
+      "text": "拾起时，从你的牌组中移除4张牌。每当你的抽牌堆打乱洗牌时，将一张煤灰加入你的抽牌堆。",
+      "rarity": "先古遗物"
+    },
+    "DIVINE_DESTINY": {
+      "name": "天命所归",
+      "text": "在每场战斗开始时，获得7颗辉星。",
+      "rarity": "初始遗物"
+    },
+    "DIVINE_RIGHT": {
+      "name": "天赋君权",
+      "text": "在每场战斗开始时，获得3颗辉星。",
+      "rarity": "初始遗物"
+    },
+    "CHOSEN_CHEESE": {
+      "name": "天选芝士",
+      "text": "在战斗结束时，获得1点最大生命值。",
+      "rarity": "事件遗物"
+    },
+    "VELVET_CHOKER": {
+      "name": "天鹅绒颈圈",
+      "text": "在每回合开始时获得1点能量。你每回合不能打出超过6张牌。",
+      "rarity": "先古遗物"
+    },
+    "LOST_COFFER": {
+      "name": "失物盒",
+      "text": "拾起时，获得1次卡牌奖励和1瓶随机药水。",
+      "rarity": "先古遗物"
+    },
+    "CIRCLET": {
+      "name": "头环",
+      "text": "这是一个头环。",
+      "rarity": "遗物"
+    },
+    "BIZARRE_LAMP": {
+      "name": "奇怪的灯",
+      "text": "在每场战斗开始时，将一张喜悦和一张悲伤添加到你的手牌中。",
+      "rarity": "商店遗物"
+    },
+    "ORICHALCUM": {
+      "name": "奥利哈钢",
+      "text": "如果你在回合结束时没有任何格挡，获得6点格挡。",
+      "rarity": "罕见遗物"
+    },
+    "FAKE_ORICHALCUM": {
+      "name": "奥利哈钢？？？",
+      "text": "如果你在回合结束时没有任何格挡，获得3点格挡。",
+      "rarity": "事件遗物"
+    },
+    "ARCANE_SCROLL": {
+      "name": "奥术卷轴",
+      "text": "拾起时，将一张随机稀有牌加入你的牌组。",
+      "rarity": "先古遗物"
+    },
+    "DELICATE_FROND": {
+      "name": "娇嫩蕨草",
+      "text": "在每场战斗开始时，用随机药水将你的空药水栏位填满。",
+      "rarity": "先古遗物"
+    },
+    "ART_OF_WAR": {
+      "name": "孙子兵法",
+      "text": "如果你在本回合中没有打出过攻击牌，则在下一回合额外获得1点1点能量。",
+      "rarity": "稀有遗物"
+    },
+    "JEWELED_MASK": {
+      "name": "宝石面具",
+      "text": "在每场战斗开始时，将一张随机能力牌从你的抽牌堆放入你的手牌，这张牌在本场战斗可以免费打出。",
+      "rarity": "先古遗物"
+    },
+    "BING_BONG": {
+      "name": "宾邦",
+      "text": "每当你往牌组中增添卡牌时，都将额外添加一张相同的牌。",
+      "rarity": "事件遗物"
+    },
+    "DOWSING_ROD": {
+      "name": "寻龙尺",
+      "text": "拾起时，将1张探寻加入你的牌组。",
+      "rarity": "先古遗物"
+    },
+    "SMALL_CAPSULE": {
+      "name": "小型扭蛋",
+      "text": "拾起时，获得一件随机遗物。",
+      "rarity": "先古遗物"
+    },
+    "BYRDINE": {
+      "name": "小异鸟",
+      "text": "拾起时，将异鸟扑击变化为异鸟猛击。一只小异鸟会在战斗中陪伴你。",
+      "rarity": "事件遗物"
+    },
+    "FIDDLE": {
+      "name": "小提琴",
+      "text": "在每个回合开始时，额外抽2张牌。你在回合进行中不再能抽任何牌。",
+      "rarity": "先古遗物"
+    },
+    "BLOOD_VIAL": {
+      "name": "小血瓶",
+      "text": "在每场战斗开始时，回复2点生命。",
+      "rarity": "普通遗物"
+    },
+    "FAKE_BLOOD_VIAL": {
+      "name": "小血瓶？？？",
+      "text": "在每场战斗开始时，回复1点生命。",
+      "rarity": "事件遗物"
+    },
+    "TINY_MAILBOX": {
+      "name": "小邮箱",
+      "text": "每当你休息时，获得2瓶随机药水。",
+      "rarity": "罕见遗物"
+    },
+    "SCREAMING_FLAGON": {
+      "name": "尖叫酒壶",
+      "text": "如果你在回合结束时没有任何手牌，则对所有敌人造成20点伤害。",
+      "rarity": "商店遗物"
+    },
+    "DUSTY_TOME": {
+      "name": "尘封魔典",
+      "text": "拾起时，获得一张先古牌。",
+      "rarity": "先古遗物"
+    },
+    "TOOLBOX": {
+      "name": "工具箱",
+      "text": "在每场战斗开始时，从3张随机无色牌中选择1张加入你的手牌。",
+      "rarity": "商店遗物"
+    },
+    "MAW_BANK": {
+      "name": "巨口储蓄罐",
+      "text": "每攀爬一层楼层，就获得12金币。一旦在商店中花费金币就会使其失效。",
+      "rarity": "事件遗物"
+    },
+    "MASSIVE_SCROLL": {
+      "name": "巨大卷轴",
+      "text": "拾起时，从3张多人游戏牌中选择1张加入你的牌组。",
+      "rarity": "先古遗物"
+    },
+    "LARGE_CAPSULE": {
+      "name": "巨大扭蛋",
+      "text": "拾起时，获得2件随机遗物。额外将一对打击和防御，加入你的牌组。",
+      "rarity": "先古遗物"
+    },
+    "LOOMING_FRUIT": {
+      "name": "布质果实",
+      "text": "拾起时，将你的最大生命值提升31。",
+      "rarity": "先古遗物"
+    },
+    "SPIKED_GAUNTLETS": {
+      "name": "带刺手甲",
+      "text": "在每回合开始时获得1点能量。能力牌的耗能增加11点能量。",
+      "rarity": "先古遗物"
+    },
+    "MEAT_ON_THE_BONE": {
+      "name": "带骨肉",
+      "text": "如果你在战斗结束时生命值等于或低于50%，回复12点生命。",
+      "rarity": "稀有遗物"
+    },
+    "MUMMIFIED_HAND": {
+      "name": "干瘪之手",
+      "text": "你每打出一张能力牌，手牌中就有一张随机牌在这个回合可以免费打出。",
+      "rarity": "稀有遗物"
+    },
+    "GHOST_SEED": {
+      "name": "幽灵种子",
+      "text": "打击和防御获得虚无。",
+      "rarity": "商店遗物"
+    },
+    "LETTER_OPENER": {
+      "name": "开信刀",
+      "text": "你每在同一回合内打出3张技能牌，就对所有敌人造成5点伤害。",
+      "rarity": "罕见遗物"
+    },
+    "HAPPY_FLOWER": {
+      "name": "开心小花",
+      "text": "每3个回合，获得1点能量。",
+      "rarity": "普通遗物"
+    },
+    "FAKE_HAPPY_FLOWER": {
+      "name": "开心小花？？？",
+      "text": "每5个回合，获得1点能量。",
+      "rarity": "事件遗物"
+    },
+    "SNECKO_EYE": {
+      "name": "异蛇之眼",
+      "text": "每回合多抽2张牌。每场战斗开始时获得混乱效果。",
+      "rarity": "先古遗物"
+    },
+    "FAKE_SNECKO_EYE": {
+      "name": "异蛇之眼？？？",
+      "text": "每场战斗开始时获得混乱效果。",
+      "rarity": "事件遗物"
+    },
+    "SNECKO_SKULL": {
+      "name": "异蛇头骨",
+      "text": "每当你给予敌人中毒时，所给予的中毒层数增加1层。",
+      "rarity": "普通遗物"
+    },
+    "BYRDPIP": {
+      "name": "异鸟宝宝",
+      "text": "拾起时，获得一张异鸟扑击。一只异鸟宝宝会在战斗中陪伴你。当你打出异鸟扑击6次后，你可以在休息处进化异鸟宝宝。",
+      "rarity": "事件遗物"
+    },
+    "BAG_OF_MARBLES": {
+      "name": "弹珠袋",
+      "text": "在每场战斗开始时，给予所有敌人1层易伤。",
+      "rarity": "普通遗物"
+    },
+    "MIGHTY_WINGS": {
+      "name": "强悍翅膀",
+      "text": "每当你单次命中造成30或更多攻击伤害时，获得2点力量。",
+      "rarity": "事件遗物"
+    },
+    "RAINBOW_RING": {
+      "name": "彩虹戒指",
+      "text": "每回合，你第一次打出攻击牌、技能牌和能力牌各一张时，获得1点力量和1点敏捷。",
+      "rarity": "稀有遗物"
+    },
+    "BEATING_REMNANT": {
+      "name": "律动残余",
+      "text": "你在一回合内失去的生命值不会超过20点。",
+      "rarity": "稀有遗物"
+    },
+    "MINIATURE_CANNON": {
+      "name": "微型大炮",
+      "text": "升级的攻击牌额外造成3点伤害。",
+      "rarity": "罕见遗物"
+    },
+    "MINIATURE_TENT": {
+      "name": "微型帐篷",
+      "text": "你可以在休息处选择任意数量的选项。",
+      "rarity": "商店遗物"
+    },
+    "NINJA_SCROLL": {
+      "name": "忍术卷轴",
+      "text": "每场战斗开始时，将3张小刀加入你的手牌。",
+      "rarity": "商店遗物"
+    },
+    "POCKETWATCH": {
+      "name": "怀表",
+      "text": "当你在本回合打出的牌少于等于3张时，则在你的下个回合开始时额外抽3张牌。",
+      "rarity": "稀有遗物"
+    },
+    "DEMON_TONGUE": {
+      "name": "恶魔之舌",
+      "text": "每回合第一次在回合内失去生命值时，回复等量的生命值。",
+      "rarity": "稀有遗物"
+    },
+    "EMOTION_CHIP": {
+      "name": "情感芯片",
+      "text": "在每回合开始时，如果你在之前回合受到过伤害，则触发所有充能球的被动效果。",
+      "rarity": "稀有遗物"
+    },
+    "ODDLY_SMOOTH_STONE": {
+      "name": "意外光滑的石头",
+      "text": "在每场战斗开始时，获得1点敏捷。",
+      "rarity": "普通遗物"
+    },
+    "WAR_PAINT": {
+      "name": "战纹涂料",
+      "text": "拾起时，随机升级2张技能牌。",
+      "rarity": "普通遗物"
+    },
+    "WAR_HAMMER": {
+      "name": "战锤",
+      "text": "每当你击败一名精英敌人的时候，随机升级4张牌。",
+      "rarity": "先古遗物"
+    },
+    "SHURIKEN": {
+      "name": "手里剑",
+      "text": "你每在同一回合内打出3张攻击牌，获得1点力量。",
+      "rarity": "稀有遗物"
+    },
+    "HAND_DRILL": {
+      "name": "手钻",
+      "text": "每当你突破敌人的格挡时，给予其2层易伤。",
+      "rarity": "事件遗物"
+    },
+    "STRIKE_DUMMY": {
+      "name": "打击木偶",
+      "text": "名字中有“打击”的卡牌造成3点额外伤害。",
+      "rarity": "普通遗物"
+    },
+    "FAKE_STRIKE_DUMMY": {
+      "name": "打击木偶？？？",
+      "text": "名字中有“打击”的卡牌造成1点额外伤害。",
+      "rarity": "事件遗物"
+    },
+    "TWISTED_FUNNEL": {
+      "name": "扭曲漏斗",
+      "text": "在每场战斗开始时，给予所有敌人4层中毒。",
+      "rarity": "罕见遗物"
+    },
+    "GNARLED_HAMMER": {
+      "name": "扭曲锤子",
+      "text": "拾起时，从你的牌组中选择至多3张攻击牌，附魔：锋利3。",
+      "rarity": "商店遗物"
+    },
+    "THROWING_AXE": {
+      "name": "投斧",
+      "text": "你在每场战斗中打出的第一张牌会多打出一次。",
+      "rarity": "先古遗物"
+    },
+    "GORGET": {
+      "name": "护喉甲",
+      "text": "在每场战斗开始时，获得4层覆甲。",
+      "rarity": "普通遗物"
+    },
+    "MR_STRUGGLES": {
+      "name": "抱抱先生",
+      "text": "在你的回合开始时，对所有敌人造成等量于当前回合数的伤害。",
+      "rarity": "事件遗物"
+    },
+    "THUMBSCREW": {
+      "name": "拇指夹",
+      "text": "造成多段命中的攻击牌会额外命中一次。",
+      "rarity": "事件遗物"
+    },
+    "PARRYING_SHIELD": {
+      "name": "招架盾",
+      "text": "如果你在回合结束时拥有至少10点格挡，则对随机敌人造成6点伤害。",
+      "rarity": "罕见遗物"
+    },
+    "LUCKY_FYSH": {
+      "name": "招财异鱼",
+      "text": "每当你将一张卡牌加入你的牌组时，获得15金币。",
+      "rarity": "罕见遗物"
+    },
+    "PUNCH_DAGGER": {
+      "name": "拳刃",
+      "text": "拾起时，选择一张攻击牌为它附魔：动量5。",
+      "rarity": "商店遗物"
+    },
+    "CONDUCTORS_BATON": {
+      "name": "指挥棒",
+      "text": "当你获得所有旋律时，在你的下个回合开始前，受到的伤害减少25%。",
+      "rarity": "稀有遗物"
+    },
+    "DREAM_CATCHER": {
+      "name": "捕梦网",
+      "text": "每当你休息时，可以添加一张牌到你的牌组。",
+      "rarity": "事件遗物"
+    },
+    "RUINED_HELMET": {
+      "name": "损毁头盔",
+      "text": "你在每场战斗中第一次获得的力量值翻倍。",
+      "rarity": "稀有遗物"
+    },
+    "PENDULUM": {
+      "name": "摆动球",
+      "text": "每3个回合，抽1张牌",
+      "rarity": "普通遗物"
+    },
+    "ELECTRIC_SHRYMP": {
+      "name": "放电异虾",
+      "text": "拾起时，选择一张技能牌为它附魔：注能。",
+      "rarity": "先古遗物"
+    },
+    "STORYBOOK": {
+      "name": "故事书",
+      "text": "拾起时，将1张至亮之焰添加到你的牌组中。",
+      "rarity": "先古遗物"
+    },
+    "DATA_DISK": {
+      "name": "数据磁盘",
+      "text": "在每场战斗开始时，获得1点集中。",
+      "rarity": "普通遗物"
+    },
+    "CLOAK_CLASP": {
+      "name": "斗篷扣",
+      "text": "在你的回合结束时，每有一张手牌，就获得1点格挡",
+      "rarity": "稀有遗物"
+    },
+    "NEW_LEAF": {
+      "name": "新叶",
+      "text": "拾起时，变化1张牌。",
+      "rarity": "先古遗物"
+    },
+    "PHYLACTERY_UNBOUND": {
+      "name": "无界命匣",
+      "text": "在每场战斗开始时，召唤5。在你的回合开始时，召唤2。",
+      "rarity": "初始遗物"
+    },
+    "TEA_OF_DISCOURTESY": {
+      "name": "无礼之茶",
+      "text": "在下一场战斗开始时，将2张晕眩放入你的抽牌堆。",
+      "rarity": "事件遗物"
+    },
+    "WONGO_CUSTOMER_APPRECIATION_BADGE": {
+      "name": "旺购客户感恩徽章",
+      "text": "没有任何作用。",
+      "rarity": "事件遗物"
+    },
+    "WONGOS_MYSTERY_TICKET": {
+      "name": "旺购神秘券",
+      "text": "在5场战斗后，获得随机3件遗物。",
+      "rarity": "事件遗物"
+    },
+    "ASTROLABE": {
+      "name": "星盘",
+      "text": "拾起时，选择3张牌进行变化，然后将这些牌升级。",
+      "rarity": "先古遗物"
+    },
+    "ORRERY": {
+      "name": "星系仪",
+      "text": "拾起时，获得5次卡牌奖励",
+      "rarity": "商店遗物"
+    },
+    "GALACTIC_DUST": {
+      "name": "星系尘埃",
+      "text": "每消耗10点1颗辉星，就获得10格挡。",
+      "rarity": "罕见遗物"
+    },
+    "LUNAR_PASTRY": {
+      "name": "月亮糕点",
+      "text": "在你的回合结束时，获得1颗辉星。",
+      "rarity": "稀有遗物"
+    },
+    "KIFUDA": {
+      "name": "木札",
+      "text": "拾起时，从你的牌组中选择至多3张牌，附魔：伶俐。",
+      "rarity": "商店遗物"
+    },
+    "LEES_WAFFLE": {
+      "name": "李家华夫饼",
+      "text": "拾起时，将你的最大生命值提升7点，并回复所有生命。",
+      "rarity": "商店遗物"
+    },
+    "FAKE_LEES_WAFFLE": {
+      "name": "李家华夫饼？？？",
+      "text": "拾起时，回复你10%的生命值。",
+      "rarity": "事件遗物"
+    },
+    "PRECARIOUS_SHEARS": {
+      "name": "松动羊毛剪",
+      "text": "拾起时，从你的牌组中移除2张牌并失去16点生命。",
+      "rarity": "先古遗物"
+    },
+    "LEAFY_POULTICE": {
+      "name": "树叶药膏",
+      "text": "拾起时，变化你的1张打击和1张防御，然后失去12点最大生命。",
+      "rarity": "先古遗物"
+    },
+    "PEAR": {
+      "name": "梨子",
+      "text": "拾起时，将你的最大生命值提升10。",
+      "rarity": "罕见遗物"
+    },
+    "GAME_PIECE": {
+      "name": "棋子",
+      "text": "每当你打出能力牌时，抽1张牌。",
+      "rarity": "稀有遗物"
+    },
+    "PRISMATIC_GEM": {
+      "name": "棱彩宝石",
+      "text": "在每个回合开始时获得1点能量。卡牌奖励现在会包含其他颜色的卡牌。",
+      "rarity": "先古遗物"
+    },
+    "POMANDER": {
+      "name": "橙型香盒",
+      "text": "拾起时，升级一张牌。",
+      "rarity": "先古遗物"
+    },
+    "ORANGE_DOUGH": {
+      "name": "橙色团块",
+      "text": "在每场战斗开始时，将2张随机无色牌加入你的手牌。",
+      "rarity": "稀有遗物"
+    },
+    "TOUCH_OF_OROBAS": {
+      "name": "欧洛巴斯之触",
+      "text": "拾起时，将你的初始遗物替换为先古版本。",
+      "rarity": "先古遗物"
+    },
+    "SONG_BOW": {
+      "name": "歌曲之弓",
+      "text": "每场战斗开始时拥有6点瞄准。",
+      "rarity": "初始遗物"
+    },
+    "TOXIC_EGG": {
+      "name": "毒素之蛋",
+      "text": "每当你获得技能牌时，将其升级。",
+      "rarity": "稀有遗物"
+    },
+    "MERCURY_HOURGLASS": {
+      "name": "水银沙漏",
+      "text": "在你的回合开始时，对所有敌人造成3点伤害。",
+      "rarity": "罕见遗物"
+    },
+    "PERMAFROST": {
+      "name": "永冻冰晶",
+      "text": "当你在战斗中第一次打出能力牌时，获得7点格挡。",
+      "rarity": "罕见遗物"
+    },
+    "ETERNAL_FEATHER": {
+      "name": "永恒羽毛",
+      "text": "你的牌组中每有5张牌，当你进入休息处时就会回复3点生命。",
+      "rarity": "罕见遗物"
+    },
+    "HEFTY_TABLET": {
+      "name": "沉重石板",
+      "text": "拾起时，从3张稀有牌中选择1张加入你的牌组，同时将1张受伤加入你的牌组。",
+      "rarity": "先古遗物"
+    },
+    "SAND_CASTLE": {
+      "name": "沙堡",
+      "text": "拾起时，随机升级6张牌。",
+      "rarity": "先古遗物"
+    },
+    "RIPPLE_BASIN": {
+      "name": "波纹水盆",
+      "text": "如果你在本回合中没有打出过攻击牌，则获得4点格挡。",
+      "rarity": "罕见遗物"
+    },
+    "INFUSED_CORE": {
+      "name": "注能核心",
+      "text": "在每场战斗开始时，生成3个闪电充能球。闪电充能球额外造成1点伤害。",
+      "rarity": "初始遗物"
+    },
+    "PLANISPHERE": {
+      "name": "活动星图",
+      "text": "每当你进入？房间的时候，回复5点生命。",
+      "rarity": "罕见遗物"
+    },
+    "DRIFTWOOD": {
+      "name": "浮木",
+      "text": "你可以在每一个卡牌奖励中重掷一次。",
+      "rarity": "先古遗物"
+    },
+    "BATH_TOWEL": {
+      "name": "浴巾",
+      "text": "在每场战斗开始时，回复8点生命。",
+      "rarity": "事件遗物"
+    },
+    "BATH_ROBES": {
+      "name": "浴袍",
+      "text": "在下一场Boss战开始时，回复你的所有生命值。",
+      "rarity": "事件遗物"
+    },
+    "SEA_GLASS": {
+      "name": "海玻璃",
+      "text": "查看15张来自其他角色的牌。从中选择任意数量的卡牌加入你的牌组。",
+      "rarity": "先古遗物"
+    },
+    "NEOWS_TALISMAN": {
+      "name": "涅奥的护符",
+      "text": "拾起时，升级你的1张打击和1张防御。",
+      "rarity": "先古遗物"
+    },
+    "NEOWS_SACRIFICE": {
+      "name": "涅奥的牺牲",
+      "text": "拾起时，获得1瓶龙涎香，并将1张愧疚加入你的牌组。",
+      "rarity": "先古遗物"
+    },
+    "NEOWS_TORMENT": {
+      "name": "涅奥的苦痛",
+      "text": "拾起时，将1张涅奥之怒加入你的牌组。",
+      "rarity": "先古遗物"
+    },
+    "NEOWS_BONES": {
+      "name": "涅奥骨骰",
+      "text": "拾起时，获得2件随机涅奥遗物。将1张随机诅咒加入你的牌组。",
+      "rarity": "先古遗物"
+    },
+    "SOZU": {
+      "name": "添水",
+      "text": "在每回合开始时获得1点能量。你无法再获得药水。",
+      "rarity": "先古遗物"
+    },
+    "PANDORAS_BOX": {
+      "name": "潘多拉魔盒",
+      "text": "变化所有“打击”和“防御”。",
+      "rarity": "先古遗物"
+    },
+    "DRAGON_FRUIT": {
+      "name": "火龙果",
+      "text": "每当你获得金币时，提升1点你的最大生命值。",
+      "rarity": "商店遗物"
+    },
+    "LANTERN": {
+      "name": "灯笼",
+      "text": "在每场战斗的第一回合获得1点能量。",
+      "rarity": "普通遗物"
+    },
+    "ECTOPLASM": {
+      "name": "灵体外质",
+      "text": "你不能再获得任何金币。在回合开始时获得1点能量",
+      "rarity": "先古遗物"
+    },
+    "ALCHEMICAL_COFFER": {
+      "name": "炼金箱",
+      "text": "拾起时，获得4个放有随机药水的药水栏位。",
+      "rarity": "先古遗物"
+    },
+    "TOASTY_MITTENS": {
+      "name": "烘焙手套",
+      "text": "在你的回合开始时，消耗你手牌中的1张牌并获得1点力量。",
+      "rarity": "先古遗物"
+    },
+    "CANDELABRA": {
+      "name": "烛台",
+      "text": "在你的第2回合开始时，获得2点能量。",
+      "rarity": "罕见遗物"
+    },
+    "VEXING_PUZZLEBOX": {
+      "name": "烦人机关盒",
+      "text": "在每场战斗开始时，将一张随机卡牌加入你的手牌。这张牌在本回合可以免费打出。",
+      "rarity": "稀有遗物"
+    },
+    "VERY_HOT_COCOA": {
+      "name": "烫嘴可可",
+      "text": "在每场战斗的第一回合额外获得4点能量。",
+      "rarity": "先古遗物"
+    },
+    "LAVA_LAMP": {
+      "name": "熔岩灯",
+      "text": "在战斗结束时，如果你没有受到伤害，则升级你的所有卡牌奖励。",
+      "rarity": "商店遗物"
+    },
+    "LAVA_ROCK": {
+      "name": "熔岩石",
+      "text": "第一阶段的Boss敌人额外掉落2件遗物。",
+      "rarity": "先古遗物"
+    },
+    "MOLTEN_EGG": {
+      "name": "熔火之蛋",
+      "text": "每当你获得攻击牌时，将其升级。",
+      "rarity": "稀有遗物"
+    },
+    "BURNING_BLOOD": {
+      "name": "燃烧之血",
+      "text": "在战斗结束时，回复6点生命。",
+      "rarity": "初始遗物"
+    },
+    "BURNING_STICKS": {
+      "name": "燃烧木棍",
+      "text": "每场战斗中你第一次消耗技能牌时，将那张牌的复制品加入你的手牌",
+      "rarity": "商店遗物"
+    },
+    "REPTILE_TRINKET": {
+      "name": "爬行动物饰品",
+      "text": "当你使用药水时，在本回合获得3力量。",
+      "rarity": "罕见遗物"
+    },
+    "SWORD_OF_JADE": {
+      "name": "玉之剑",
+      "text": "在每场战斗开始时，获得3点力量。",
+      "rarity": "事件遗物"
+    },
+    "ROYAL_STAMP": {
+      "name": "王室印章",
+      "text": "拾起时，从牌组中选择一张攻击牌或技能牌，为它附魔：王室认证。",
+      "rarity": "商店遗物"
+    },
+    "ROYAL_POISON": {
+      "name": "王室猛毒",
+      "text": "在每场战斗开始时，失去4点生命。",
+      "rarity": "事件遗物"
+    },
+    "TOY_BOX": {
+      "name": "玩具盒",
+      "text": "拾起时，获得5件蜡制遗物。每经过3场战斗，你最左侧的蜡制遗物将会融化。",
+      "rarity": "先古遗物"
+    },
+    "GLASS_EYE": {
+      "name": "玻璃眼珠",
+      "text": "拾起时，获得2组普通、2组罕见、和1组稀有卡牌奖励。",
+      "rarity": "先古遗物"
+    },
+    "JEWELRY_BOX": {
+      "name": "珠宝盒",
+      "text": "拾起时，将1张神化加入你的牌组。",
+      "rarity": "先古遗物"
+    },
+    "WUPPY": {
+      "name": "瓦皮",
+      "text": "瓦皮拥有60/60生命值。瓦皮在战斗中会吸收所有攻击伤害。",
+      "rarity": "事件遗物"
+    },
+    "WHITE_BEAST_STATUE": {
+      "name": "白兽雕像",
+      "text": "战斗结束后必定掉落药水。",
+      "rarity": "稀有遗物"
+    },
+    "WHITE_STAR": {
+      "name": "白星",
+      "text": "精英敌人额外掉落一次稀有卡牌奖励。",
+      "rarity": "稀有遗物"
+    },
+    "SILVER_CRUCIBLE": {
+      "name": "白银熔炉",
+      "text": "你遇到的前3次卡牌奖励将是被升级过的。你打开的第一个宝箱将是空的",
+      "rarity": "先古遗物"
+    },
+    "CENTENNIAL_PUZZLE": {
+      "name": "百年积木",
+      "text": "你在每场战斗中第一次损失生命值时，抽3张牌。",
+      "rarity": "普通遗物"
+    },
+    "REGAL_PILLOW": {
+      "name": "皇家枕头",
+      "text": "在休息时，额外回复15点生命。",
+      "rarity": "普通遗物"
+    },
+    "FUR_COAT": {
+      "name": "皮草大衣",
+      "text": "拾起时，随机标记8处战斗。这些战斗中的敌人将只有1点生命。",
+      "rarity": "先古遗物"
+    },
+    "SWORD_OF_STONE": {
+      "name": "石之剑",
+      "text": "在击败5名精英敌人之后将变化为一件强力遗物。",
+      "rarity": "事件遗物"
+    },
+    "PETRIFIED_TOAD": {
+      "name": "石化蟾蜍",
+      "text": "在每场战斗开始时，获得一瓶药水形状的石头",
+      "rarity": "罕见遗物"
+    },
+    "STONE_HUMIDIFIER": {
+      "name": "石炉加湿器",
+      "text": "每当你在休息处休息时，将你的最大生命值提升5点。",
+      "rarity": "先古遗物"
+    },
+    "CRACKED_CORE": {
+      "name": "破损核心",
+      "text": "在每场战斗开始时，生成1个闪电充能球。",
+      "rarity": "初始遗物"
+    },
+    "BRIMSTONE": {
+      "name": "硫磺",
+      "text": "在你的每个回合开始时，你获得2点力量，所有敌人获得1点力量。",
+      "rarity": "商店遗物"
+    },
+    "STONE_CRACKER": {
+      "name": "碎石钻",
+      "text": "在每场战斗开始时，在本场战斗中随机升级你抽牌堆中的2张牌。",
+      "rarity": "罕见遗物"
+    },
+    "WHETSTONE": {
+      "name": "磨刀石",
+      "text": "拾起时，随机升级2张攻击牌。",
+      "rarity": "普通遗物"
+    },
+    "MYSTIC_LIGHTER": {
+      "name": "神秘打火机",
+      "text": "有附魔的攻击牌额外造成9点伤害。",
+      "rarity": "商店遗物"
+    },
+    "EMPTY_CAGE": {
+      "name": "空鸟笼",
+      "text": "拾起时，选择移除牌组中的2张牌。",
+      "rarity": "先古遗物"
+    },
+    "RUNIC_CAPACITOR": {
+      "name": "符文电容器",
+      "text": "每场战斗开始时，获得3个额外充能球栏位。",
+      "rarity": "商店遗物"
+    },
+    "RUNIC_PYRAMID": {
+      "name": "符文金字塔",
+      "text": "你在回合结束时不再自动丢弃所有手牌。",
+      "rarity": "先古遗物"
+    },
+    "THE_ABACUS": {
+      "name": "算盘",
+      "text": "你每次将抽牌堆洗牌时，获得6点格挡。",
+      "rarity": "商店遗物"
+    },
+    "PRECISE_SCISSORS": {
+      "name": "精准剪刀",
+      "text": "拾起时，从你的牌组中移除1张牌。",
+      "rarity": "先古遗物"
+    },
+    "ORNAMENTAL_FAN": {
+      "name": "精致折扇",
+      "text": "你每在同一回合内打出3张攻击牌，就获得4点格挡。",
+      "rarity": "罕见遗物"
+    },
+    "AMETHYST_AUBERGINE": {
+      "name": "紫水晶茄子",
+      "text": "敌人额外掉落15金币。",
+      "rarity": "普通遗物"
+    },
+    "RED_SKULL": {
+      "name": "红头骨",
+      "text": "当你的生命值低于或等于50%时，你额外获得3点力量",
+      "rarity": "普通遗物"
+    },
+    "RED_MASK": {
+      "name": "红面具",
+      "text": "在每场战斗开始时，给于所有敌人1层虚弱。",
+      "rarity": "普通遗物"
+    },
+    "PAPER_PHROG": {
+      "name": "纸蛙",
+      "text": "有易伤状态的敌人受到的伤害增加75%而非50%。",
+      "rarity": "罕见遗物"
+    },
+    "PAPER_KRANE": {
+      "name": "纸鹤",
+      "text": "有虚弱状态的敌人造成的伤害降低40%而非25%。",
+      "rarity": "稀有遗物"
+    },
+    "TOUGH_BANDAGES": {
+      "name": "结实绷带",
+      "text": "你每在你的回合丢弃一张牌，就获得3点格挡。",
+      "rarity": "稀有遗物"
+    },
+    "VITRUVIAN_MINION": {
+      "name": "维特鲁威仆从",
+      "text": "名字中有“仆从”的卡牌造成双倍的伤害与格挡。",
+      "rarity": "商店遗物"
+    },
+    "BOUND_PHYLACTERY": {
+      "name": "缚魂命匣",
+      "text": "在你的回合开始时，召唤1",
+      "rarity": "初始遗物"
+    },
+    "PANTOGRAPH": {
+      "name": "缩放仪",
+      "text": "在Boss战开始时，回复25点生命。",
+      "rarity": "罕见遗物"
+    },
+    "YUMMY_COOKIE": {
+      "name": "美味饼干",
+      "text": "拾起时，升级4张牌。",
+      "rarity": "先古遗物"
+    },
+    "WINGED_BOOTS": {
+      "name": "羽翼之靴",
+      "text": "你在选择下一层的房间时有3次机会可以无视当前的路线。",
+      "rarity": "先古遗物"
+    },
+    "WING_CHARM": {
+      "name": "羽翼护符",
+      "text": "每次卡牌奖励中，都会有随机一张牌被附魔：迅捷1。",
+      "rarity": "商店遗物"
+    },
+    "FERTILIZER": {
+      "name": "肥料",
+      "text": "每当你生成悲伤时，获得1点力量。",
+      "rarity": "稀有遗物"
+    },
+    "DINGY_RUG": {
+      "name": "肮脏地毯",
+      "text": "卡牌奖励现在会包括无色牌。",
+      "rarity": "商店遗物"
+    },
+    "POWER_CELL": {
+      "name": "能量电池",
+      "text": "在每场战斗开始时，将2张耗能为0的卡牌从你的抽牌堆放入你的手牌。",
+      "rarity": "稀有遗物"
+    },
+    "PRESERVED_FOG": {
+      "name": "腌制活雾",
+      "text": "拾起时，从你的牌组中移除3张牌。将一张愚行加入你的牌组。",
+      "rarity": "先古遗物"
+    },
+    "BELT_BUCKLE": {
+      "name": "腰带扣",
+      "text": "当你没有药水时，你额外拥有2点敏捷。",
+      "rarity": "商店遗物"
+    },
+    "VAMBRACE": {
+      "name": "臂甲",
+      "text": "每场战斗中，你第一次从卡牌中获得的格挡值翻倍。",
+      "rarity": "罕见遗物"
+    },
+    "SELF_FORMING_CLAY": {
+      "name": "自成型黏土",
+      "text": "每当你在战斗中失去生命，就在下回合获得3点格挡。",
+      "rarity": "罕见遗物"
+    },
+    "CAPTAINS_WHEEL": {
+      "name": "舵盘",
+      "text": "在你的第三回合开始时，获得18点格挡。",
+      "rarity": "稀有遗物"
+    },
+    "HORN_CLEAT": {
+      "name": "船夹板",
+      "text": "在你的第二回合开始时，获得14点格挡。",
+      "rarity": "罕见遗物"
+    },
+    "BRILLIANT_SCARF": {
+      "name": "艳丽围巾",
+      "text": "你每回合从你的手牌打出的第6张牌可以被免费打出。",
+      "rarity": "先古遗物"
+    },
+    "METRONOME": {
+      "name": "节拍器",
+      "text": "每场战斗中你首次生成7个充能球时，对所有敌人造成30点伤害。",
+      "rarity": "稀有遗物"
+    },
+    "FESTIVE_POPPER": {
+      "name": "节日拉炮",
+      "text": "在每场战斗开始时，对所有敌人造成9点伤害。",
+      "rarity": "普通遗物"
+    },
+    "MANGO": {
+      "name": "芒果",
+      "text": "拾起时，将你的最大生命值提升14。",
+      "rarity": "稀有遗物"
+    },
+    "FAKE_MANGO": {
+      "name": "芒果？？？",
+      "text": "拾起时，将你的最大生命值提升3。",
+      "rarity": "事件遗物"
+    },
+    "POLLINOUS_CORE": {
+      "name": "花粉核心",
+      "text": "每4个回合，额外抽2张牌。",
+      "rarity": "事件遗物"
+    },
+    "FRAGRANT_MUSHROOM": {
+      "name": "芳香蘑菇",
+      "text": "拾起时，失去15点生命，然后随机升级2张牌。",
+      "rarity": "事件遗物"
+    },
+    "KUNAI": {
+      "name": "苦无",
+      "text": "你每在同一回合内打出3张攻击牌，就获得1点敏捷。",
+      "rarity": "稀有遗物"
+    },
+    "TORMENTOUS_COLLAR": {
+      "name": "苦痛项圈",
+      "text": "精英战斗开始时，给予所有敌人2层虚弱。",
+      "rarity": "事件遗物"
+    },
+    "STRAWBERRY": {
+      "name": "草莓",
+      "text": "拾起时，将你的最大生命值提升7。",
+      "rarity": "普通遗物"
+    },
+    "POTION_BELT": {
+      "name": "药水腰带",
+      "text": "拾起时，获得2个药水栏位。",
+      "rarity": "普通遗物"
+    },
+    "PHIAL_HOLSTER": {
+      "name": "药瓶皮套",
+      "text": "拾起时，获得1个药水栏位并获得2瓶随机药水。",
+      "rarity": "先古遗物"
+    },
+    "FRESNEL_LENS": {
+      "name": "菲涅耳透镜",
+      "text": "每当你将一张带有格挡的牌加入你的牌组时，为那张牌附魔：灵巧2",
+      "rarity": "事件遗物"
+    },
+    "NUTRITIOUS_SOUP": {
+      "name": "营养汤",
+      "text": "拾起时，为你牌组中的所有“打击”附魔：特兹卡塔拉的余烬",
+      "rarity": "先古遗物"
+    },
+    "NUTRITIOUS_OYSTER": {
+      "name": "营养牡蛎",
+      "text": "拾起时，将你的最大生命值提升11。",
+      "rarity": "先古遗物"
+    },
+    "FUNERARY_MASK": {
+      "name": "葬礼面具",
+      "text": "在每场战斗开始时，将3张灵魂加入你的抽牌堆。",
+      "rarity": "罕见遗物"
+    },
+    "RING_OF_THE_SNAKE": {
+      "name": "蛇之戒指",
+      "text": "在每场战斗开始时，额外抽2张牌。",
+      "rarity": "初始遗物"
+    },
+    "LIZARD_TAIL": {
+      "name": "蜥蜴尾巴",
+      "text": "当你的生命值将要降低至0或以下时，回复到最大生命值的50%（仅能起效一次）。",
+      "rarity": "稀有遗物"
+    },
+    "HELICAL_DART": {
+      "name": "螺线飞镖",
+      "text": "你每打出一张小刀，就在本回合获得1点敏捷。",
+      "rarity": "稀有遗物"
+    },
+    "BLOOD_SOAKED_ROSE": {
+      "name": "血染玫瑰",
+      "text": "拾起时，将1张执迷加入你的牌组。在回合开始时获得1点能量。",
+      "rarity": "先古遗物"
+    },
+    "CURSED_PEARL": {
+      "name": "诅咒珍珠",
+      "text": "拾起时，获得一张贪婪，获得333金币。",
+      "rarity": "先古遗物"
+    },
+    "STORYTELLER": {
+      "name": "说书人",
+      "text": "每场战斗开始时拥有12点瞄准。在你的回合结束时，获得3点瞄准。",
+      "rarity": "初始遗物"
+    },
+    "IVORY_TILE": {
+      "name": "象牙麻将牌",
+      "text": "每当你打出一张耗能大于等于3点能量的牌时，获得1点能量。",
+      "rarity": "稀有遗物"
+    },
+    "PHILOSOPHERS_STONE": {
+      "name": "贤者之石",
+      "text": "在每回合开始时获得1点能量。所有敌人初始获得1点力量。",
+      "rarity": "先古遗物"
+    },
+    "GAMBLING_CHIP": {
+      "name": "赌博筹码",
+      "text": "在每场战斗开始时，丢弃任意张牌，然后抽相同数量张牌。",
+      "rarity": "稀有遗物"
+    },
+    "BLESSED_ANTLER": {
+      "name": "赐福鹿角",
+      "text": "在每回合开始时获得1点能量。在战斗开始时，将3张晕眩放入你的抽牌堆。",
+      "rarity": "先古遗物"
+    },
+    "AKABEKO": {
+      "name": "赤牛",
+      "text": "在每场战斗开始时，获得8点活力。",
+      "rarity": "罕见遗物"
+    },
+    "PRAYER_WHEEL": {
+      "name": "转经轮",
+      "text": "普通敌人额外掉落一次卡牌奖励。",
+      "rarity": "稀有遗物"
+    },
+    "BOOMING_CONCH": {
+      "name": "轰鸣海螺",
+      "text": "在精英战的战斗开始时，额外抽2张牌并获得1点能量。",
+      "rarity": "先古遗物"
+    },
+    "MINI_REGENT": {
+      "name": "迷你储君",
+      "text": "每回合你第一次花费1颗辉星时，获得1点力量。",
+      "rarity": "稀有遗物"
+    },
+    "LOST_WISP": {
+      "name": "迷失鬼火",
+      "text": "你每打出一张能力牌，就对所有敌人造成8点伤害。",
+      "rarity": "事件遗物"
+    },
+    "THE_COURIER": {
+      "name": "送货员",
+      "text": "商人的卡牌、遗物和药水不再会卖光，并且所有商品打折20%。",
+      "rarity": "稀有遗物"
+    },
+    "CHOICES_PARADOX": {
+      "name": "选择悖论",
+      "text": "在每场战斗开始时，从5张随机牌中选择1张放入你的手牌。被选中的牌获得保留。",
+      "rarity": "先古遗物"
+    },
+    "FORGOTTEN_SOUL": {
+      "name": "遗忘之魂",
+      "text": "每当你消耗一张牌，随机对一名敌人造成1点伤害。",
+      "rarity": "事件遗物"
+    },
+    "VAJRA": {
+      "name": "金刚杵",
+      "text": "在每场战斗开始时，获得1点力量。",
+      "rarity": "普通遗物"
+    },
+    "JOSS_PAPER": {
+      "name": "金纸",
+      "text": "你每消耗5张牌，就抽1张牌。",
+      "rarity": "罕见遗物"
+    },
+    "GOLDEN_PEARL": {
+      "name": "金色珍珠",
+      "text": "拾起时，获得150金币。",
+      "rarity": "先古遗物"
+    },
+    "FISHING_ROD": {
+      "name": "钓鱼竿",
+      "text": "每3场普通战斗，随机升级你牌组中的一张牌。",
+      "rarity": "先古遗物"
+    },
+    "SAI": {
+      "name": "钗",
+      "text": "在你的回合开始时，获得7点格挡。",
+      "rarity": "先古遗物"
+    },
+    "PEN_NIB": {
+      "name": "钢笔尖",
+      "text": "你每打出的第10张攻击牌将会造成双倍伤害。",
+      "rarity": "罕见遗物"
+    },
+    "TUNGSTEN_ROD": {
+      "name": "钨合金棍",
+      "text": "你每次失去生命时，减少失去的生命值1点。",
+      "rarity": "稀有遗物"
+    },
+    "DIAMOND_DIADEM": {
+      "name": "钻石头冠",
+      "text": "战斗开始时获得20点格挡。你的格挡不会在你的第2回合开始前被移除。",
+      "rarity": "先古遗物"
+    },
+    "IRON_CLUB": {
+      "name": "铁棒",
+      "text": "你每打出4张牌，就抽1张牌。",
+      "rarity": "先古遗物"
+    },
+    "LEAD_PAPERWEIGHT": {
+      "name": "铅制镇纸",
+      "text": "拾起时，从2张无色牌中选择1张加入你的牌组。",
+      "rarity": "先古遗物"
+    },
+    "BRONZE_SCALES": {
+      "name": "铜质鳞片",
+      "text": "在每场战斗开始时，获得3点荆棘。",
+      "rarity": "普通遗物"
+    },
+    "TINGSHA": {
+      "name": "铜钹",
+      "text": "你每在你的回合丢弃一张牌，就对一名随机敌人造成3点伤害。",
+      "rarity": "罕见遗物"
+    },
+    "SHOVEL": {
+      "name": "铲子",
+      "text": "现在你可以在休息处挖掘遗物。",
+      "rarity": "稀有遗物"
+    },
+    "KUSARIGAMA": {
+      "name": "锁镰",
+      "text": "你每在同一回合内打出3张攻击牌，就随机对一名敌人造成6点伤害。",
+      "rarity": "罕见遗物"
+    },
+    "ANCHOR": {
+      "name": "锚",
+      "text": "每场战斗开始时获得10点格挡。",
+      "rarity": "普通遗物"
+    },
+    "FAKE_ANCHOR": {
+      "name": "锚？？？",
+      "text": "在每场战斗开始时，获得4点格挡。",
+      "rarity": "事件遗物"
+    },
+    "GOLD_PLATED_CABLES": {
+      "name": "镀金缆线",
+      "text": "你最右侧的充能球会额外触发一次被动效果。",
+      "rarity": "罕见遗物"
+    },
+    "RING_OF_THE_DRAKE": {
+      "name": "长蛇戒指",
+      "text": "在战斗开始时的前3个回合，你额外抽2张牌。",
+      "rarity": "初始遗物"
+    },
+    "SPARKLING_ROUGE": {
+      "name": "闪亮口红",
+      "text": "在你的第3回合开始时，获得1点力量和1点敏捷。",
+      "rarity": "罕见遗物"
+    },
+    "OCARINA": {
+      "name": "陶笛",
+      "text": "在每场战斗开始时，将一张随机“哇”、“啾”或“叽”牌加入你的手牌。",
+      "rarity": "罕见遗物"
+    },
+    "BREAD": {
+      "name": "面包",
+      "text": "在你的第一个回合开始时，失去2点能量。在其余的回合开始时，获得1点能量。",
+      "rarity": "商店遗物"
+    },
+    "MUSIC_BOX": {
+      "name": "音乐盒",
+      "text": "将你每回合打出的第一张攻击牌的一张虚无复制品加入你的手牌。",
+      "rarity": "先古遗物"
+    },
+    "TUNING_FORK": {
+      "name": "音叉",
+      "text": "你每打出10张技能牌，获得7点格挡。",
+      "rarity": "罕见遗物"
+    },
+    "LORDS_PARASOL": {
+      "name": "领主阳伞",
+      "text": "当你遇见商人时，立刻获得他所出售的所有物品。",
+      "rarity": "先古遗物"
+    },
+    "DAUGHTER_OF_THE_WIND": {
+      "name": "风的女儿",
+      "text": "每当你打出一张攻击牌时，获得1点格挡。",
+      "rarity": "事件遗物"
+    },
+    "BELLOWS": {
+      "name": "风箱",
+      "text": "你在每场战斗开始时的手牌，将被升级。",
+      "rarity": "稀有遗物"
+    },
+    "MEAL_TICKET": {
+      "name": "餐券",
+      "text": "每当你进入商店房间时，回复15点生命。",
+      "rarity": "普通遗物"
+    },
+    "INTIMIDATING_HELMET": {
+      "name": "骇人头盔",
+      "text": "每当你打出一张耗能大于等于2点能量的牌，获得4点格挡。",
+      "rarity": "稀有遗物"
+    },
+    "BONE_FLUTE": {
+      "name": "骨笛",
+      "text": "每当奥斯提攻击时，获得2点格挡。",
+      "rarity": "普通遗物"
+    },
+    "BONE_TEA": {
+      "name": "骨茶",
+      "text": "在你接下来的1场战斗开始时，升级你的初始手牌。",
+      "rarity": "事件遗物"
+    },
+    "SEAL_OF_GOLD": {
+      "name": "黄金印",
+      "text": "在你的回合开始时，花费3金币来获得1点能量。",
+      "rarity": "先古遗物"
+    },
+    "GOLDEN_COMPASS": {
+      "name": "黄金罗盘",
+      "text": "拾起时，将第2阶段的地图替换为一条特殊的直道。",
+      "rarity": "先古遗物"
+    },
+    "BLACK_STAR": {
+      "name": "黑星",
+      "text": "精英敌人在被打败时多掉落一件遗物。",
+      "rarity": "先古遗物"
+    },
+    "BLACK_BLOOD": {
+      "name": "黑暗之血",
+      "text": "在战斗结束时，回复12点生命。",
+      "rarity": "初始遗物"
+    },
+    "OBSIDIAN_VICE": {
+      "name": "黑曜石钳子",
+      "text": "在你的回合结束时，你的手牌中每有一张牌，就随机对一名敌人造成1点伤害。",
+      "rarity": "事件遗物"
+    },
+    "DARKSTONE_PERIAPT": {
+      "name": "黑石护符",
+      "text": "每当你获得一张诅咒，就将你的最大生命值提升6。",
+      "rarity": "事件遗物"
+    }
+  },
+  "potion": {
+    "REGEN_POTION": {
+      "name": "再生药水",
+      "text": "获得5层再生。",
+      "rarity": "罕见"
+    },
+    "STRENGTH_POTION": {
+      "name": "力量药水",
+      "text": "获得2点力量。",
+      "rarity": "普通"
+    },
+    "GLOWWATER_POTION": {
+      "name": "发光水",
+      "text": "消耗你的手牌。抽10张牌。",
+      "rarity": "事件"
+    },
+    "FORTIFIER": {
+      "name": "固化药水",
+      "text": "将你的格挡变为三倍。",
+      "rarity": "罕见"
+    },
+    "SOLDIERS_STEW": {
+      "name": "士兵炖汤",
+      "text": "在本场战斗中，所有名字中有“打击”的牌获得重放：1。",
+      "rarity": "稀有"
+    },
+    "DUPLICATOR": {
+      "name": "复制药水",
+      "text": "本回合，你打出的下一张牌会额外打出一次。",
+      "rarity": "罕见"
+    },
+    "COSMIC_CONCOCTION": {
+      "name": "宇宙药剂",
+      "text": "将3张升级的无色牌加入你的手牌。",
+      "rarity": "稀有"
+    },
+    "POT_OF_GHOULS": {
+      "name": "尸鬼瓮",
+      "text": "将2张灵魂加入你的手牌。",
+      "rarity": "稀有"
+    },
+    "CRYSTALLINE_EUPHORIA": {
+      "name": "幸福结晶",
+      "text": "将3张喜悦加入你的手牌。 用悲伤填满你的手牌。",
+      "rarity": "稀有"
+    },
+    "LUCKY_TONIC": {
+      "name": "幸运补剂",
+      "text": "获得1层缓冲。",
+      "rarity": "稀有"
+    },
+    "SNECKO_OIL": {
+      "name": "异蛇之油",
+      "text": "抽7张牌。在本回合随机化你手牌中所有牌的耗能。",
+      "rarity": "稀有"
+    },
+    "FYSH_OIL": {
+      "name": "异鱼之油",
+      "text": "获得1点力量和1点敏捷。",
+      "rarity": "罕见"
+    },
+    "POTION_OF_CAPACITY": {
+      "name": "扩容药水",
+      "text": "获得2个充能球栏位。",
+      "rarity": "罕见"
+    },
+    "SKILL_POTION": {
+      "name": "技能药水",
+      "text": "从3张随机技能牌中选择1张加入你的手牌。这张牌在本回合可以免费打出。",
+      "rarity": "普通"
+    },
+    "ATTACK_POTION": {
+      "name": "攻击药水",
+      "text": "从3张随机攻击牌中选择1张加入你的手牌。这张牌在本回合可以免费打出。",
+      "rarity": "普通"
+    },
+    "DEXTERITY_POTION": {
+      "name": "敏捷药水",
+      "text": "获得2点敏捷。",
+      "rarity": "普通"
+    },
+    "COLORLESS_POTION": {
+      "name": "无色药水",
+      "text": "从3张随机无色牌中选择1张加入你的手牌。这张牌在本回合可以免费打出。",
+      "rarity": "普通"
+    },
+    "CLARITY": {
+      "name": "明晰提取物",
+      "text": "抽1张牌。在你的下3个回合开始时，额外抽1张牌。",
+      "rarity": "罕见"
+    },
+    "RADIANT_TINCTURE": {
+      "name": "明耀酊剂",
+      "text": "获得1点能量。在你的下3个回合开始时，额外获得1点能量。",
+      "rarity": "罕见"
+    },
+    "VULNERABLE_POTION": {
+      "name": "易伤药水",
+      "text": "给予3层易伤。",
+      "rarity": "普通"
+    },
+    "STAR_POTION": {
+      "name": "星星药水",
+      "text": "获得3颗辉星。",
+      "rarity": "普通"
+    },
+    "FRUIT_JUICE": {
+      "name": "果汁",
+      "text": "获得5点最大生命值。",
+      "rarity": "稀有"
+    },
+    "BLOCK_POTION": {
+      "name": "格挡药水",
+      "text": "获得12点格挡。",
+      "rarity": "普通"
+    },
+    "OROBIC_ACID": {
+      "name": "欧洛巴斯之酸",
+      "text": "往你的手牌中加入一张随机攻击牌、一张随机技能牌和一张随机能力牌。这些牌在本回合免费。",
+      "rarity": "稀有"
+    },
+    "POISON_POTION": {
+      "name": "毒药水",
+      "text": "给予6层中毒。",
+      "rarity": "普通"
+    },
+    "FOUL_POTION": {
+      "name": "污浊药水",
+      "text": "对所有玩家和敌人造成12点伤害。 也可以投掷给商人换取100金币。",
+      "rarity": "事件"
+    },
+    "LIQUID_BRONZE": {
+      "name": "流动铜液",
+      "text": "获得3点荆棘。",
+      "rarity": "罕见"
+    },
+    "POWDERED_DEMISE": {
+      "name": "消亡粉末",
+      "text": "敌人在自身的每个回合结束时，失去9点生命。",
+      "rarity": "罕见"
+    },
+    "LIQUID_MEMORIES": {
+      "name": "液态记忆",
+      "text": "将你弃牌堆中的一张牌放入你的手牌。这张牌在本回合可以免费打出。",
+      "rarity": "稀有"
+    },
+    "ENTROPIC_BREW": {
+      "name": "混沌药水",
+      "text": "在所有空药水栏位中获得随机药水。",
+      "rarity": "稀有"
+    },
+    "FIRE_POTION": {
+      "name": "火焰药水",
+      "text": "造成20点伤害。",
+      "rarity": "普通"
+    },
+    "ASHWATER": {
+      "name": "灰水",
+      "text": "消耗你手牌中的任意张牌。",
+      "rarity": "罕见"
+    },
+    "POTION_OF_DOOM": {
+      "name": "灾厄药水",
+      "text": "给予33层灾厄。",
+      "rarity": "普通"
+    },
+    "BLESSING_OF_THE_FORGE": {
+      "name": "熔炉的祝福",
+      "text": "在本场战斗中升级你手牌中的所有牌。",
+      "rarity": "罕见"
+    },
+    "EXPLOSIVE_AMPOULE": {
+      "name": "爆炸安瓿",
+      "text": "对所有敌人造成10点伤害。",
+      "rarity": "普通"
+    },
+    "CUNNING_POTION": {
+      "name": "狡诈药水",
+      "text": "将3张小刀+加入你的手牌。",
+      "rarity": "罕见"
+    },
+    "KINGS_COURAGE": {
+      "name": "王之勇气",
+      "text": "铸造15。",
+      "rarity": "罕见"
+    },
+    "FAIRY_IN_A_BOTTLE": {
+      "name": "瓶中精灵",
+      "text": "当你的生命值将被减少至0或以下时，改为丢弃这瓶药水，然后将你回复到你最大生命值的30%。",
+      "rarity": "稀有"
+    },
+    "SHIP_IN_A_BOTTLE": {
+      "name": "瓶中船",
+      "text": "获得10点格挡。在下个回合开始时获得10点格挡。",
+      "rarity": "稀有"
+    },
+    "BOTTLED_SONG": {
+      "name": "瓶装歌曲",
+      "text": "将随机“哇”牌、“啾”牌和“叽”牌各一张加入你的手牌。这些牌在本回合可以免费打出。",
+      "rarity": "罕见"
+    },
+    "BOTTLED_POTENTIAL": {
+      "name": "瓶装潜能",
+      "text": "将你的所有牌洗入你的抽牌堆。抽5张牌。",
+      "rarity": "稀有"
+    },
+    "BEETLE_JUICE": {
+      "name": "甲虫汁",
+      "text": "敌人的攻击在下4个回合中造成的伤害减少30%。",
+      "rarity": "稀有"
+    },
+    "CURE_ALL": {
+      "name": "痊愈药水",
+      "text": "获得1点能量。抽2张牌。",
+      "rarity": "罕见"
+    },
+    "TOUCH_OF_INSANITY": {
+      "name": "癫狂之触",
+      "text": "选择你手牌中的一张牌，使其在本场战斗可以免费打出。",
+      "rarity": "罕见"
+    },
+    "STABLE_SERUM": {
+      "name": "稳定血清",
+      "text": "保留你的手牌2回合。",
+      "rarity": "罕见"
+    },
+    "PRECISION_POTION": {
+      "name": "精密药水",
+      "text": "获得21点瞄准。",
+      "rarity": "普通"
+    },
+    "DISTILLED_CHAOS": {
+      "name": "精炼混沌",
+      "text": "打出你抽牌堆顶部的3张牌。",
+      "rarity": "稀有"
+    },
+    "POTION_OF_BINDING": {
+      "name": "缚魂药水",
+      "text": "给予所有敌人1层虚弱和1层易伤。",
+      "rarity": "罕见"
+    },
+    "GHOST_IN_A_JAR": {
+      "name": "罐装幽灵",
+      "text": "获得1层无实体。",
+      "rarity": "稀有"
+    },
+    "FLEX_POTION": {
+      "name": "肌肉药水",
+      "text": "获得5点力量。在你的这个回合结束时，失去5点力量。",
+      "rarity": "普通"
+    },
+    "POWER_POTION": {
+      "name": "能力药水",
+      "text": "从3张随机能力牌中选择1张加入你的手牌。这张牌在本回合可以免费打出。",
+      "rarity": "普通"
+    },
+    "ENERGY_POTION": {
+      "name": "能量药水",
+      "text": "获得2点能量。",
+      "rarity": "普通"
+    },
+    "POTION_SHAPED_ROCK": {
+      "name": "药水形状的石头",
+      "text": "造成15点伤害。",
+      "rarity": "衍生"
+    },
+    "WEAK_POTION": {
+      "name": "虚弱药水",
+      "text": "给予3层虚弱。",
+      "rarity": "普通"
+    },
+    "GAMBLERS_BREW": {
+      "name": "赌徒特酿",
+      "text": "丢弃任意张牌，然后抽相同数量的牌。",
+      "rarity": "罕见"
+    },
+    "GIGANTIFICATION_POTION": {
+      "name": "超巨化药水",
+      "text": "你打出的下一张攻击牌将会造成三倍伤害。",
+      "rarity": "稀有"
+    },
+    "SWIFT_POTION": {
+      "name": "迅捷药水",
+      "text": "抽3张牌。",
+      "rarity": "普通"
+    },
+    "SPEED_POTION": {
+      "name": "速度药水",
+      "text": "获得5点敏捷。在你的这个回合结束时，失去5点敏捷。",
+      "rarity": "普通"
+    },
+    "HEART_OF_IRON": {
+      "name": "铁心药水",
+      "text": "获得7层覆甲。",
+      "rarity": "罕见"
+    },
+    "SHACKLING_POTION": {
+      "name": "镣铐药水",
+      "text": "所有敌人在这个回合失去7点力量。",
+      "rarity": "稀有"
+    },
+    "FOCUS_POTION": {
+      "name": "集中药水",
+      "text": "获得2点集中。",
+      "rarity": "普通"
+    },
+    "DROPLET_OF_PRECOGNITION": {
+      "name": "预知之滴",
+      "text": "选择你抽牌堆中的一张牌加入你的手牌。",
+      "rarity": "稀有"
+    },
+    "MAZALETHS_GIFT": {
+      "name": "马萨雷斯的赠礼",
+      "text": "获得1层仪式。",
+      "rarity": "稀有"
+    },
+    "BONE_BREW": {
+      "name": "骨头酿",
+      "text": "召唤15。",
+      "rarity": "罕见"
+    },
+    "BLOOD_POTION": {
+      "name": "鲜血药水",
+      "text": "回复你最大生命值的20%。",
+      "rarity": "普通"
+    },
+    "ESSENCE_OF_DARKNESS": {
+      "name": "黑暗精华",
+      "text": "生成你充能球栏位数量个黑暗充能球。",
+      "rarity": "稀有"
+    },
+    "AMBERGRIS": {
+      "name": "龙涎香",
+      "text": "回复你最大生命值的50%。在战斗中使用时，额外进行一个回合。",
+      "rarity": "事件"
+    }
+  },
+  "enchantment": {
+    "ADROIT": {
+      "name": "伶俐",
+      "text": "获得X点格挡。",
+      "rarity": ""
+    },
+    "CLONE": {
+      "name": "克隆",
+      "text": "这张牌能在休息处被复制。",
+      "rarity": ""
+    },
+    "CORRUPTED": {
+      "name": "腐化",
+      "text": "造成的伤害增加50%，但会失去2生命。",
+      "rarity": ""
+    },
+    "GLAM": {
+      "name": "华彩",
+      "text": "这张牌每场战斗能够重放一次。",
+      "rarity": ""
+    },
+    "GOOPY": {
+      "name": "黏糊",
+      "text": "这张牌获得消耗。当被打出时，这张牌的格挡值永久增加1点。",
+      "rarity": ""
+    },
+    "IMBUED": {
+      "name": "注能",
+      "text": "这张牌在每场战斗开始时自动打出。",
+      "rarity": ""
+    },
+    "INKY": {
+      "name": "墨影",
+      "text": "这张牌造成1层虚弱。",
+      "rarity": ""
+    },
+    "INSTINCT": {
+      "name": "本能",
+      "text": "这张牌的攻击伤害翻倍。",
+      "rarity": ""
+    },
+    "MOMENTUM": {
+      "name": "动量",
+      "text": "在本场战斗中，每次打出就增加这张牌的攻击伤害X点。",
+      "rarity": ""
+    },
+    "NIMBLE": {
+      "name": "灵巧",
+      "text": "这张牌获得的格挡值增加X点。",
+      "rarity": ""
+    },
+    "PERFECT_FIT": {
+      "name": "完美契合",
+      "text": "每当这张牌要被洗入抽牌堆时，将其放在抽牌堆顶。",
+      "rarity": ""
+    },
+    "ROYALLY_APPROVED": {
+      "name": "王室认证",
+      "text": "这张牌拥有固有和保留。",
+      "rarity": ""
+    },
+    "SHARP": {
+      "name": "锋利",
+      "text": "这张牌上的伤害值增加X点。",
+      "rarity": ""
+    },
+    "SLITHER": {
+      "name": "蛇行",
+      "text": "当你抽到这张牌时，使其耗能在0到3之间随机变化。",
+      "rarity": ""
+    },
+    "SLUMBERING_ESSENCE": {
+      "name": "沉眠精华",
+      "text": "回合结束时，如果这张牌在你的手牌中，则将其耗能降低1点，直到其被打出。",
+      "rarity": ""
+    },
+    "SOULS_POWER": {
+      "name": "灵魂之力",
+      "text": "这张牌失去消耗。",
+      "rarity": ""
+    },
+    "SOWN": {
+      "name": "播种",
+      "text": "你在每场战斗中第一次打出这张牌时，获得[energy:X]。",
+      "rarity": ""
+    },
+    "SPIRAL": {
+      "name": "涡旋",
+      "text": "这张牌获得重放1。",
+      "rarity": ""
+    },
+    "STEADY": {
+      "name": "稳定",
+      "text": "这张牌获得保留。",
+      "rarity": ""
+    },
+    "SWIFT": {
+      "name": "迅速",
+      "text": "你第一次打出这张牌时，抽X张牌。",
+      "rarity": ""
+    },
+    "TEZCATARAS_EMBER": {
+      "name": "特兹卡塔拉的余烬",
+      "text": "耗能为0，造成3点额外伤害，且获得永恒。",
+      "rarity": ""
+    },
+    "VIGOROUS": {
+      "name": "活力",
+      "text": "第一次打出这张牌时，造成X点额外伤害。",
+      "rarity": ""
+    }
+  },
+  "orb": {
+    "DARK_ORB": {
+      "name": "黑暗",
+      "text": "被动：回合结束时，将这个充能球的伤害增加6。 激发：对生命值最少的敌人造成6点伤害。",
+      "rarity": ""
+    },
+    "FROST_ORB": {
+      "name": "冰霜",
+      "text": "被动：在回合结束时，获得2点格挡。 激发：获得5点格挡。",
+      "rarity": ""
+    },
+    "GLASS_ORB": {
+      "name": "玻璃",
+      "text": "被动：在回合结束时，对所有敌人造成4点伤害，然后将这个充能球的数值减少1。 激发：对所有敌人造成8点伤害。",
+      "rarity": ""
+    },
+    "LIGHTNING_ORB": {
+      "name": "闪电",
+      "text": "被动：回合结束时，对一名随机敌人造成3点伤害。 激发：对一名随机敌人造成8点伤害。",
+      "rarity": ""
+    },
+    "PLASMA_ORB": {
+      "name": "等离子",
+      "text": "被动：回合开始时， 获得1点能量。 激发：获得2点能量。 等离子充能球不受集中影响。",
+      "rarity": ""
+    }
+  },
+  "monster": {
+    "AEONGLASS": {
+      "name": "永世沙漏",
+      "text": "",
+      "rarity": ""
+    },
+    "ARCHITECT": {
+      "name": "建筑师",
+      "text": "",
+      "rarity": ""
+    },
+    "ASSASSIN_RUBY_RAIDER": {
+      "name": "劫掠者刺客",
+      "text": "",
+      "rarity": ""
+    },
+    "AXE_RUBY_RAIDER": {
+      "name": "劫掠者斧手",
+      "text": "",
+      "rarity": ""
+    },
+    "AXEBOT": {
+      "name": "巨斧机器人",
+      "text": "",
+      "rarity": ""
+    },
+    "BATTLE_FRIEND_V1": {
+      "name": "战斗好伙伴V1.0",
+      "text": "",
+      "rarity": ""
+    },
+    "BATTLE_FRIEND_V2": {
+      "name": "战斗好伙伴V2.0",
+      "text": "",
+      "rarity": ""
+    },
+    "BATTLE_FRIEND_V3": {
+      "name": "战斗好伙伴V3.0",
+      "text": "",
+      "rarity": ""
+    },
+    "BOWLBUG_EGG": {
+      "name": "盛碗虫（卵）",
+      "text": "",
+      "rarity": ""
+    },
+    "BOWLBUG_NECTAR": {
+      "name": "盛碗虫（蜜）",
+      "text": "",
+      "rarity": ""
+    },
+    "BOWLBUG_ROCK": {
+      "name": "盛碗虫（石）",
+      "text": "",
+      "rarity": ""
+    },
+    "BOWLBUG_SILK": {
+      "name": "盛碗虫（丝）",
+      "text": "",
+      "rarity": ""
+    },
+    "BRUTE_RUBY_RAIDER": {
+      "name": "劫掠者暴徒",
+      "text": "",
+      "rarity": ""
+    },
+    "BYGONE_EFFIGY": {
+      "name": "旧日雕像",
+      "text": "",
+      "rarity": ""
+    },
+    "BYRDINE_MONSTER": {
+      "name": "小异鸟",
+      "text": "",
+      "rarity": ""
+    },
+    "BYRDONIS": {
+      "name": "多尼斯异鸟",
+      "text": "",
+      "rarity": ""
+    },
+    "BYRDPIP": {
+      "name": "异鸟宝宝",
+      "text": "",
+      "rarity": ""
+    },
+    "CALCIFIED_CULTIST": {
+      "name": "钙化邪教徒",
+      "text": "",
+      "rarity": ""
+    },
+    "CEREMONIAL_BEAST": {
+      "name": "仪式兽",
+      "text": "",
+      "rarity": ""
+    },
+    "CHOMPER": {
+      "name": "啃咬机",
+      "text": "",
+      "rarity": ""
+    },
+    "CORPSE_SLUG": {
+      "name": "噬尸蛞蝓",
+      "text": "",
+      "rarity": ""
+    },
+    "CROSSBOW_RUBY_RAIDER": {
+      "name": "劫掠者弩手",
+      "text": "",
+      "rarity": ""
+    },
+    "CRUSHER": {
+      "name": "碾碎爪",
+      "text": "",
+      "rarity": ""
+    },
+    "CUBEX_CONSTRUCT": {
+      "name": "方柱构装体",
+      "text": "",
+      "rarity": ""
+    },
+    "DAMP_CULTIST": {
+      "name": "潮湿邪教徒",
+      "text": "",
+      "rarity": ""
+    },
+    "DECIMILLIPEDE_SEGMENT": {
+      "name": "残杀千足虫",
+      "text": "",
+      "rarity": ""
+    },
+    "DEVOTED_SCULPTOR": {
+      "name": "虔诚雕刻师",
+      "text": "",
+      "rarity": ""
+    },
+    "ENTOMANCER": {
+      "name": "蜂群术士",
+      "text": "",
+      "rarity": ""
+    },
+    "EXOSKELETON": {
+      "name": "外骨骼虫",
+      "text": "",
+      "rarity": ""
+    },
+    "EYE_WITH_TEETH": {
+      "name": "利齿之眼",
+      "text": "",
+      "rarity": ""
+    },
+    "FABRICATOR": {
+      "name": "组装师",
+      "text": "",
+      "rarity": ""
+    },
+    "FAKE_MERCHANT_MONSTER": {
+      "name": "商人？？？",
+      "text": "",
+      "rarity": ""
+    },
+    "FAT_GREMLIN": {
+      "name": "胖地精",
+      "text": "",
+      "rarity": ""
+    },
+    "FLAIL_KNIGHT": {
+      "name": "连枷骑士",
+      "text": "",
+      "rarity": ""
+    },
+    "FLYCONID": {
+      "name": "飞蝇菌子",
+      "text": "",
+      "rarity": ""
+    },
+    "FOGMOG": {
+      "name": "雾菇",
+      "text": "",
+      "rarity": ""
+    },
+    "FOSSIL_STALKER": {
+      "name": "化石追踪者",
+      "text": "",
+      "rarity": ""
+    },
+    "FROG_KNIGHT": {
+      "name": "青蛙骑士",
+      "text": "",
+      "rarity": ""
+    },
+    "FUZZY_WURM_CRAWLER": {
+      "name": "毛绒伏地虫",
+      "text": "",
+      "rarity": ""
+    },
+    "GAS_BOMB": {
+      "name": "气态炸弹",
+      "text": "",
+      "rarity": ""
+    },
+    "GLOBE_HEAD": {
+      "name": "电球头",
+      "text": "",
+      "rarity": ""
+    },
+    "GREMLIN_MERC": {
+      "name": "地精佣兵",
+      "text": "",
+      "rarity": ""
+    },
+    "GUARDBOT": {
+      "name": "守护机器人",
+      "text": "",
+      "rarity": ""
+    },
+    "HAUNTED_SHIP": {
+      "name": "幽灵船",
+      "text": "",
+      "rarity": ""
+    },
+    "HUNTER_KILLER": {
+      "name": "猎人杀手",
+      "text": "",
+      "rarity": ""
+    },
+    "INFESTED_PRISM": {
+      "name": "感染棱柱",
+      "text": "",
+      "rarity": ""
+    },
+    "INKLET": {
+      "name": "墨宝",
+      "text": "",
+      "rarity": ""
+    },
+    "KIN_FOLLOWER": {
+      "name": "同族信徒",
+      "text": "",
+      "rarity": ""
+    },
+    "KIN_PRIEST": {
+      "name": "同族神官",
+      "text": "",
+      "rarity": ""
+    },
+    "KNOWLEDGE_DEMON": {
+      "name": "知识恶魔",
+      "text": "",
+      "rarity": ""
+    },
+    "LAGAVULIN_MATRIARCH": {
+      "name": "乐加维林族母",
+      "text": "",
+      "rarity": ""
+    },
+    "LEAF_SLIME_M": {
+      "name": "树叶史莱姆（中）",
+      "text": "",
+      "rarity": ""
+    },
+    "LEAF_SLIME_S": {
+      "name": "树叶史莱姆（小）",
+      "text": "",
+      "rarity": ""
+    },
+    "LIVING_FOG": {
+      "name": "活雾",
+      "text": "",
+      "rarity": ""
+    },
+    "LIVING_SHIELD": {
+      "name": "活体盾",
+      "text": "",
+      "rarity": ""
+    },
+    "LOUSE_PROGENITOR": {
+      "name": "虱虫之祖",
+      "text": "",
+      "rarity": ""
+    },
+    "MAGI_KNIGHT": {
+      "name": "魔法骑士",
+      "text": "",
+      "rarity": ""
+    },
+    "MAWLER": {
+      "name": "蛮兽",
+      "text": "",
+      "rarity": ""
+    },
+    "MECHA_KNIGHT": {
+      "name": "机甲骑士",
+      "text": "",
+      "rarity": ""
+    },
+    "MYTE": {
+      "name": "异螨",
+      "text": "",
+      "rarity": ""
+    },
+    "NIBBIT": {
+      "name": "小啃兽",
+      "text": "",
+      "rarity": ""
+    },
+    "NOISEBOT": {
+      "name": "噪音机器人",
+      "text": "",
+      "rarity": ""
+    },
+    "OSTY": {
+      "name": "奥斯提",
+      "text": "",
+      "rarity": ""
+    },
+    "OVICOPTER": {
+      "name": "直飞产卵虫",
+      "text": "",
+      "rarity": ""
+    },
+    "OWL_MAGISTRATE": {
+      "name": "猫头鹰法官",
+      "text": "",
+      "rarity": ""
+    },
+    "PAELS_LEGION": {
+      "name": "佩尔的士兵",
+      "text": "",
+      "rarity": ""
+    },
+    "PARAFRIGHT": {
+      "name": "寄生惧魔",
+      "text": "",
+      "rarity": ""
+    },
+    "PHANTASMAL_GARDENER": {
+      "name": "花园幽灵鳗",
+      "text": "",
+      "rarity": ""
+    },
+    "PHROG_PARASITE": {
+      "name": "异蛙寄生虫",
+      "text": "",
+      "rarity": ""
+    },
+    "PUNCH_CONSTRUCT": {
+      "name": "拳击构装体",
+      "text": "",
+      "rarity": ""
+    },
+    "QUEEN": {
+      "name": "女王",
+      "text": "",
+      "rarity": ""
+    },
+    "ROCKET": {
+      "name": "火箭",
+      "text": "",
+      "rarity": ""
+    },
+    "SCROLL_OF_BITING": {
+      "name": "咬人卷轴",
+      "text": "",
+      "rarity": ""
+    },
+    "SEAPUNK": {
+      "name": "海洋混混",
+      "text": "",
+      "rarity": ""
+    },
+    "SEWER_CLAM": {
+      "name": "下水道蚌",
+      "text": "",
+      "rarity": ""
+    },
+    "SHRINKER_BEETLE": {
+      "name": "缩小甲虫",
+      "text": "",
+      "rarity": ""
+    },
+    "SKULKING_COLONY": {
+      "name": "鬼祟珊瑚群",
+      "text": "",
+      "rarity": ""
+    },
+    "SLIMED_BERSERKER": {
+      "name": "史莱姆狂战士",
+      "text": "",
+      "rarity": ""
+    },
+    "SLITHERING_STRANGLER": {
+      "name": "蛇行扼杀者",
+      "text": "",
+      "rarity": ""
+    },
+    "SLUDGE_SPINNER": {
+      "name": "淤泥旋螺",
+      "text": "",
+      "rarity": ""
+    },
+    "SLUMBERING_BEETLE": {
+      "name": "熟睡甲虫",
+      "text": "",
+      "rarity": ""
+    },
+    "SNAPPING_JAXFRUIT": {
+      "name": "闪光贾克斯果",
+      "text": "",
+      "rarity": ""
+    },
+    "SNEAKY_GREMLIN": {
+      "name": "卑鄙地精",
+      "text": "",
+      "rarity": ""
+    },
+    "SOUL_FYSH": {
+      "name": "灵魂异鱼",
+      "text": "",
+      "rarity": ""
+    },
+    "SOUL_NEXUS": {
+      "name": "灵魂枢纽",
+      "text": "",
+      "rarity": ""
+    },
+    "SPECTRAL_KNIGHT": {
+      "name": "幽灵骑士",
+      "text": "",
+      "rarity": ""
+    },
+    "SPINY_TOAD": {
+      "name": "棘刺蟾蜍",
+      "text": "",
+      "rarity": ""
+    },
+    "STABBOT": {
+      "name": "戳刺机器人",
+      "text": "",
+      "rarity": ""
+    },
+    "TERROR_EEL": {
+      "name": "骇鳗",
+      "text": "",
+      "rarity": ""
+    },
+    "TEST_SUBJECT": {
+      "name": "实验体 #C14",
+      "text": "",
+      "rarity": ""
+    },
+    "THE_ADVERSARY_MK_ONE": {
+      "name": "对手1型",
+      "text": "",
+      "rarity": ""
+    },
+    "THE_ADVERSARY_MK_THREE": {
+      "name": "对手3型",
+      "text": "",
+      "rarity": ""
+    },
+    "THE_ADVERSARY_MK_TWO": {
+      "name": "对手2型",
+      "text": "",
+      "rarity": ""
+    },
+    "THE_FORGOTTEN": {
+      "name": "遗忘之物",
+      "text": "",
+      "rarity": ""
+    },
+    "THE_INSATIABLE": {
+      "name": "无厌沙虫",
+      "text": "",
+      "rarity": ""
+    },
+    "THE_LOST": {
+      "name": "失落之物",
+      "text": "",
+      "rarity": ""
+    },
+    "THE_OBSCURA": {
+      "name": "胧光怪",
+      "text": "",
+      "rarity": ""
+    },
+    "THIEVING_HOPPER": {
+      "name": "偷窃草蜢",
+      "text": "",
+      "rarity": ""
+    },
+    "TOADPOLE": {
+      "name": "蟾蜍蝌蚪",
+      "text": "",
+      "rarity": ""
+    },
+    "TORCH_HEAD_AMALGAM": {
+      "name": "火炬头聚合体",
+      "text": "",
+      "rarity": ""
+    },
+    "TOUGH_EGG": {
+      "name": "结实的卵",
+      "text": "",
+      "rarity": ""
+    },
+    "TRACKER_RUBY_RAIDER": {
+      "name": "劫掠者追踪手",
+      "text": "",
+      "rarity": ""
+    },
+    "TUNNELER": {
+      "name": "地道虫",
+      "text": "",
+      "rarity": ""
+    },
+    "TURRET_OPERATOR": {
+      "name": "高塔炮手",
+      "text": "",
+      "rarity": ""
+    },
+    "TWIG_SLIME_M": {
+      "name": "树枝史莱姆（中）",
+      "text": "",
+      "rarity": ""
+    },
+    "TWIG_SLIME_S": {
+      "name": "树枝史莱姆（小）",
+      "text": "",
+      "rarity": ""
+    },
+    "TWO_TAILED_RAT": {
+      "name": "双尾鼠",
+      "text": "",
+      "rarity": ""
+    },
+    "VANTOM": {
+      "name": "墨影幻灵",
+      "text": "",
+      "rarity": ""
+    },
+    "VINE_SHAMBLER": {
+      "name": "藤蔓蹒跚者",
+      "text": "",
+      "rarity": ""
+    },
+    "WATERFALL_GIANT": {
+      "name": "瀑布巨兽",
+      "text": "",
+      "rarity": ""
+    },
+    "WRIGGLER": {
+      "name": "扭动虫",
+      "text": "",
+      "rarity": ""
+    },
+    "WUPPY": {
+      "name": "瓦皮",
+      "text": "",
+      "rarity": ""
+    },
+    "ZAPBOT": {
+      "name": "电击机器人",
+      "text": "",
+      "rarity": ""
+    },
+    "MYSTERIOUS_KNIGHT": {
+      "name": "神秘骑士",
+      "text": "",
+      "rarity": ""
+    }
+  },
+  "affliction": {
+    "BOUND": {
+      "name": "魂缚",
+      "text": "每回合只能打出1张魂缚卡牌。卡牌会在回合结束时失去魂缚。",
+      "rarity": ""
+    },
+    "ENTANGLED": {
+      "name": "缠身",
+      "text": "1点能量耗能增加1。",
+      "rarity": ""
+    },
+    "GALVANIZED": {
+      "name": "流电",
+      "text": "打出这张牌时受到X点伤害。",
+      "rarity": ""
+    },
+    "HEXED": {
+      "name": "邪咒",
+      "text": "这张牌获得虚无。",
+      "rarity": ""
+    },
+    "RINGING": {
+      "name": "昏眩",
+      "text": "你在本回合只能打出1张牌。",
+      "rarity": ""
+    },
+    "SMOG": {
+      "name": "烟雾",
+      "text": "你在本回合无法再打出更多技能牌。回合结束时消除。",
+      "rarity": ""
+    },
+    "TAINTED": {
+      "name": "污染",
+      "text": "打出时获得X层污染。",
+      "rarity": ""
+    }
+  },
+  "power": {
+    "ACCELERANT": {
+      "name": "触媒",
+      "text": "中毒会多触发一次。",
+      "rarity": ""
+    },
+    "ACCURACY": {
+      "name": "精准",
+      "text": "小刀造成额外伤害。",
+      "rarity": ""
+    },
+    "ADAPTABLE": {
+      "name": "适者生存",
+      "text": "当this creature将要被击败时，它会复活变得更加强大。",
+      "rarity": ""
+    },
+    "AEONGLASS_DOMINION": {
+      "name": "永世沙漏的支配",
+      "text": "在你的回合开始时，将1张凋萎添加到你的抽牌堆顶。",
+      "rarity": ""
+    },
+    "AFTERIMAGE": {
+      "name": "余像",
+      "text": "你每打出一张牌，都获得1点格挡。",
+      "rarity": ""
+    },
+    "AGGRESSION": {
+      "name": "好勇斗狠",
+      "text": "在你的回合开始时，将你弃牌堆的一张随机攻击牌放入你的手牌并将其在本场战斗中升级。",
+      "rarity": ""
+    },
+    "AIM": {
+      "name": "瞄准",
+      "text": "你的下一支箭矢造成额外伤害。",
+      "rarity": ""
+    },
+    "ALL_IS_WELL": {
+      "name": "万事无忧",
+      "text": "每当你生成一张悲伤时，获得4点格挡。",
+      "rarity": ""
+    },
+    "AMNESIA": {
+      "name": "失忆",
+      "text": "本回合，少抽2张牌并失去1点能量。",
+      "rarity": ""
+    },
+    "ARCHERY": {
+      "name": "箭术",
+      "text": "在你的回合开始时，获得6点瞄准。",
+      "rarity": ""
+    },
+    "ARSENAL": {
+      "name": "武器库",
+      "text": "每当你生成一张牌，就获得1点力量。",
+      "rarity": ""
+    },
+    "ARTIFACT": {
+      "name": "人工制品",
+      "text": "免疫负面效果。",
+      "rarity": ""
+    },
+    "ASLEEP": {
+      "name": "沉睡",
+      "text": "在失去生命时或在回合后苏醒。",
+      "rarity": ""
+    },
+    "AUTOMATION": {
+      "name": "自动化",
+      "text": "你每抽10张牌时，获得1点能量。",
+      "rarity": ""
+    },
+    "BACK_ATTACK_LEFT": {
+      "name": "后方攻击",
+      "text": "从后方对你攻击时，造成的伤害增加50%。",
+      "rarity": ""
+    },
+    "BACK_ATTACK_RIGHT": {
+      "name": "后方攻击",
+      "text": "从后方对你攻击时，造成的伤害增加50%。",
+      "rarity": ""
+    },
+    "BARRICADE": {
+      "name": "壁垒",
+      "text": "格挡不会在你的回合开始时被移除。",
+      "rarity": ""
+    },
+    "BATTLEWORN_DUMMY_TIME_LIMIT": {
+      "name": "时间限制",
+      "text": "你还有3个回合来击败战斗好伙伴。",
+      "rarity": ""
+    },
+    "BEACON_OF_HOPE": {
+      "name": "希望灯塔",
+      "text": "每当你在你的回合获得格挡时，其他玩家获得相应一半的格挡。",
+      "rarity": ""
+    },
+    "BIASED_COGNITION": {
+      "name": "偏差认知",
+      "text": "在你的回合开始时，失去1点集中。",
+      "rarity": ""
+    },
+    "BLACK_HOLE": {
+      "name": "黑洞",
+      "text": "每当你花费或获得1颗辉星时，对所有敌人造成3点伤害。",
+      "rarity": ""
+    },
+    "BLOCK_NEXT_TURN": {
+      "name": "下回合格挡",
+      "text": "在你的下个回合开始时，获得4点格挡。",
+      "rarity": ""
+    },
+    "BLUR": {
+      "name": "残影",
+      "text": "你的下一回合开始时格挡不会消失。",
+      "rarity": ""
+    },
+    "BORROWED_TIME": {
+      "name": "预借时间",
+      "text": "卡牌在本回合耗能增加1点能量。",
+      "rarity": ""
+    },
+    "BUFFER": {
+      "name": "缓冲",
+      "text": "阻止下一次你受到的生命值损伤。",
+      "rarity": ""
+    },
+    "BURROWED": {
+      "name": "埋地",
+      "text": "格挡不会在this creature的回合开始时移除。如果所有格挡被移除，则将其击晕。",
+      "rarity": ""
+    },
+    "BURST": {
+      "name": "爆发",
+      "text": "本回合，你的下一张技能牌会多打出一次。",
+      "rarity": ""
+    },
+    "CACOPHONY": {
+      "name": "不谐合曲",
+      "text": "所有玩家再抽33张牌，就能对随机一名敌人造成点伤害。",
+      "rarity": ""
+    },
+    "CALAMITY": {
+      "name": "劫难",
+      "text": "每当你打出一张攻击牌时，将一张随机攻击牌添加到你的手牌。",
+      "rarity": ""
+    },
+    "CALCIFY": {
+      "name": "钙化",
+      "text": "奥斯提的攻击造成额外伤害。",
+      "rarity": ""
+    },
+    "CALL_OF_THE_VOID": {
+      "name": "虚空之唤",
+      "text": "在你的回合开始时，将1张随机牌添加到你的手牌并给予其虚无。",
+      "rarity": ""
+    },
+    "CHAINS_OF_BINDING": {
+      "name": "魂缚锁链",
+      "text": "每回合抽到的前张牌将会被侵蚀为魂缚。",
+      "rarity": ""
+    },
+    "CHILD_OF_THE_STARS": {
+      "name": "群星之子",
+      "text": "每花费一点1颗辉星，获得2点格挡。",
+      "rarity": ""
+    },
+    "CLARITY": {
+      "name": "明晰",
+      "text": "在你的下一个回合开始时，额外抽1张牌。",
+      "rarity": ""
+    },
+    "COLOSSUS": {
+      "name": "巨像",
+      "text": "回合内，你从易伤敌人处受到的伤害减少50%。",
+      "rarity": ""
+    },
+    "COMPOST": {
+      "name": "堆肥",
+      "text": "Whenever ANYONE dies, ALL players gain 1点能量.",
+      "rarity": ""
+    },
+    "CONCOCT": {
+      "name": "调制",
+      "text": "每当你在本回合造成未被格挡的攻击伤害时，给予3层中毒。",
+      "rarity": ""
+    },
+    "CONDUCTORS_BATON": {
+      "name": "指挥棒",
+      "text": "在你的下个回合开始前，受到的攻击伤害减少25%。",
+      "rarity": ""
+    },
+    "CONFUSED": {
+      "name": "混乱",
+      "text": "你的卡牌耗能会在抽取时变化，范围为0到3。",
+      "rarity": ""
+    },
+    "CONQUEROR": {
+      "name": "征服者",
+      "text": "君王之剑在回合内对this creature造成双倍伤害。",
+      "rarity": ""
+    },
+    "CONSTRICT": {
+      "name": "紧缠",
+      "text": "蛇行扼杀者存活时，在你的回合结束时受到1点伤害。",
+      "rarity": ""
+    },
+    "CONSUMING_SHADOW": {
+      "name": "吞噬暗影",
+      "text": "在你的回合结束时，激发你最左侧的充能球。",
+      "rarity": ""
+    },
+    "COOLANT": {
+      "name": "冷却剂",
+      "text": "在你的回合开始时，每有一种不同的充能球获得3点格挡。",
+      "rarity": ""
+    },
+    "CORROSIVE_WAVE": {
+      "name": "腐蚀波",
+      "text": "你在本回合每抽到一张牌，就给予所有敌人2点中毒。",
+      "rarity": ""
+    },
+    "CORRUPTION": {
+      "name": "腐化",
+      "text": "所有技能牌耗能变为0。 所有技能牌在打出时被消耗。",
+      "rarity": ""
+    },
+    "COUNTDOWN": {
+      "name": "倒数计时",
+      "text": "在你的回合开始时，给予随机敌人6层灾厄。",
+      "rarity": ""
+    },
+    "COVERED": {
+      "name": "掩护",
+      "text": "有盟友在掩护你。所有朝向你的攻击会被改为瞄准对方。",
+      "rarity": ""
+    },
+    "COVERING_FIRE": {
+      "name": "火力掩护",
+      "text": "每当你发射时，盟友们获得点格挡。",
+      "rarity": ""
+    },
+    "CRAB_RAGE": {
+      "name": "蟹之怒",
+      "text": "当有盟友死亡时，this creature获得6点力量和99点格挡。",
+      "rarity": ""
+    },
+    "CREATIVE_AI": {
+      "name": "创造性AI",
+      "text": "在你的回合开始时，将一张随机能力牌添加到你的手牌。",
+      "rarity": ""
+    },
+    "CRIMSON_MANTLE": {
+      "name": "绯红披风",
+      "text": "在你的回合开始时，失去生命并获得格挡。",
+      "rarity": ""
+    },
+    "CRUELTY": {
+      "name": "残酷",
+      "text": "以上敌人受到额外伤害。",
+      "rarity": ""
+    },
+    "CURIOUS": {
+      "name": "好奇",
+      "text": "能力牌的耗能减少11点能量。",
+      "rarity": ""
+    },
+    "CURL_UP": {
+      "name": "蜷身",
+      "text": "受到伤害时，蜷起身子并获得格挡。（每场战斗一次）",
+      "rarity": ""
+    },
+    "DAMPEN": {
+      "name": "抑制",
+      "text": "魔法骑士存活时，你的所有卡牌被降级。",
+      "rarity": ""
+    },
+    "DANSE_MACABRE": {
+      "name": "死亡之舞",
+      "text": "每当你打出一张耗能为2点能量或更高的牌时，获得点格挡。",
+      "rarity": ""
+    },
+    "DARK_EMBRACE": {
+      "name": "黑暗之拥",
+      "text": "每当有一张牌被消耗时，抽1张牌。",
+      "rarity": ""
+    },
+    "DEBILITATE": {
+      "name": "摧残",
+      "text": "2回合内，易伤和虚弱的效果变为两倍。",
+      "rarity": ""
+    },
+    "DEMESNE": {
+      "name": "领域",
+      "text": "在你的回合开始时，获得1点能量并额外抽1张牌。",
+      "rarity": ""
+    },
+    "DEMISE": {
+      "name": "消亡",
+      "text": "This creature的回合结束时，this creature失去点生命。",
+      "rarity": ""
+    },
+    "DEMON_FORM": {
+      "name": "恶魔形态",
+      "text": "在你的回合开始时，获得3点力量。",
+      "rarity": ""
+    },
+    "DEVOUR_LIFE": {
+      "name": "吞噬生命",
+      "text": "每当你打出一张灵魂时，召唤1。",
+      "rarity": ""
+    },
+    "DEXTERITY": {
+      "name": "敏捷",
+      "text": "增加从卡牌中获得的格挡值点。",
+      "rarity": ""
+    },
+    "DIE_FOR_YOU": {
+      "name": "为你而死",
+      "text": "奥斯提会吸收所有未被格挡的攻击伤害。",
+      "rarity": ""
+    },
+    "DISINTEGRATION": {
+      "name": "瓦解",
+      "text": "在你的回合结束时，受到点伤害。",
+      "rarity": ""
+    },
+    "DISLIKE_YOU": {
+      "name": "不喜欢你",
+      "text": "这名敌人从下一次射击中受到的伤害增加50%。",
+      "rarity": ""
+    },
+    "DOOM": {
+      "name": "灾厄",
+      "text": "在敌人的回合结束时，如果this creature的生命值不高于，则this creature立即死亡。",
+      "rarity": ""
+    },
+    "DOUBLE_DAMAGE": {
+      "name": "双倍伤害",
+      "text": "本回合，攻击造成双倍伤害。",
+      "rarity": ""
+    },
+    "DRAW_CARDS_NEXT_TURN": {
+      "name": "下回合抽牌",
+      "text": "在你的下回合开始时，额外抽1张牌。",
+      "rarity": ""
+    },
+    "DUPLICATION": {
+      "name": "复制",
+      "text": "你下一张打出的牌会多打出一次。",
+      "rarity": ""
+    },
+    "ECHO_FORM": {
+      "name": "回响形态",
+      "text": "你每回合打出的第一张牌会多打出一次。",
+      "rarity": ""
+    },
+    "ECSTASY": {
+      "name": "狂喜",
+      "text": "在你的回合开始时，将你手牌中的1张随机悲伤变化为喜悦。",
+      "rarity": ""
+    },
+    "ENCORE": {
+      "name": "安可",
+      "text": "本回合你还能再打出1张牌。",
+      "rarity": ""
+    },
+    "ENERGY_NEXT_TURN": {
+      "name": "下回合能量",
+      "text": "在下回合额外获得能量。",
+      "rarity": ""
+    },
+    "ENNUI": {
+      "name": "倦怠",
+      "text": "在你的回合开始时，将1张悲伤加入你的手牌并额外抽2张牌。",
+      "rarity": ""
+    },
+    "ENRAGE": {
+      "name": "激怒",
+      "text": "每当你打出一张技能牌时，获得2点力量。",
+      "rarity": ""
+    },
+    "ENSEMBLE": {
+      "name": "大合唱",
+      "text": "接下来3张其他玩家打出的牌1点能量耗能为0。",
+      "rarity": ""
+    },
+    "ENTROPY": {
+      "name": "熵",
+      "text": "在你的回合开始时，变化你手牌中的1张牌。",
+      "rarity": ""
+    },
+    "ENVENOM": {
+      "name": "涂毒",
+      "text": "每当你造成未被格挡的伤害时，给予1层中毒。",
+      "rarity": ""
+    },
+    "ESCAPE_ARTIST": {
+      "name": "逃脱大师",
+      "text": "在4回合后离开战斗。",
+      "rarity": ""
+    },
+    "EXPLOSIVE_ARROWS": {
+      "name": "爆炸箭矢",
+      "text": "每当你扎穿一名敌人时，对所有敌人造成8点伤害。",
+      "rarity": ""
+    },
+    "EXPLOSIVE": {
+      "name": "爆炸",
+      "text": "当这个生物死亡时，将会爆炸造成伤害。",
+      "rarity": ""
+    },
+    "EXTRA_TURN": {
+      "name": "额外回合",
+      "text": "在本回合后，额外进行一个回合。",
+      "rarity": ""
+    },
+    "FAN_OF_KNIVES": {
+      "name": "刀扇",
+      "text": "小刀会命中所有敌人。",
+      "rarity": ""
+    },
+    "FASTEN": {
+      "name": "勒紧",
+      "text": "从“防御”牌中额外获得4点格挡。",
+      "rarity": ""
+    },
+    "FEEL_NO_PAIN": {
+      "name": "无惧疼痛",
+      "text": "每当有一张牌被消耗时，获得3点格挡。",
+      "rarity": ""
+    },
+    "FERAL": {
+      "name": "野性",
+      "text": "每回合你第一次打出0点能量攻击牌时，将其放回你的手牌中。",
+      "rarity": ""
+    },
+    "FLAME_BARRIER": {
+      "name": "火焰屏障",
+      "text": "本回合你每次受到攻击时，反击造成4点伤害。",
+      "rarity": ""
+    },
+    "FLANKING": {
+      "name": "夹击",
+      "text": "其他盟友在本回合对这名敌人造成2倍攻击伤害。",
+      "rarity": ""
+    },
+    "FLUTTER": {
+      "name": "振翅",
+      "text": "从攻击牌中受到的伤害减少50%。对其造成次攻击伤害可以将其击晕。",
+      "rarity": ""
+    },
+    "FOCUS": {
+      "name": "集中",
+      "text": "提升充能球的效力点。",
+      "rarity": ""
+    },
+    "FORBIDDEN_GRIMOIRE": {
+      "name": "禁忌魔典",
+      "text": "在战斗结束时，从你的牌组中移除一张牌。",
+      "rarity": ""
+    },
+    "FOREGONE_CONCLUSION": {
+      "name": "既定事项",
+      "text": "下回合，将你抽牌堆中的3张牌放入你的手牌。",
+      "rarity": ""
+    },
+    "FRAIL": {
+      "name": "脆弱",
+      "text": "脆弱时，从卡牌中获得的格挡值减少25%。",
+      "rarity": ""
+    },
+    "FREE_ATTACK": {
+      "name": "免费攻击",
+      "text": "你的下一张攻击牌耗能为01点能量。",
+      "rarity": ""
+    },
+    "FREE_POWER": {
+      "name": "免费能力",
+      "text": "你的下一张能力牌耗能为0 1点能量。",
+      "rarity": ""
+    },
+    "FREE_SKILL": {
+      "name": "免费技能",
+      "text": "你的下一张技能牌耗能为01点能量。",
+      "rarity": ""
+    },
+    "FRIENDSHIP": {
+      "name": "友谊",
+      "text": "每回合开始时获得1点能量。",
+      "rarity": ""
+    },
+    "FURNACE": {
+      "name": "熔炉",
+      "text": "在你的回合开始时，铸造5。",
+      "rarity": ""
+    },
+    "GALVANIC": {
+      "name": "流电",
+      "text": "能力牌被侵蚀为流电。",
+      "rarity": ""
+    },
+    "GENESIS": {
+      "name": "创世纪",
+      "text": "在你的回合开始时，获得1颗辉星。",
+      "rarity": ""
+    },
+    "GIGANTIFICATION": {
+      "name": "超巨化",
+      "text": "你打出的下一张攻击牌造成三倍伤害。",
+      "rarity": ""
+    },
+    "GOD_BYRD": {
+      "name": "异鸟猛击",
+      "text": "在你的下个回合开始时，对所有敌人造成20点伤害。",
+      "rarity": ""
+    },
+    "GRAVITY": {
+      "name": "引力",
+      "text": "本回合，你每打出一张牌，对所有敌人造成2点伤害。",
+      "rarity": ""
+    },
+    "GUARDED": {
+      "name": "护卫",
+      "text": "从敌人处受到的伤害减少50%。如果[Applier.StringValue]死亡，则移除。",
+      "rarity": ""
+    },
+    "HAILSTORM": {
+      "name": "冰雹风暴",
+      "text": "在你的回合结束时，如果你有冰霜充能球，则对所有敌人造成6点伤害。",
+      "rarity": ""
+    },
+    "HAMMER_TIME": {
+      "name": "锤子时间",
+      "text": "每当你铸造时，所有盟友也铸造相同数值。",
+      "rarity": ""
+    },
+    "HANG": {
+      "name": "吊杀",
+      "text": "所有吊杀牌对这名敌人造成2倍伤害。",
+      "rarity": ""
+    },
+    "HARD_TO_KILL": {
+      "name": "难以杀灭",
+      "text": "This creature受到的所有生命减少效果不会超过点。",
+      "rarity": ""
+    },
+    "HARDENED_SHELL": {
+      "name": "硬化外壳",
+      "text": "This creature每回合失去的生命值不会超过点。",
+      "rarity": ""
+    },
+    "HATCH": {
+      "name": "孵化",
+      "text": "X回合后孵化。",
+      "rarity": ""
+    },
+    "HAUNT": {
+      "name": "纠缠",
+      "text": "每当你打出一张灵魂时，一个随机敌人失去3点生命。",
+      "rarity": ""
+    },
+    "HEIST": {
+      "name": "盗窃",
+      "text": "被击杀时，返还所有偷走的金币。",
+      "rarity": ""
+    },
+    "HELLO_WORLD": {
+      "name": "你好世界",
+      "text": "在你的回合开始时，将1张随机普通牌加入你的手牌。",
+      "rarity": ""
+    },
+    "HELLRAISER": {
+      "name": "地狱狂徒",
+      "text": "每当你抽到名字中有“打击”的牌时，对一名随机敌人打出这张牌。",
+      "rarity": ""
+    },
+    "HEX": {
+      "name": "恶咒",
+      "text": "幽灵骑士存活时，你的所有卡牌都拥有虚无。",
+      "rarity": ""
+    },
+    "HIBERNATE": {
+      "name": "休眠",
+      "text": "本回合，你的冰霜充能球将会为所有盟友施加格挡。",
+      "rarity": ""
+    },
+    "HIDDEN_ROOTS": {
+      "name": "潜伏根系",
+      "text": "在你的回合开始时，获得5点拉伸。",
+      "rarity": ""
+    },
+    "HIGH_VOLTAGE": {
+      "name": "高电压",
+      "text": "This creature的回合结束时，会获得点力量。",
+      "rarity": ""
+    },
+    "HONING": {
+      "name": "磨砺",
+      "text": "箭矢造成双倍伤害。",
+      "rarity": ""
+    },
+    "ILLUSION": {
+      "name": "幻象",
+      "text": "死亡时，下回合会以完整生命值复活。",
+      "rarity": ""
+    },
+    "IMBALANCED": {
+      "name": "失衡",
+      "text": "如果this creature的攻击被完全格挡，则它将被击晕。",
+      "rarity": ""
+    },
+    "IMITATION_LEARNING": {
+      "name": "模仿学习",
+      "text": "当另一名玩家打出能力牌时，你打出一张该牌的复制品。",
+      "rarity": ""
+    },
+    "IMPALED": {
+      "name": "扎穿",
+      "text": "这支箭矢将在你再命中这名敌人3次后松脱。",
+      "rarity": ""
+    },
+    "IMPROVEMENT": {
+      "name": "改善",
+      "text": "在战斗结束时，随机升级一张牌。",
+      "rarity": ""
+    },
+    "INFERNO": {
+      "name": "狱火",
+      "text": "在你的回合开始时，失去1点生命。每当你在自己的回合中失去生命时，对所有敌人造成4点伤害。",
+      "rarity": ""
+    },
+    "INFESTED": {
+      "name": "寄生物",
+      "text": "死亡时，召唤……某种东西。",
+      "rarity": ""
+    },
+    "INFINITE_BLADES": {
+      "name": "无尽刀刃",
+      "text": "在你的回合开始时，在你的手牌中加入一张小刀。",
+      "rarity": ""
+    },
+    "INSATIABLE_DOMINION": {
+      "name": "无厌沙虫的支配",
+      "text": "在你的回合结束时，受到2点伤害，然后将伤害增加一点。",
+      "rarity": ""
+    },
+    "INTANGIBLE": {
+      "name": "无实体",
+      "text": "将本回合受到的所有伤害和生命减少效果降低为1。",
+      "rarity": ""
+    },
+    "INTERCEPT": {
+      "name": "拦截",
+      "text": "你正在掩护另一名玩家。本回合所有对其发起的攻击都会转移到你的身上。",
+      "rarity": ""
+    },
+    "ITERATION": {
+      "name": "迭代",
+      "text": "每回合你第一次抽到状态牌时，抽更多牌。",
+      "rarity": ""
+    },
+    "JUGGERNAUT": {
+      "name": "势不可当",
+      "text": "每当你获得格挡时，对随机敌人造成6点伤害。",
+      "rarity": ""
+    },
+    "JUGGLING": {
+      "name": "杂耍",
+      "text": "将你在每回合打出的第三张攻击牌的复制品加入你的手牌。",
+      "rarity": ""
+    },
+    "KI_VERSE": {
+      "name": "叽 诗句",
+      "text": "你打出的下一张“哇”或“啾”牌会被额外打出一次。",
+      "rarity": ""
+    },
+    "KNOCKDOWN": {
+      "name": "击倒",
+      "text": "该敌人在本回合受到的来自其他玩家的伤害变为倍。",
+      "rarity": ""
+    },
+    "LAGAVULIN_MATRIARCH_DOMINION": {
+      "name": "乐加维林族母的支配",
+      "text": "本回合结束时，失去1点力量和敏捷。",
+      "rarity": ""
+    },
+    "LEADERSHIP": {
+      "name": "领袖气质",
+      "text": "所有其他盟友造成1点额外伤害。",
+      "rarity": ""
+    },
+    "LETHALITY": {
+      "name": "致死性",
+      "text": "每回合的第一张攻击牌会造成50%额外伤害。",
+      "rarity": ""
+    },
+    "LIGHTNING_ROD": {
+      "name": "引雷针",
+      "text": "在下2个回合开始时，生成1个闪电充能球。",
+      "rarity": ""
+    },
+    "LOOP": {
+      "name": "循环",
+      "text": "在你的回合开始时，触发你最右侧充能球的被动能力。",
+      "rarity": ""
+    },
+    "LOST_LUTE": {
+      "name": "失落鲁特琴",
+      "text": "每当你获得旋律时，打出你抽牌堆顶的牌。",
+      "rarity": ""
+    },
+    "LULLABY": {
+      "name": "摇篮曲",
+      "text": "当你获得所有旋律时，获得16点格挡。",
+      "rarity": ""
+    },
+    "MACHINE_LEARNING": {
+      "name": "机器学习",
+      "text": "在你的回合开始时，额外抽1张牌。",
+      "rarity": ""
+    },
+    "MAGIC_BOMB": {
+      "name": "魔法炸弹",
+      "text": "在你的回合结束时受到20点伤害。如果魔法骑士死亡，消除这一效果。",
+      "rarity": ""
+    },
+    "MASTER_PLANNER": {
+      "name": "谋划专家",
+      "text": "当你打出技能牌时，该牌获得奇巧。",
+      "rarity": ""
+    },
+    "MAYHEM": {
+      "name": "乱战",
+      "text": "在你的回合开始时，打出你抽牌堆顶部的牌。",
+      "rarity": ""
+    },
+    "MIND_ROT": {
+      "name": "心灵腐化",
+      "text": "每回合少抽1张牌。",
+      "rarity": ""
+    },
+    "MINION": {
+      "name": "爪牙",
+      "text": "爪牙会在他们的领导者死亡时放弃战斗。",
+      "rarity": ""
+    },
+    "MONARCHS_GAZE": {
+      "name": "王之凝视",
+      "text": "每当你攻击敌人时，这名敌人在本回合失去1点力量。",
+      "rarity": ""
+    },
+    "MONOLOGUE": {
+      "name": "独白",
+      "text": "每当你在本回合打出卡牌时，在本回合获得1点力量。",
+      "rarity": ""
+    },
+    "MOTIF": {
+      "name": "曲中意",
+      "text": "每当你获得旋律时，抽1张牌。",
+      "rarity": ""
+    },
+    "MYTHIC_FORM": {
+      "name": "神话形态",
+      "text": "在你的回合开始时，将1张随机塔罗牌加入你的手牌。",
+      "rarity": ""
+    },
+    "NECRO_MASTERY": {
+      "name": "亡灵精通",
+      "text": "每当奥斯提失去生命值时，所有敌人失去等量生命值。",
+      "rarity": ""
+    },
+    "NEMESIS": {
+      "name": "天罚",
+      "text": "每两个回合结束时，获得1层无实体。",
+      "rarity": ""
+    },
+    "NEUROSURGE": {
+      "name": "精神过载",
+      "text": "在你的回合开始时，给予自身3层灾厄。",
+      "rarity": ""
+    },
+    "NIGHTMARE": {
+      "name": "夜魇",
+      "text": "在下个回合，将所选牌的3张复制品加入你的手牌。",
+      "rarity": ""
+    },
+    "NO_BLOCK": {
+      "name": "不可格挡",
+      "text": "你无法从卡牌中获得格挡。",
+      "rarity": ""
+    },
+    "NO_DRAW": {
+      "name": "不可抽牌",
+      "text": "你在本回合无法再抽更多牌。",
+      "rarity": ""
+    },
+    "NO_ENERGY_GAIN": {
+      "name": "无法获得能量",
+      "text": "你在本回合无法再获得更多1点能量。",
+      "rarity": ""
+    },
+    "NOSTALGIA": {
+      "name": "怀旧",
+      "text": "每回合被打出第一张攻击或技能牌，将其放置于你的抽牌堆顶端。",
+      "rarity": ""
+    },
+    "NOXIOUS_FUMES": {
+      "name": "毒雾",
+      "text": "在你的回合开始时，给予所有敌人2层中毒。",
+      "rarity": ""
+    },
+    "OBLIVION": {
+      "name": "湮灭",
+      "text": "你在本回合内每打出一张牌，就给予该敌人1层灾厄。",
+      "rarity": ""
+    },
+    "ONE_FOR_ALL": {
+      "name": "一心化万",
+      "text": "你的01点能量攻击牌造成更多伤害。",
+      "rarity": ""
+    },
+    "ONE_TWO_PUNCH": {
+      "name": "连环拳",
+      "text": "本回合，你的下一张攻击牌会多打出一次。",
+      "rarity": ""
+    },
+    "ORBIT": {
+      "name": "环绕轨道",
+      "text": "你每花费4点能量，获得1点能量。",
+      "rarity": ""
+    },
+    "PAGESTORM": {
+      "name": "书页风暴",
+      "text": "每当你抽到一张虚无牌时，抽1张牌。",
+      "rarity": ""
+    },
+    "PAINFUL_STABS": {
+      "name": "疼痛戳刺",
+      "text": "每次你受到未被格挡的伤害时，将1张伤口洗入你的弃牌堆。",
+      "rarity": ""
+    },
+    "PALE_BLUE_DOT": {
+      "name": "暗淡蓝点",
+      "text": "如果你在一回合内打出至少5张牌，则在你的下一回合开始时额外抽张牌。",
+      "rarity": ""
+    },
+    "PANACHE": {
+      "name": "神气制胜",
+      "text": "如果你在本回合再打出5张牌，就对所有敌人造成点伤害。",
+      "rarity": ""
+    },
+    "PAPER_CUTS": {
+      "name": "纸伤难愈",
+      "text": "每当this creature对你造成未被格挡的伤害时，你失去点最大生命。",
+      "rarity": ""
+    },
+    "PARRY": {
+      "name": "招架",
+      "text": "君王之剑现在能让你获得格挡。",
+      "rarity": ""
+    },
+    "PERSONAL_HIVE": {
+      "name": "人体蜂房",
+      "text": "每当这个敌人被攻击命中时，在你的抽牌堆中加入晕眩。",
+      "rarity": ""
+    },
+    "PHANTOM_BLADES": {
+      "name": "幻影之刃",
+      "text": "小刀获得保留。 你每回合打出的第一张小刀伤害增加8。",
+      "rarity": ""
+    },
+    "PILLAR_OF_CREATION": {
+      "name": "创世之柱",
+      "text": "每当你生成卡牌时，获得点格挡。",
+      "rarity": ""
+    },
+    "PLATING": {
+      "name": "覆甲",
+      "text": "在你的回合结束时获得点格挡。覆甲会在你的回合开始时减少1层。",
+      "rarity": ""
+    },
+    "PLOW": {
+      "name": "横冲直撞",
+      "text": "This creature的生命值第一次下降到或更低时，将其击晕并使其失去所有力量。",
+      "rarity": ""
+    },
+    "POISON": {
+      "name": "中毒",
+      "text": "中毒的生物会在自身回合开始时失去生命。中毒层数每回合减少1。",
+      "rarity": ""
+    },
+    "POSSESS_SPEED": {
+      "name": "抢夺速度",
+      "text": "被击杀时，将偷窃的所有敏捷返还给玩家。",
+      "rarity": ""
+    },
+    "POSSESS_STRENGTH": {
+      "name": "抢夺力量",
+      "text": "被击杀时，将偷窃的所有力量返还给玩家。",
+      "rarity": ""
+    },
+    "PREP_TIME": {
+      "name": "准备时间",
+      "text": "在你的回合开始时，获得4点活力。",
+      "rarity": ""
+    },
+    "PYRE": {
+      "name": "薪火之源",
+      "text": "在每回合开始时获得1点能量。",
+      "rarity": ""
+    },
+    "QUIETUS": {
+      "name": "寂灭",
+      "text": "本回合，你的下一张射击将造成2倍伤害。",
+      "rarity": ""
+    },
+    "RADIANCE": {
+      "name": "明耀",
+      "text": "在下个回合额外获得1点能量。",
+      "rarity": ""
+    },
+    "RAGE": {
+      "name": "狂怒",
+      "text": "本回合，你每打出一张攻击牌就获得3点格挡。",
+      "rarity": ""
+    },
+    "RAMPART": {
+      "name": "盾墙",
+      "text": "在玩家回合开始时，高塔炮手获得25点格挡。",
+      "rarity": ""
+    },
+    "RAVENOUS": {
+      "name": "饥饿",
+      "text": "当有敌人死亡时，噬尸蛞蝓会立即吃下尸体，在本回合被击晕然后获得1点力量。",
+      "rarity": ""
+    },
+    "REAPER_FORM": {
+      "name": "死神形态",
+      "text": "每当你的攻击造成伤害时，同时给予等量的灾厄。",
+      "rarity": ""
+    },
+    "REATTACH": {
+      "name": "接续",
+      "text": "如果身体还有存活的其他部分，则在2回合后以25点生命复活。",
+      "rarity": ""
+    },
+    "REBOUND": {
+      "name": "弹回",
+      "text": "将你在本回合打出的下一张牌放置到你的抽牌堆顶部。",
+      "rarity": ""
+    },
+    "REFLECT": {
+      "name": "倒映",
+      "text": "被格挡的伤害会反弹到攻击者身上。",
+      "rarity": ""
+    },
+    "REGEN": {
+      "name": "再生",
+      "text": "再生会在你的回合结束时回复相应生命。每回合再生的数值会减少1。",
+      "rarity": ""
+    },
+    "RETAIN_HAND": {
+      "name": "保留手牌",
+      "text": "在2回合内保留你的手牌。",
+      "rarity": ""
+    },
+    "RINGING": {
+      "name": "昏眩",
+      "text": "本回合你只能打出1张牌。",
+      "rarity": ""
+    },
+    "RITUAL": {
+      "name": "仪式",
+      "text": "在你的回合结束时获得力量。",
+      "rarity": ""
+    },
+    "ROLLING_BOULDER": {
+      "name": "滚石",
+      "text": "在你的回合开始时，对所有敌人造成点伤害，然后将此伤害增加5。",
+      "rarity": ""
+    },
+    "ROYALTIES": {
+      "name": "王国资产",
+      "text": "在战斗结束时，获得25金币。",
+      "rarity": ""
+    },
+    "RUPTURE": {
+      "name": "撕裂",
+      "text": "每当你在自身回合失去生命时，获得1点力量。",
+      "rarity": ""
+    },
+    "SANDPIT": {
+      "name": "沙坑",
+      "text": "无厌沙虫的能力。",
+      "rarity": ""
+    },
+    "SEEKING_EDGE": {
+      "name": "追踪之刃",
+      "text": "君王之剑现在会对所有敌人造成伤害。",
+      "rarity": ""
+    },
+    "SELF_FORMING_CLAY": {
+      "name": "自成型黏土",
+      "text": "在下回合获得3点格挡。",
+      "rarity": ""
+    },
+    "SENTRY_MODE": {
+      "name": "哨卫模式",
+      "text": "在你的回合开始时，将1张扫荡凝视加入你的手牌。",
+      "rarity": ""
+    },
+    "SERPENT_FORM": {
+      "name": "群蛇形态",
+      "text": "你每打出一张牌，就对随机一名敌人造成4点伤害。",
+      "rarity": ""
+    },
+    "SERRATED_ARROWS": {
+      "name": "锯齿箭矢",
+      "text": "处于扎穿状态的敌人从你的攻击牌中受到额外伤害。",
+      "rarity": ""
+    },
+    "SHADOW_STEP": {
+      "name": "暗影步",
+      "text": "在下个回合，攻击造成双倍伤害。",
+      "rarity": ""
+    },
+    "SHADOWMELD": {
+      "name": "融入暗影",
+      "text": "本回合你获得的格挡值翻倍。",
+      "rarity": ""
+    },
+    "SHOW_OFF": {
+      "name": "炫技",
+      "text": "如果你的下一次射击杀死一名敌人，则永久将这张炫技牌的瞄准增加点。",
+      "rarity": ""
+    },
+    "SHRIEK": {
+      "name": "尖叫",
+      "text": "This creature的生命值第一次降到或以下时，会被击晕。",
+      "rarity": ""
+    },
+    "SHRINK": {
+      "name": "缩小",
+      "text": "This creature的攻击伤害减少30%。",
+      "rarity": ""
+    },
+    "SHROUD": {
+      "name": "厄运之衣",
+      "text": "你每次给予灾厄时，获得3点格挡。",
+      "rarity": ""
+    },
+    "SIC_EM": {
+      "name": "紧追不放",
+      "text": "本回合，每当奥斯提命中这个敌人时，召唤3。",
+      "rarity": ""
+    },
+    "SIGNAL_BOOST": {
+      "name": "信号增强",
+      "text": "你的下一张能力牌会额外打出一次。",
+      "rarity": ""
+    },
+    "SIMPLETON": {
+      "name": "傻瓜",
+      "text": "在你的回合结束时，打出你手牌中耗能最低的牌。",
+      "rarity": ""
+    },
+    "SKITTISH": {
+      "name": "胆小",
+      "text": "This creature每回合第一次被命中时，获得点格挡。",
+      "rarity": ""
+    },
+    "SLEIGHT_OF_FLESH": {
+      "name": "血肉戏法",
+      "text": "每当你给予一个敌人负面状态时，使其受到13点伤害。",
+      "rarity": ""
+    },
+    "SLIPPERY": {
+      "name": "滑溜",
+      "text": "This creature下次要失去生命值时，只会失去1点生命。",
+      "rarity": ""
+    },
+    "SLOTH": {
+      "name": "懒惰",
+      "text": "你在每个回合不能打出超过3张牌。",
+      "rarity": ""
+    },
+    "SLOW": {
+      "name": "缓慢",
+      "text": "你在本回合内每打出一张牌，该敌人本回合从攻击牌中受到的伤害增加10%。",
+      "rarity": ""
+    },
+    "SLUMBER": {
+      "name": "熟睡",
+      "text": "在一定回合经过后或失去生命3次后苏醒。",
+      "rarity": ""
+    },
+    "SMOGGY": {
+      "name": "烟雾弥漫",
+      "text": "每回合你只能打出1张技能牌。",
+      "rarity": ""
+    },
+    "SMOKESTACK": {
+      "name": "烟囱",
+      "text": "每当你生成一张状态牌时，对所有敌人造成伤害。",
+      "rarity": ""
+    },
+    "SNEAKY": {
+      "name": "鬼祟",
+      "text": "每当另一名玩家攻击敌人时，获得格挡。",
+      "rarity": ""
+    },
+    "SOAR": {
+      "name": "翱翔",
+      "text": "在落地之前受到的伤害减少50%。",
+      "rarity": ""
+    },
+    "SONG_PATH": {
+      "name": "歌之道",
+      "text": "每当你获得“啾”旋律时，获得4点格挡。",
+      "rarity": ""
+    },
+    "SOULBOUND": {
+      "name": "灵魂绑定",
+      "text": "每当生成一张灵魂时，将一张灵魂添加到你的抽牌堆。",
+      "rarity": ""
+    },
+    "SPECTRUM_SHIFT": {
+      "name": "光谱偏移",
+      "text": "在你的回合开始时，将1张随机无色牌添加到你的手牌中。",
+      "rarity": ""
+    },
+    "SPEEDSTER": {
+      "name": "速行者",
+      "text": "每当你在回合中抽到一张牌时，对所有敌人造成3点伤害。",
+      "rarity": ""
+    },
+    "SPINNER": {
+      "name": "旋转工艺",
+      "text": "在你的回合开始时，生成1个玻璃充能球。",
+      "rarity": ""
+    },
+    "SPIRIT_OF_ASH": {
+      "name": "灰烬之灵",
+      "text": "每当你打出一张虚无牌时，获得4点格挡。",
+      "rarity": ""
+    },
+    "STAMPEDE": {
+      "name": "惊逃",
+      "text": "在你的回合结束时，随机打出你手牌中的1张攻击牌攻击随机敌人。",
+      "rarity": ""
+    },
+    "STAR_NEXT_TURN": {
+      "name": "下回合辉星",
+      "text": "在下回合获得1颗辉星。",
+      "rarity": ""
+    },
+    "STEAM_ERUPTION": {
+      "name": "蒸汽喷发",
+      "text": "被击杀时，在你的下一回合结束时造成伤害。",
+      "rarity": ""
+    },
+    "STOCK": {
+      "name": "库存",
+      "text": "被击杀时，召唤一个全新的巨斧机器人。",
+      "rarity": ""
+    },
+    "STORM": {
+      "name": "雷暴",
+      "text": "你每打出一张能力牌，就生成1个闪电充能球。",
+      "rarity": ""
+    },
+    "STRANGLE": {
+      "name": "紧勒",
+      "text": "本回合，你每次打出牌时，这名敌人失去2点生命。",
+      "rarity": ""
+    },
+    "STRATAGEM": {
+      "name": "计策",
+      "text": "你每次洗牌抽牌堆时，从中选择1张牌放入你的手牌。",
+      "rarity": ""
+    },
+    "STRENGTH": {
+      "name": "力量",
+      "text": "增加攻击牌造成的伤害值点。",
+      "rarity": ""
+    },
+    "STRETCH": {
+      "name": "拉伸",
+      "text": "下一次你获得格挡时，获得额外格挡。",
+      "rarity": ""
+    },
+    "SUBROUTINE": {
+      "name": "子程序",
+      "text": "你每次打出能力牌时，都获得1点能量。",
+      "rarity": ""
+    },
+    "SUCK": {
+      "name": "吮吸",
+      "text": "This creature每次对一名玩家造成未被格挡的伤害时，都会获得点力量。",
+      "rarity": ""
+    },
+    "SUMMON_NEXT_TURN": {
+      "name": "下回合召唤",
+      "text": "在你的下回合开始时，召唤2。",
+      "rarity": ""
+    },
+    "SURPRISE": {
+      "name": "意外",
+      "text": "这个生物有点不太对劲……",
+      "rarity": ""
+    },
+    "SURROUNDED": {
+      "name": "遭到包围",
+      "text": "被从后方攻击时受到的伤害增加50%。使用有目标的卡牌或药水来改变你的朝向。",
+      "rarity": ""
+    },
+    "SWIPE": {
+      "name": "顺走",
+      "text": "击杀这名敌人时，会取回被偷走的卡牌。",
+      "rarity": ""
+    },
+    "SWORD_SAGE": {
+      "name": "剑圣",
+      "text": "君王之剑获得重放1。",
+      "rarity": ""
+    },
+    "TAG_TEAM": {
+      "name": "多人组队",
+      "text": "另一名玩家对该敌人的下一张攻击牌会多打出一次。",
+      "rarity": ""
+    },
+    "TAINTED": {
+      "name": "污染",
+      "text": "在本回合受到额外的攻击伤害。",
+      "rarity": ""
+    },
+    "TANGLED": {
+      "name": "缠结",
+      "text": "本回合，攻击牌的能量耗能增加1。",
+      "rarity": ""
+    },
+    "TANK": {
+      "name": "肉盾",
+      "text": "自身受到敌人伤害增加50%。盟友受到敌人伤害减少50%。",
+      "rarity": ""
+    },
+    "TENDER": {
+      "name": "柔嫩",
+      "text": "本回合，你每打出一张牌，就失去1点力量和1点敏捷。",
+      "rarity": ""
+    },
+    "TERRITORIAL": {
+      "name": "领地意识",
+      "text": "在this creature的回合结束时，获得点力量。",
+      "rarity": ""
+    },
+    "THE_BOMB": {
+      "name": "炸弹",
+      "text": "在第3回合结束时，对所有敌人造成40点伤害。",
+      "rarity": ""
+    },
+    "THE_GAMBIT": {
+      "name": "孤注一掷",
+      "text": "如果你在这场战斗中受到未被格挡的攻击伤害，则立即死亡。",
+      "rarity": ""
+    },
+    "THE_HUNT": {
+      "name": "狩猎",
+      "text": "在战斗结束时额外获得1份卡牌奖励。",
+      "rarity": ""
+    },
+    "THE_SEALED_THRONE": {
+      "name": "封印王座",
+      "text": "你每打出一张牌，获得1颗辉星。",
+      "rarity": ""
+    },
+    "THIEVERY": {
+      "name": "偷窃",
+      "text": "攻击时偷走金币。",
+      "rarity": ""
+    },
+    "THORNS": {
+      "name": "荆棘",
+      "text": "当被攻击命中时，反击造成伤害。",
+      "rarity": ""
+    },
+    "THUNDER": {
+      "name": "雷霆",
+      "text": "每当你激发闪电充能球时，对命中的敌人造成8点伤害。",
+      "rarity": ""
+    },
+    "TOOLS_OF_THE_TRADE": {
+      "name": "必备工具",
+      "text": "在你的回合开始时，抽1张牌并丢弃1张牌。",
+      "rarity": ""
+    },
+    "TORIC_TOUGHNESS": {
+      "name": "坚韧之环",
+      "text": "在下2个回合开始时获得5点格挡。",
+      "rarity": ""
+    },
+    "TRACKING": {
+      "name": "跟踪",
+      "text": "虚弱的敌人从你的攻击牌中额外受到50%伤害。",
+      "rarity": ""
+    },
+    "TRASH_TO_TREASURE": {
+      "name": "化废为宝",
+      "text": "每当你生成状态牌的时候，随机生成1个充能球。",
+      "rarity": ""
+    },
+    "TUNE": {
+      "name": "调音",
+      "text": "每当你获得“叽”旋律时，获得8点瞄准。",
+      "rarity": ""
+    },
+    "TYRANNY": {
+      "name": "暴政",
+      "text": "在你的回合开始时，抽一张牌然后消耗你的一张手牌。",
+      "rarity": ""
+    },
+    "UNDERWORLD": {
+      "name": "幽冥之界",
+      "text": "每当其他玩家在本回合造成攻击伤害时，给予等量的灾厄。",
+      "rarity": ""
+    },
+    "UNMOVABLE": {
+      "name": "不动",
+      "text": "每个回合你第一次从卡牌中获得格挡时，将数值翻倍。",
+      "rarity": ""
+    },
+    "VEILPIERCER": {
+      "name": "刺破帷幕",
+      "text": "你打出的下一张虚无牌耗能为0。",
+      "rarity": ""
+    },
+    "VICIOUS": {
+      "name": "凶恶",
+      "text": "每当你给予易伤, 抽1张牌。",
+      "rarity": ""
+    },
+    "VIGOR": {
+      "name": "活力",
+      "text": "This creature的下一张攻击牌伤害增加点。",
+      "rarity": ""
+    },
+    "VIOLENT_CHORD": {
+      "name": "暴力和弦",
+      "text": "每当你获得“哇”旋律时，对一名随机敌人造成7点伤害。",
+      "rarity": ""
+    },
+    "VITAL_SPARK": {
+      "name": "活力火花",
+      "text": "所有技能牌都拥有污染2。",
+      "rarity": ""
+    },
+    "VOID_FORM": {
+      "name": "虚空形态",
+      "text": "每回合你打出的前2张牌会免费打出。",
+      "rarity": ""
+    },
+    "VULNERABLE": {
+      "name": "易伤",
+      "text": "回合内，受到的攻击伤害增加50%。",
+      "rarity": ""
+    },
+    "WASTE_AWAY": {
+      "name": "衰朽",
+      "text": "每回合获得的能量减少1点。",
+      "rarity": ""
+    },
+    "WEAK": {
+      "name": "虚弱",
+      "text": "虚弱的生物造成的攻击伤害减少25%。",
+      "rarity": ""
+    },
+    "WELL_LAID_PLANS": {
+      "name": "计划妥当",
+      "text": "在你的回合结束时，你不再丢弃你的手牌。",
+      "rarity": ""
+    },
+    "WITHERING_PRESENCE": {
+      "name": "凋萎存在",
+      "text": "你每打出6张牌，将一张凋萎加入你的手牌。",
+      "rarity": ""
+    },
+    "WRAITH_FORM": {
+      "name": "幽魂形态",
+      "text": "在你的回合开始时，失去1点敏捷。",
+      "rarity": ""
+    },
+    "WUPPYS_LOYALTY": {
+      "name": "瓦皮的忠诚",
+      "text": "瓦皮会吸收所有攻击伤害。",
+      "rarity": ""
+    },
+    "YAH": {
+      "name": "呀！",
+      "text": "每次你让箭矢松脱时，获得1点能量。",
+      "rarity": ""
+    },
+    "YOU_ARE_MINE": {
+      "name": "你是我的了",
+      "text": "下回合，获得3层虚弱、易伤和脆弱。",
+      "rarity": ""
+    },
+    "ACCELERANT_POWER": {
+      "name": "触媒",
+      "text": "中毒会多触发一次。",
+      "rarity": ""
+    },
+    "ACCURACY_POWER": {
+      "name": "精准",
+      "text": "小刀造成额外伤害。",
+      "rarity": ""
+    },
+    "ADAPTABLE_POWER": {
+      "name": "适者生存",
+      "text": "当this creature将要被击败时，它会复活变得更加强大。",
+      "rarity": ""
+    },
+    "AEONGLASS_DOMINION_POWER": {
+      "name": "永世沙漏的支配",
+      "text": "在你的回合开始时，将1张凋萎添加到你的抽牌堆顶。",
+      "rarity": ""
+    },
+    "AFTERIMAGE_POWER": {
+      "name": "余像",
+      "text": "你每打出一张牌，都获得1点格挡。",
+      "rarity": ""
+    },
+    "AGGRESSION_POWER": {
+      "name": "好勇斗狠",
+      "text": "在你的回合开始时，将你弃牌堆的一张随机攻击牌放入你的手牌并将其在本场战斗中升级。",
+      "rarity": ""
+    },
+    "AIM_POWER": {
+      "name": "瞄准",
+      "text": "你的下一支箭矢造成额外伤害。",
+      "rarity": ""
+    },
+    "ALL_IS_WELL_POWER": {
+      "name": "万事无忧",
+      "text": "每当你生成一张悲伤时，获得4点格挡。",
+      "rarity": ""
+    },
+    "AMNESIA_POWER": {
+      "name": "失忆",
+      "text": "本回合，少抽2张牌并失去1点能量。",
+      "rarity": ""
+    },
+    "ARCHERY_POWER": {
+      "name": "箭术",
+      "text": "在你的回合开始时，获得6点瞄准。",
+      "rarity": ""
+    },
+    "ARSENAL_POWER": {
+      "name": "武器库",
+      "text": "每当你生成一张牌，就获得1点力量。",
+      "rarity": ""
+    },
+    "ARTIFACT_POWER": {
+      "name": "人工制品",
+      "text": "免疫负面效果。",
+      "rarity": ""
+    },
+    "ASLEEP_POWER": {
+      "name": "沉睡",
+      "text": "在失去生命时或在回合后苏醒。",
+      "rarity": ""
+    },
+    "AUTOMATION_POWER": {
+      "name": "自动化",
+      "text": "你每抽10张牌时，获得1点能量。",
+      "rarity": ""
+    },
+    "BACK_ATTACK_LEFT_POWER": {
+      "name": "后方攻击",
+      "text": "从后方对你攻击时，造成的伤害增加50%。",
+      "rarity": ""
+    },
+    "BACK_ATTACK_RIGHT_POWER": {
+      "name": "后方攻击",
+      "text": "从后方对你攻击时，造成的伤害增加50%。",
+      "rarity": ""
+    },
+    "BARRICADE_POWER": {
+      "name": "壁垒",
+      "text": "格挡不会在你的回合开始时被移除。",
+      "rarity": ""
+    },
+    "BATTLEWORN_DUMMY_TIME_LIMIT_POWER": {
+      "name": "时间限制",
+      "text": "你还有3个回合来击败战斗好伙伴。",
+      "rarity": ""
+    },
+    "BEACON_OF_HOPE_POWER": {
+      "name": "希望灯塔",
+      "text": "每当你在你的回合获得格挡时，其他玩家获得相应一半的格挡。",
+      "rarity": ""
+    },
+    "BIASED_COGNITION_POWER": {
+      "name": "偏差认知",
+      "text": "在你的回合开始时，失去1点集中。",
+      "rarity": ""
+    },
+    "BLACK_HOLE_POWER": {
+      "name": "黑洞",
+      "text": "每当你花费或获得1颗辉星时，对所有敌人造成3点伤害。",
+      "rarity": ""
+    },
+    "BLOCK_NEXT_TURN_POWER": {
+      "name": "下回合格挡",
+      "text": "在你的下个回合开始时，获得4点格挡。",
+      "rarity": ""
+    },
+    "BLUR_POWER": {
+      "name": "残影",
+      "text": "你的下一回合开始时格挡不会消失。",
+      "rarity": ""
+    },
+    "BORROWED_TIME_POWER": {
+      "name": "预借时间",
+      "text": "卡牌在本回合耗能增加1点能量。",
+      "rarity": ""
+    },
+    "BUFFER_POWER": {
+      "name": "缓冲",
+      "text": "阻止下一次你受到的生命值损伤。",
+      "rarity": ""
+    },
+    "BURROWED_POWER": {
+      "name": "埋地",
+      "text": "格挡不会在this creature的回合开始时移除。如果所有格挡被移除，则将其击晕。",
+      "rarity": ""
+    },
+    "BURST_POWER": {
+      "name": "爆发",
+      "text": "本回合，你的下一张技能牌会多打出一次。",
+      "rarity": ""
+    },
+    "CACOPHONY_POWER": {
+      "name": "不谐合曲",
+      "text": "所有玩家再抽33张牌，就能对随机一名敌人造成点伤害。",
+      "rarity": ""
+    },
+    "CALAMITY_POWER": {
+      "name": "劫难",
+      "text": "每当你打出一张攻击牌时，将一张随机攻击牌添加到你的手牌。",
+      "rarity": ""
+    },
+    "CALCIFY_POWER": {
+      "name": "钙化",
+      "text": "奥斯提的攻击造成额外伤害。",
+      "rarity": ""
+    },
+    "CALL_OF_THE_VOID_POWER": {
+      "name": "虚空之唤",
+      "text": "在你的回合开始时，将1张随机牌添加到你的手牌并给予其虚无。",
+      "rarity": ""
+    },
+    "CHAINS_OF_BINDING_POWER": {
+      "name": "魂缚锁链",
+      "text": "每回合抽到的前张牌将会被侵蚀为魂缚。",
+      "rarity": ""
+    },
+    "CHILD_OF_THE_STARS_POWER": {
+      "name": "群星之子",
+      "text": "每花费一点1颗辉星，获得2点格挡。",
+      "rarity": ""
+    },
+    "CLARITY_POWER": {
+      "name": "明晰",
+      "text": "在你的下一个回合开始时，额外抽1张牌。",
+      "rarity": ""
+    },
+    "COLOSSUS_POWER": {
+      "name": "巨像",
+      "text": "回合内，你从易伤敌人处受到的伤害减少50%。",
+      "rarity": ""
+    },
+    "COMPOST_POWER": {
+      "name": "堆肥",
+      "text": "Whenever ANYONE dies, ALL players gain 1点能量.",
+      "rarity": ""
+    },
+    "CONCOCT_POWER": {
+      "name": "调制",
+      "text": "每当你在本回合造成未被格挡的攻击伤害时，给予3层中毒。",
+      "rarity": ""
+    },
+    "CONDUCTORS_BATON_POWER": {
+      "name": "指挥棒",
+      "text": "在你的下个回合开始前，受到的攻击伤害减少25%。",
+      "rarity": ""
+    },
+    "CONFUSED_POWER": {
+      "name": "混乱",
+      "text": "你的卡牌耗能会在抽取时变化，范围为0到3。",
+      "rarity": ""
+    },
+    "CONQUEROR_POWER": {
+      "name": "征服者",
+      "text": "君王之剑在回合内对this creature造成双倍伤害。",
+      "rarity": ""
+    },
+    "CONSTRICT_POWER": {
+      "name": "紧缠",
+      "text": "蛇行扼杀者存活时，在你的回合结束时受到1点伤害。",
+      "rarity": ""
+    },
+    "CONSUMING_SHADOW_POWER": {
+      "name": "吞噬暗影",
+      "text": "在你的回合结束时，激发你最左侧的充能球。",
+      "rarity": ""
+    },
+    "COOLANT_POWER": {
+      "name": "冷却剂",
+      "text": "在你的回合开始时，每有一种不同的充能球获得3点格挡。",
+      "rarity": ""
+    },
+    "CORROSIVE_WAVE_POWER": {
+      "name": "腐蚀波",
+      "text": "你在本回合每抽到一张牌，就给予所有敌人2点中毒。",
+      "rarity": ""
+    },
+    "CORRUPTION_POWER": {
+      "name": "腐化",
+      "text": "所有技能牌耗能变为0。 所有技能牌在打出时被消耗。",
+      "rarity": ""
+    },
+    "COUNTDOWN_POWER": {
+      "name": "倒数计时",
+      "text": "在你的回合开始时，给予随机敌人6层灾厄。",
+      "rarity": ""
+    },
+    "COVERED_POWER": {
+      "name": "掩护",
+      "text": "有盟友在掩护你。所有朝向你的攻击会被改为瞄准对方。",
+      "rarity": ""
+    },
+    "COVERING_FIRE_POWER": {
+      "name": "火力掩护",
+      "text": "每当你发射时，盟友们获得点格挡。",
+      "rarity": ""
+    },
+    "CRAB_RAGE_POWER": {
+      "name": "蟹之怒",
+      "text": "当有盟友死亡时，this creature获得6点力量和99点格挡。",
+      "rarity": ""
+    },
+    "CREATIVE_AI_POWER": {
+      "name": "创造性AI",
+      "text": "在你的回合开始时，将一张随机能力牌添加到你的手牌。",
+      "rarity": ""
+    },
+    "CRIMSON_MANTLE_POWER": {
+      "name": "绯红披风",
+      "text": "在你的回合开始时，失去生命并获得格挡。",
+      "rarity": ""
+    },
+    "CRUELTY_POWER": {
+      "name": "残酷",
+      "text": "以上敌人受到额外伤害。",
+      "rarity": ""
+    },
+    "CURIOUS_POWER": {
+      "name": "好奇",
+      "text": "能力牌的耗能减少11点能量。",
+      "rarity": ""
+    },
+    "CURL_UP_POWER": {
+      "name": "蜷身",
+      "text": "受到伤害时，蜷起身子并获得格挡。（每场战斗一次）",
+      "rarity": ""
+    },
+    "DAMPEN_POWER": {
+      "name": "抑制",
+      "text": "魔法骑士存活时，你的所有卡牌被降级。",
+      "rarity": ""
+    },
+    "DANSE_MACABRE_POWER": {
+      "name": "死亡之舞",
+      "text": "每当你打出一张耗能为2点能量或更高的牌时，获得点格挡。",
+      "rarity": ""
+    },
+    "DARK_EMBRACE_POWER": {
+      "name": "黑暗之拥",
+      "text": "每当有一张牌被消耗时，抽1张牌。",
+      "rarity": ""
+    },
+    "DEBILITATE_POWER": {
+      "name": "摧残",
+      "text": "2回合内，易伤和虚弱的效果变为两倍。",
+      "rarity": ""
+    },
+    "DEMESNE_POWER": {
+      "name": "领域",
+      "text": "在你的回合开始时，获得1点能量并额外抽1张牌。",
+      "rarity": ""
+    },
+    "DEMISE_POWER": {
+      "name": "消亡",
+      "text": "This creature的回合结束时，this creature失去点生命。",
+      "rarity": ""
+    },
+    "DEMON_FORM_POWER": {
+      "name": "恶魔形态",
+      "text": "在你的回合开始时，获得3点力量。",
+      "rarity": ""
+    },
+    "DEVOUR_LIFE_POWER": {
+      "name": "吞噬生命",
+      "text": "每当你打出一张灵魂时，召唤1。",
+      "rarity": ""
+    },
+    "DEXTERITY_POWER": {
+      "name": "敏捷",
+      "text": "增加从卡牌中获得的格挡值点。",
+      "rarity": ""
+    },
+    "DIE_FOR_YOU_POWER": {
+      "name": "为你而死",
+      "text": "奥斯提会吸收所有未被格挡的攻击伤害。",
+      "rarity": ""
+    },
+    "DISINTEGRATION_POWER": {
+      "name": "瓦解",
+      "text": "在你的回合结束时，受到点伤害。",
+      "rarity": ""
+    },
+    "DISLIKE_YOU_POWER": {
+      "name": "不喜欢你",
+      "text": "这名敌人从下一次射击中受到的伤害增加50%。",
+      "rarity": ""
+    },
+    "DOOM_POWER": {
+      "name": "灾厄",
+      "text": "在敌人的回合结束时，如果this creature的生命值不高于，则this creature立即死亡。",
+      "rarity": ""
+    },
+    "DOUBLE_DAMAGE_POWER": {
+      "name": "双倍伤害",
+      "text": "本回合，攻击造成双倍伤害。",
+      "rarity": ""
+    },
+    "DRAW_CARDS_NEXT_TURN_POWER": {
+      "name": "下回合抽牌",
+      "text": "在你的下回合开始时，额外抽1张牌。",
+      "rarity": ""
+    },
+    "DUPLICATION_POWER": {
+      "name": "复制",
+      "text": "你下一张打出的牌会多打出一次。",
+      "rarity": ""
+    },
+    "ECHO_FORM_POWER": {
+      "name": "回响形态",
+      "text": "你每回合打出的第一张牌会多打出一次。",
+      "rarity": ""
+    },
+    "ECSTASY_POWER": {
+      "name": "狂喜",
+      "text": "在你的回合开始时，将你手牌中的1张随机悲伤变化为喜悦。",
+      "rarity": ""
+    },
+    "ENCORE_POWER": {
+      "name": "安可",
+      "text": "本回合你还能再打出1张牌。",
+      "rarity": ""
+    },
+    "ENERGY_NEXT_TURN_POWER": {
+      "name": "下回合能量",
+      "text": "在下回合额外获得能量。",
+      "rarity": ""
+    },
+    "ENNUI_POWER": {
+      "name": "倦怠",
+      "text": "在你的回合开始时，将1张悲伤加入你的手牌并额外抽2张牌。",
+      "rarity": ""
+    },
+    "ENRAGE_POWER": {
+      "name": "激怒",
+      "text": "每当你打出一张技能牌时，获得2点力量。",
+      "rarity": ""
+    },
+    "ENSEMBLE_POWER": {
+      "name": "大合唱",
+      "text": "接下来3张其他玩家打出的牌1点能量耗能为0。",
+      "rarity": ""
+    },
+    "ENTROPY_POWER": {
+      "name": "熵",
+      "text": "在你的回合开始时，变化你手牌中的1张牌。",
+      "rarity": ""
+    },
+    "ENVENOM_POWER": {
+      "name": "涂毒",
+      "text": "每当你造成未被格挡的伤害时，给予1层中毒。",
+      "rarity": ""
+    },
+    "ESCAPE_ARTIST_POWER": {
+      "name": "逃脱大师",
+      "text": "在4回合后离开战斗。",
+      "rarity": ""
+    },
+    "EXPLOSIVE_ARROWS_POWER": {
+      "name": "爆炸箭矢",
+      "text": "每当你扎穿一名敌人时，对所有敌人造成8点伤害。",
+      "rarity": ""
+    },
+    "EXPLOSIVE_POWER": {
+      "name": "爆炸",
+      "text": "当这个生物死亡时，将会爆炸造成伤害。",
+      "rarity": ""
+    },
+    "EXTRA_TURN_POWER": {
+      "name": "额外回合",
+      "text": "在本回合后，额外进行一个回合。",
+      "rarity": ""
+    },
+    "FAN_OF_KNIVES_POWER": {
+      "name": "刀扇",
+      "text": "小刀会命中所有敌人。",
+      "rarity": ""
+    },
+    "FASTEN_POWER": {
+      "name": "勒紧",
+      "text": "从“防御”牌中额外获得4点格挡。",
+      "rarity": ""
+    },
+    "FEEL_NO_PAIN_POWER": {
+      "name": "无惧疼痛",
+      "text": "每当有一张牌被消耗时，获得3点格挡。",
+      "rarity": ""
+    },
+    "FERAL_POWER": {
+      "name": "野性",
+      "text": "每回合你第一次打出0点能量攻击牌时，将其放回你的手牌中。",
+      "rarity": ""
+    },
+    "FLAME_BARRIER_POWER": {
+      "name": "火焰屏障",
+      "text": "本回合你每次受到攻击时，反击造成4点伤害。",
+      "rarity": ""
+    },
+    "FLANKING_POWER": {
+      "name": "夹击",
+      "text": "其他盟友在本回合对这名敌人造成2倍攻击伤害。",
+      "rarity": ""
+    },
+    "FLUTTER_POWER": {
+      "name": "振翅",
+      "text": "从攻击牌中受到的伤害减少50%。对其造成次攻击伤害可以将其击晕。",
+      "rarity": ""
+    },
+    "FOCUS_POWER": {
+      "name": "集中",
+      "text": "提升充能球的效力点。",
+      "rarity": ""
+    },
+    "FORBIDDEN_GRIMOIRE_POWER": {
+      "name": "禁忌魔典",
+      "text": "在战斗结束时，从你的牌组中移除一张牌。",
+      "rarity": ""
+    },
+    "FOREGONE_CONCLUSION_POWER": {
+      "name": "既定事项",
+      "text": "下回合，将你抽牌堆中的3张牌放入你的手牌。",
+      "rarity": ""
+    },
+    "FRAIL_POWER": {
+      "name": "脆弱",
+      "text": "脆弱时，从卡牌中获得的格挡值减少25%。",
+      "rarity": ""
+    },
+    "FREE_ATTACK_POWER": {
+      "name": "免费攻击",
+      "text": "你的下一张攻击牌耗能为01点能量。",
+      "rarity": ""
+    },
+    "FREE_POWER_POWER": {
+      "name": "免费能力",
+      "text": "你的下一张能力牌耗能为0 1点能量。",
+      "rarity": ""
+    },
+    "FREE_SKILL_POWER": {
+      "name": "免费技能",
+      "text": "你的下一张技能牌耗能为01点能量。",
+      "rarity": ""
+    },
+    "FRIENDSHIP_POWER": {
+      "name": "友谊",
+      "text": "每回合开始时获得1点能量。",
+      "rarity": ""
+    },
+    "FURNACE_POWER": {
+      "name": "熔炉",
+      "text": "在你的回合开始时，铸造5。",
+      "rarity": ""
+    },
+    "GALVANIC_POWER": {
+      "name": "流电",
+      "text": "能力牌被侵蚀为流电。",
+      "rarity": ""
+    },
+    "GENESIS_POWER": {
+      "name": "创世纪",
+      "text": "在你的回合开始时，获得1颗辉星。",
+      "rarity": ""
+    },
+    "GIGANTIFICATION_POWER": {
+      "name": "超巨化",
+      "text": "你打出的下一张攻击牌造成三倍伤害。",
+      "rarity": ""
+    },
+    "GOD_BYRD_POWER": {
+      "name": "异鸟猛击",
+      "text": "在你的下个回合开始时，对所有敌人造成20点伤害。",
+      "rarity": ""
+    },
+    "GRAVITY_POWER": {
+      "name": "引力",
+      "text": "本回合，你每打出一张牌，对所有敌人造成2点伤害。",
+      "rarity": ""
+    },
+    "GUARDED_POWER": {
+      "name": "护卫",
+      "text": "从敌人处受到的伤害减少50%。如果[Applier.StringValue]死亡，则移除。",
+      "rarity": ""
+    },
+    "HAILSTORM_POWER": {
+      "name": "冰雹风暴",
+      "text": "在你的回合结束时，如果你有冰霜充能球，则对所有敌人造成6点伤害。",
+      "rarity": ""
+    },
+    "HAMMER_TIME_POWER": {
+      "name": "锤子时间",
+      "text": "每当你铸造时，所有盟友也铸造相同数值。",
+      "rarity": ""
+    },
+    "HANG_POWER": {
+      "name": "吊杀",
+      "text": "所有吊杀牌对这名敌人造成2倍伤害。",
+      "rarity": ""
+    },
+    "HARDENED_SHELL_POWER": {
+      "name": "硬化外壳",
+      "text": "This creature每回合失去的生命值不会超过点。",
+      "rarity": ""
+    },
+    "HARD_TO_KILL_POWER": {
+      "name": "难以杀灭",
+      "text": "This creature受到的所有生命减少效果不会超过点。",
+      "rarity": ""
+    },
+    "HATCH_POWER": {
+      "name": "孵化",
+      "text": "X回合后孵化。",
+      "rarity": ""
+    },
+    "HAUNT_POWER": {
+      "name": "纠缠",
+      "text": "每当你打出一张灵魂时，一个随机敌人失去3点生命。",
+      "rarity": ""
+    },
+    "HEIST_POWER": {
+      "name": "盗窃",
+      "text": "被击杀时，返还所有偷走的金币。",
+      "rarity": ""
+    },
+    "HELLO_WORLD_POWER": {
+      "name": "你好世界",
+      "text": "在你的回合开始时，将1张随机普通牌加入你的手牌。",
+      "rarity": ""
+    },
+    "HELLRAISER_POWER": {
+      "name": "地狱狂徒",
+      "text": "每当你抽到名字中有“打击”的牌时，对一名随机敌人打出这张牌。",
+      "rarity": ""
+    },
+    "HEX_POWER": {
+      "name": "恶咒",
+      "text": "幽灵骑士存活时，你的所有卡牌都拥有虚无。",
+      "rarity": ""
+    },
+    "HIBERNATE_POWER": {
+      "name": "休眠",
+      "text": "本回合，你的冰霜充能球将会为所有盟友施加格挡。",
+      "rarity": ""
+    },
+    "HIDDEN_ROOTS_POWER": {
+      "name": "潜伏根系",
+      "text": "在你的回合开始时，获得5点拉伸。",
+      "rarity": ""
+    },
+    "HIGH_VOLTAGE_POWER": {
+      "name": "高电压",
+      "text": "This creature的回合结束时，会获得点力量。",
+      "rarity": ""
+    },
+    "HONING_POWER": {
+      "name": "磨砺",
+      "text": "箭矢造成双倍伤害。",
+      "rarity": ""
+    },
+    "ILLUSION_POWER": {
+      "name": "幻象",
+      "text": "死亡时，下回合会以完整生命值复活。",
+      "rarity": ""
+    },
+    "IMBALANCED_POWER": {
+      "name": "失衡",
+      "text": "如果this creature的攻击被完全格挡，则它将被击晕。",
+      "rarity": ""
+    },
+    "IMITATION_LEARNING_POWER": {
+      "name": "模仿学习",
+      "text": "当另一名玩家打出能力牌时，你打出一张该牌的复制品。",
+      "rarity": ""
+    },
+    "IMPALED_POWER": {
+      "name": "扎穿",
+      "text": "这支箭矢将在你再命中这名敌人3次后松脱。",
+      "rarity": ""
+    },
+    "IMPROVEMENT_POWER": {
+      "name": "改善",
+      "text": "在战斗结束时，随机升级一张牌。",
+      "rarity": ""
+    },
+    "INFERNO_POWER": {
+      "name": "狱火",
+      "text": "在你的回合开始时，失去1点生命。每当你在自己的回合中失去生命时，对所有敌人造成4点伤害。",
+      "rarity": ""
+    },
+    "INFESTED_POWER": {
+      "name": "寄生物",
+      "text": "死亡时，召唤……某种东西。",
+      "rarity": ""
+    },
+    "INFINITE_BLADES_POWER": {
+      "name": "无尽刀刃",
+      "text": "在你的回合开始时，在你的手牌中加入一张小刀。",
+      "rarity": ""
+    },
+    "INSATIABLE_DOMINION_POWER": {
+      "name": "无厌沙虫的支配",
+      "text": "在你的回合结束时，受到2点伤害，然后将伤害增加一点。",
+      "rarity": ""
+    },
+    "INTANGIBLE_POWER": {
+      "name": "无实体",
+      "text": "将本回合受到的所有伤害和生命减少效果降低为1。",
+      "rarity": ""
+    },
+    "INTERCEPT_POWER": {
+      "name": "拦截",
+      "text": "你正在掩护另一名玩家。本回合所有对其发起的攻击都会转移到你的身上。",
+      "rarity": ""
+    },
+    "ITERATION_POWER": {
+      "name": "迭代",
+      "text": "每回合你第一次抽到状态牌时，抽更多牌。",
+      "rarity": ""
+    },
+    "JUGGERNAUT_POWER": {
+      "name": "势不可当",
+      "text": "每当你获得格挡时，对随机敌人造成6点伤害。",
+      "rarity": ""
+    },
+    "JUGGLING_POWER": {
+      "name": "杂耍",
+      "text": "将你在每回合打出的第三张攻击牌的复制品加入你的手牌。",
+      "rarity": ""
+    },
+    "KI_VERSE_POWER": {
+      "name": "叽 诗句",
+      "text": "你打出的下一张“哇”或“啾”牌会被额外打出一次。",
+      "rarity": ""
+    },
+    "KNOCKDOWN_POWER": {
+      "name": "击倒",
+      "text": "该敌人在本回合受到的来自其他玩家的伤害变为倍。",
+      "rarity": ""
+    },
+    "LAGAVULIN_MATRIARCH_DOMINION_POWER": {
+      "name": "乐加维林族母的支配",
+      "text": "本回合结束时，失去1点力量和敏捷。",
+      "rarity": ""
+    },
+    "LEADERSHIP_POWER": {
+      "name": "领袖气质",
+      "text": "所有其他盟友造成1点额外伤害。",
+      "rarity": ""
+    },
+    "LETHALITY_POWER": {
+      "name": "致死性",
+      "text": "每回合的第一张攻击牌会造成50%额外伤害。",
+      "rarity": ""
+    },
+    "LIGHTNING_ROD_POWER": {
+      "name": "引雷针",
+      "text": "在下2个回合开始时，生成1个闪电充能球。",
+      "rarity": ""
+    },
+    "LOOP_POWER": {
+      "name": "循环",
+      "text": "在你的回合开始时，触发你最右侧充能球的被动能力。",
+      "rarity": ""
+    },
+    "LOST_LUTE_POWER": {
+      "name": "失落鲁特琴",
+      "text": "每当你获得旋律时，打出你抽牌堆顶的牌。",
+      "rarity": ""
+    },
+    "LULLABY_POWER": {
+      "name": "摇篮曲",
+      "text": "当你获得所有旋律时，获得16点格挡。",
+      "rarity": ""
+    },
+    "MACHINE_LEARNING_POWER": {
+      "name": "机器学习",
+      "text": "在你的回合开始时，额外抽1张牌。",
+      "rarity": ""
+    },
+    "MAGIC_BOMB_POWER": {
+      "name": "魔法炸弹",
+      "text": "在你的回合结束时受到20点伤害。如果魔法骑士死亡，消除这一效果。",
+      "rarity": ""
+    },
+    "MASTER_PLANNER_POWER": {
+      "name": "谋划专家",
+      "text": "当你打出技能牌时，该牌获得奇巧。",
+      "rarity": ""
+    },
+    "MAYHEM_POWER": {
+      "name": "乱战",
+      "text": "在你的回合开始时，打出你抽牌堆顶部的牌。",
+      "rarity": ""
+    },
+    "MIND_ROT_POWER": {
+      "name": "心灵腐化",
+      "text": "每回合少抽1张牌。",
+      "rarity": ""
+    },
+    "MINION_POWER": {
+      "name": "爪牙",
+      "text": "爪牙会在他们的领导者死亡时放弃战斗。",
+      "rarity": ""
+    },
+    "MONARCHS_GAZE_POWER": {
+      "name": "王之凝视",
+      "text": "每当你攻击敌人时，这名敌人在本回合失去1点力量。",
+      "rarity": ""
+    },
+    "MONOLOGUE_POWER": {
+      "name": "独白",
+      "text": "每当你在本回合打出卡牌时，在本回合获得1点力量。",
+      "rarity": ""
+    },
+    "MOTIF_POWER": {
+      "name": "曲中意",
+      "text": "每当你获得旋律时，抽1张牌。",
+      "rarity": ""
+    },
+    "MYTHIC_FORM_POWER": {
+      "name": "神话形态",
+      "text": "在你的回合开始时，将1张随机塔罗牌加入你的手牌。",
+      "rarity": ""
+    },
+    "NECRO_MASTERY_POWER": {
+      "name": "亡灵精通",
+      "text": "每当奥斯提失去生命值时，所有敌人失去等量生命值。",
+      "rarity": ""
+    },
+    "NEMESIS_POWER": {
+      "name": "天罚",
+      "text": "每两个回合结束时，获得1层无实体。",
+      "rarity": ""
+    },
+    "NEUROSURGE_POWER": {
+      "name": "精神过载",
+      "text": "在你的回合开始时，给予自身3层灾厄。",
+      "rarity": ""
+    },
+    "NIGHTMARE_POWER": {
+      "name": "夜魇",
+      "text": "在下个回合，将所选牌的3张复制品加入你的手牌。",
+      "rarity": ""
+    },
+    "NOSTALGIA_POWER": {
+      "name": "怀旧",
+      "text": "每回合被打出第一张攻击或技能牌，将其放置于你的抽牌堆顶端。",
+      "rarity": ""
+    },
+    "NOXIOUS_FUMES_POWER": {
+      "name": "毒雾",
+      "text": "在你的回合开始时，给予所有敌人2层中毒。",
+      "rarity": ""
+    },
+    "NO_BLOCK_POWER": {
+      "name": "不可格挡",
+      "text": "你无法从卡牌中获得格挡。",
+      "rarity": ""
+    },
+    "NO_DRAW_POWER": {
+      "name": "不可抽牌",
+      "text": "你在本回合无法再抽更多牌。",
+      "rarity": ""
+    },
+    "NO_ENERGY_GAIN_POWER": {
+      "name": "无法获得能量",
+      "text": "你在本回合无法再获得更多1点能量。",
+      "rarity": ""
+    },
+    "OBLIVION_POWER": {
+      "name": "湮灭",
+      "text": "你在本回合内每打出一张牌，就给予该敌人1层灾厄。",
+      "rarity": ""
+    },
+    "ONE_FOR_ALL_POWER": {
+      "name": "一心化万",
+      "text": "你的01点能量攻击牌造成更多伤害。",
+      "rarity": ""
+    },
+    "ONE_TWO_PUNCH_POWER": {
+      "name": "连环拳",
+      "text": "本回合，你的下一张攻击牌会多打出一次。",
+      "rarity": ""
+    },
+    "ORBIT_POWER": {
+      "name": "环绕轨道",
+      "text": "你每花费4点能量，获得1点能量。",
+      "rarity": ""
+    },
+    "PAGESTORM_POWER": {
+      "name": "书页风暴",
+      "text": "每当你抽到一张虚无牌时，抽1张牌。",
+      "rarity": ""
+    },
+    "PAINFUL_STABS_POWER": {
+      "name": "疼痛戳刺",
+      "text": "每次你受到未被格挡的伤害时，将1张伤口洗入你的弃牌堆。",
+      "rarity": ""
+    },
+    "PALE_BLUE_DOT_POWER": {
+      "name": "暗淡蓝点",
+      "text": "如果你在一回合内打出至少5张牌，则在你的下一回合开始时额外抽张牌。",
+      "rarity": ""
+    },
+    "PANACHE_POWER": {
+      "name": "神气制胜",
+      "text": "如果你在本回合再打出5张牌，就对所有敌人造成点伤害。",
+      "rarity": ""
+    },
+    "PAPER_CUTS_POWER": {
+      "name": "纸伤难愈",
+      "text": "每当this creature对你造成未被格挡的伤害时，你失去点最大生命。",
+      "rarity": ""
+    },
+    "PARRY_POWER": {
+      "name": "招架",
+      "text": "君王之剑现在能让你获得格挡。",
+      "rarity": ""
+    },
+    "PERSONAL_HIVE_POWER": {
+      "name": "人体蜂房",
+      "text": "每当这个敌人被攻击命中时，在你的抽牌堆中加入晕眩。",
+      "rarity": ""
+    },
+    "PHANTOM_BLADES_POWER": {
+      "name": "幻影之刃",
+      "text": "小刀获得保留。 你每回合打出的第一张小刀伤害增加8。",
+      "rarity": ""
+    },
+    "PILLAR_OF_CREATION_POWER": {
+      "name": "创世之柱",
+      "text": "每当你生成卡牌时，获得点格挡。",
+      "rarity": ""
+    },
+    "PLATING_POWER": {
+      "name": "覆甲",
+      "text": "在你的回合结束时获得点格挡。覆甲会在你的回合开始时减少1层。",
+      "rarity": ""
+    },
+    "PLOW_POWER": {
+      "name": "横冲直撞",
+      "text": "This creature的生命值第一次下降到或更低时，将其击晕并使其失去所有力量。",
+      "rarity": ""
+    },
+    "POISON_POWER": {
+      "name": "中毒",
+      "text": "中毒的生物会在自身回合开始时失去生命。中毒层数每回合减少1。",
+      "rarity": ""
+    },
+    "POSSESS_SPEED_POWER": {
+      "name": "抢夺速度",
+      "text": "被击杀时，将偷窃的所有敏捷返还给玩家。",
+      "rarity": ""
+    },
+    "POSSESS_STRENGTH_POWER": {
+      "name": "抢夺力量",
+      "text": "被击杀时，将偷窃的所有力量返还给玩家。",
+      "rarity": ""
+    },
+    "PREP_TIME_POWER": {
+      "name": "准备时间",
+      "text": "在你的回合开始时，获得4点活力。",
+      "rarity": ""
+    },
+    "PYRE_POWER": {
+      "name": "薪火之源",
+      "text": "在每回合开始时获得1点能量。",
+      "rarity": ""
+    },
+    "QUIETUS_POWER": {
+      "name": "寂灭",
+      "text": "本回合，你的下一张射击将造成2倍伤害。",
+      "rarity": ""
+    },
+    "RADIANCE_POWER": {
+      "name": "明耀",
+      "text": "在下个回合额外获得1点能量。",
+      "rarity": ""
+    },
+    "RAGE_POWER": {
+      "name": "狂怒",
+      "text": "本回合，你每打出一张攻击牌就获得3点格挡。",
+      "rarity": ""
+    },
+    "RAMPART_POWER": {
+      "name": "盾墙",
+      "text": "在玩家回合开始时，高塔炮手获得25点格挡。",
+      "rarity": ""
+    },
+    "RAVENOUS_POWER": {
+      "name": "饥饿",
+      "text": "当有敌人死亡时，噬尸蛞蝓会立即吃下尸体，在本回合被击晕然后获得1点力量。",
+      "rarity": ""
+    },
+    "REAPER_FORM_POWER": {
+      "name": "死神形态",
+      "text": "每当你的攻击造成伤害时，同时给予等量的灾厄。",
+      "rarity": ""
+    },
+    "REATTACH_POWER": {
+      "name": "接续",
+      "text": "如果身体还有存活的其他部分，则在2回合后以25点生命复活。",
+      "rarity": ""
+    },
+    "REBOUND_POWER": {
+      "name": "弹回",
+      "text": "将你在本回合打出的下一张牌放置到你的抽牌堆顶部。",
+      "rarity": ""
+    },
+    "REFLECT_POWER": {
+      "name": "倒映",
+      "text": "被格挡的伤害会反弹到攻击者身上。",
+      "rarity": ""
+    },
+    "REGEN_POWER": {
+      "name": "再生",
+      "text": "再生会在你的回合结束时回复相应生命。每回合再生的数值会减少1。",
+      "rarity": ""
+    },
+    "RETAIN_HAND_POWER": {
+      "name": "保留手牌",
+      "text": "在2回合内保留你的手牌。",
+      "rarity": ""
+    },
+    "RINGING_POWER": {
+      "name": "昏眩",
+      "text": "本回合你只能打出1张牌。",
+      "rarity": ""
+    },
+    "RITUAL_POWER": {
+      "name": "仪式",
+      "text": "在你的回合结束时获得力量。",
+      "rarity": ""
+    },
+    "ROLLING_BOULDER_POWER": {
+      "name": "滚石",
+      "text": "在你的回合开始时，对所有敌人造成点伤害，然后将此伤害增加5。",
+      "rarity": ""
+    },
+    "ROYALTIES_POWER": {
+      "name": "王国资产",
+      "text": "在战斗结束时，获得25金币。",
+      "rarity": ""
+    },
+    "RUPTURE_POWER": {
+      "name": "撕裂",
+      "text": "每当你在自身回合失去生命时，获得1点力量。",
+      "rarity": ""
+    },
+    "SANDPIT_POWER": {
+      "name": "沙坑",
+      "text": "无厌沙虫的能力。",
+      "rarity": ""
+    },
+    "SEEKING_EDGE_POWER": {
+      "name": "追踪之刃",
+      "text": "君王之剑现在会对所有敌人造成伤害。",
+      "rarity": ""
+    },
+    "SELF_FORMING_CLAY_POWER": {
+      "name": "自成型黏土",
+      "text": "在下回合获得3点格挡。",
+      "rarity": ""
+    },
+    "SENTRY_MODE_POWER": {
+      "name": "哨卫模式",
+      "text": "在你的回合开始时，将1张扫荡凝视加入你的手牌。",
+      "rarity": ""
+    },
+    "SERPENT_FORM_POWER": {
+      "name": "群蛇形态",
+      "text": "你每打出一张牌，就对随机一名敌人造成4点伤害。",
+      "rarity": ""
+    },
+    "SERRATED_ARROWS_POWER": {
+      "name": "锯齿箭矢",
+      "text": "处于扎穿状态的敌人从你的攻击牌中受到额外伤害。",
+      "rarity": ""
+    },
+    "SHADOWMELD_POWER": {
+      "name": "融入暗影",
+      "text": "本回合你获得的格挡值翻倍。",
+      "rarity": ""
+    },
+    "SHADOW_STEP_POWER": {
+      "name": "暗影步",
+      "text": "在下个回合，攻击造成双倍伤害。",
+      "rarity": ""
+    },
+    "SHOW_OFF_POWER": {
+      "name": "炫技",
+      "text": "如果你的下一次射击杀死一名敌人，则永久将这张炫技牌的瞄准增加点。",
+      "rarity": ""
+    },
+    "SHRIEK_POWER": {
+      "name": "尖叫",
+      "text": "This creature的生命值第一次降到或以下时，会被击晕。",
+      "rarity": ""
+    },
+    "SHRINK_POWER": {
+      "name": "缩小",
+      "text": "This creature的攻击伤害减少30%。",
+      "rarity": ""
+    },
+    "SHROUD_POWER": {
+      "name": "厄运之衣",
+      "text": "你每次给予灾厄时，获得3点格挡。",
+      "rarity": ""
+    },
+    "SIC_EM_POWER": {
+      "name": "紧追不放",
+      "text": "本回合，每当奥斯提命中这个敌人时，召唤3。",
+      "rarity": ""
+    },
+    "SIGNAL_BOOST_POWER": {
+      "name": "信号增强",
+      "text": "你的下一张能力牌会额外打出一次。",
+      "rarity": ""
+    },
+    "SIMPLETON_POWER": {
+      "name": "傻瓜",
+      "text": "在你的回合结束时，打出你手牌中耗能最低的牌。",
+      "rarity": ""
+    },
+    "SKITTISH_POWER": {
+      "name": "胆小",
+      "text": "This creature每回合第一次被命中时，获得点格挡。",
+      "rarity": ""
+    },
+    "SLEIGHT_OF_FLESH_POWER": {
+      "name": "血肉戏法",
+      "text": "每当你给予一个敌人负面状态时，使其受到13点伤害。",
+      "rarity": ""
+    },
+    "SLIPPERY_POWER": {
+      "name": "滑溜",
+      "text": "This creature下次要失去生命值时，只会失去1点生命。",
+      "rarity": ""
+    },
+    "SLOTH_POWER": {
+      "name": "懒惰",
+      "text": "你在每个回合不能打出超过3张牌。",
+      "rarity": ""
+    },
+    "SLOW_POWER": {
+      "name": "缓慢",
+      "text": "你在本回合内每打出一张牌，该敌人本回合从攻击牌中受到的伤害增加10%。",
+      "rarity": ""
+    },
+    "SLUMBER_POWER": {
+      "name": "熟睡",
+      "text": "在一定回合经过后或失去生命3次后苏醒。",
+      "rarity": ""
+    },
+    "SMOGGY_POWER": {
+      "name": "烟雾弥漫",
+      "text": "每回合你只能打出1张技能牌。",
+      "rarity": ""
+    },
+    "SMOKESTACK_POWER": {
+      "name": "烟囱",
+      "text": "每当你生成一张状态牌时，对所有敌人造成伤害。",
+      "rarity": ""
+    },
+    "SNEAKY_POWER": {
+      "name": "鬼祟",
+      "text": "每当另一名玩家攻击敌人时，获得格挡。",
+      "rarity": ""
+    },
+    "SOAR_POWER": {
+      "name": "翱翔",
+      "text": "在落地之前受到的伤害减少50%。",
+      "rarity": ""
+    },
+    "SONG_PATH_POWER": {
+      "name": "歌之道",
+      "text": "每当你获得“啾”旋律时，获得4点格挡。",
+      "rarity": ""
+    },
+    "SOULBOUND_POWER": {
+      "name": "灵魂绑定",
+      "text": "每当生成一张灵魂时，将一张灵魂添加到你的抽牌堆。",
+      "rarity": ""
+    },
+    "SPECTRUM_SHIFT_POWER": {
+      "name": "光谱偏移",
+      "text": "在你的回合开始时，将1张随机无色牌添加到你的手牌中。",
+      "rarity": ""
+    },
+    "SPEEDSTER_POWER": {
+      "name": "速行者",
+      "text": "每当你在回合中抽到一张牌时，对所有敌人造成3点伤害。",
+      "rarity": ""
+    },
+    "SPINNER_POWER": {
+      "name": "旋转工艺",
+      "text": "在你的回合开始时，生成1个玻璃充能球。",
+      "rarity": ""
+    },
+    "SPIRIT_OF_ASH_POWER": {
+      "name": "灰烬之灵",
+      "text": "每当你打出一张虚无牌时，获得4点格挡。",
+      "rarity": ""
+    },
+    "STAMPEDE_POWER": {
+      "name": "惊逃",
+      "text": "在你的回合结束时，随机打出你手牌中的1张攻击牌攻击随机敌人。",
+      "rarity": ""
+    },
+    "STAR_NEXT_TURN_POWER": {
+      "name": "下回合辉星",
+      "text": "在下回合获得1颗辉星。",
+      "rarity": ""
+    },
+    "STEAM_ERUPTION_POWER": {
+      "name": "蒸汽喷发",
+      "text": "被击杀时，在你的下一回合结束时造成伤害。",
+      "rarity": ""
+    },
+    "STOCK_POWER": {
+      "name": "库存",
+      "text": "被击杀时，召唤一个全新的巨斧机器人。",
+      "rarity": ""
+    },
+    "STORM_POWER": {
+      "name": "雷暴",
+      "text": "你每打出一张能力牌，就生成1个闪电充能球。",
+      "rarity": ""
+    },
+    "STRANGLE_POWER": {
+      "name": "紧勒",
+      "text": "本回合，你每次打出牌时，这名敌人失去2点生命。",
+      "rarity": ""
+    },
+    "STRATAGEM_POWER": {
+      "name": "计策",
+      "text": "你每次洗牌抽牌堆时，从中选择1张牌放入你的手牌。",
+      "rarity": ""
+    },
+    "STRENGTH_POWER": {
+      "name": "力量",
+      "text": "增加攻击牌造成的伤害值点。",
+      "rarity": ""
+    },
+    "STRETCH_POWER": {
+      "name": "拉伸",
+      "text": "下一次你获得格挡时，获得额外格挡。",
+      "rarity": ""
+    },
+    "SUBROUTINE_POWER": {
+      "name": "子程序",
+      "text": "你每次打出能力牌时，都获得1点能量。",
+      "rarity": ""
+    },
+    "SUCK_POWER": {
+      "name": "吮吸",
+      "text": "This creature每次对一名玩家造成未被格挡的伤害时，都会获得点力量。",
+      "rarity": ""
+    },
+    "SUMMON_NEXT_TURN_POWER": {
+      "name": "下回合召唤",
+      "text": "在你的下回合开始时，召唤2。",
+      "rarity": ""
+    },
+    "SURPRISE_POWER": {
+      "name": "意外",
+      "text": "这个生物有点不太对劲……",
+      "rarity": ""
+    },
+    "SURROUNDED_POWER": {
+      "name": "遭到包围",
+      "text": "被从后方攻击时受到的伤害增加50%。使用有目标的卡牌或药水来改变你的朝向。",
+      "rarity": ""
+    },
+    "SWIPE_POWER": {
+      "name": "顺走",
+      "text": "击杀这名敌人时，会取回被偷走的卡牌。",
+      "rarity": ""
+    },
+    "SWORD_SAGE_POWER": {
+      "name": "剑圣",
+      "text": "君王之剑获得重放1。",
+      "rarity": ""
+    },
+    "TAG_TEAM_POWER": {
+      "name": "多人组队",
+      "text": "另一名玩家对该敌人的下一张攻击牌会多打出一次。",
+      "rarity": ""
+    },
+    "TAINTED_POWER": {
+      "name": "污染",
+      "text": "在本回合受到额外的攻击伤害。",
+      "rarity": ""
+    },
+    "TANGLED_POWER": {
+      "name": "缠结",
+      "text": "本回合，攻击牌的能量耗能增加1。",
+      "rarity": ""
+    },
+    "TANK_POWER": {
+      "name": "肉盾",
+      "text": "自身受到敌人伤害增加50%。盟友受到敌人伤害减少50%。",
+      "rarity": ""
+    },
+    "TENDER_POWER": {
+      "name": "柔嫩",
+      "text": "本回合，你每打出一张牌，就失去1点力量和1点敏捷。",
+      "rarity": ""
+    },
+    "TERRITORIAL_POWER": {
+      "name": "领地意识",
+      "text": "在this creature的回合结束时，获得点力量。",
+      "rarity": ""
+    },
+    "THE_BOMB_POWER": {
+      "name": "炸弹",
+      "text": "在第3回合结束时，对所有敌人造成40点伤害。",
+      "rarity": ""
+    },
+    "THE_GAMBIT_POWER": {
+      "name": "孤注一掷",
+      "text": "如果你在这场战斗中受到未被格挡的攻击伤害，则立即死亡。",
+      "rarity": ""
+    },
+    "THE_HUNT_POWER": {
+      "name": "狩猎",
+      "text": "在战斗结束时额外获得1份卡牌奖励。",
+      "rarity": ""
+    },
+    "THE_SEALED_THRONE_POWER": {
+      "name": "封印王座",
+      "text": "你每打出一张牌，获得1颗辉星。",
+      "rarity": ""
+    },
+    "THIEVERY_POWER": {
+      "name": "偷窃",
+      "text": "攻击时偷走金币。",
+      "rarity": ""
+    },
+    "THORNS_POWER": {
+      "name": "荆棘",
+      "text": "当被攻击命中时，反击造成伤害。",
+      "rarity": ""
+    },
+    "THUNDER_POWER": {
+      "name": "雷霆",
+      "text": "每当你激发闪电充能球时，对命中的敌人造成8点伤害。",
+      "rarity": ""
+    },
+    "TOOLS_OF_THE_TRADE_POWER": {
+      "name": "必备工具",
+      "text": "在你的回合开始时，抽1张牌并丢弃1张牌。",
+      "rarity": ""
+    },
+    "TORIC_TOUGHNESS_POWER": {
+      "name": "坚韧之环",
+      "text": "在下2个回合开始时获得5点格挡。",
+      "rarity": ""
+    },
+    "TRACKING_POWER": {
+      "name": "跟踪",
+      "text": "虚弱的敌人从你的攻击牌中额外受到50%伤害。",
+      "rarity": ""
+    },
+    "TRASH_TO_TREASURE_POWER": {
+      "name": "化废为宝",
+      "text": "每当你生成状态牌的时候，随机生成1个充能球。",
+      "rarity": ""
+    },
+    "TUNE_POWER": {
+      "name": "调音",
+      "text": "每当你获得“叽”旋律时，获得8点瞄准。",
+      "rarity": ""
+    },
+    "TYRANNY_POWER": {
+      "name": "暴政",
+      "text": "在你的回合开始时，抽一张牌然后消耗你的一张手牌。",
+      "rarity": ""
+    },
+    "UNDERWORLD_POWER": {
+      "name": "幽冥之界",
+      "text": "每当其他玩家在本回合造成攻击伤害时，给予等量的灾厄。",
+      "rarity": ""
+    },
+    "UNMOVABLE_POWER": {
+      "name": "不动",
+      "text": "每个回合你第一次从卡牌中获得格挡时，将数值翻倍。",
+      "rarity": ""
+    },
+    "VEILPIERCER_POWER": {
+      "name": "刺破帷幕",
+      "text": "你打出的下一张虚无牌耗能为0。",
+      "rarity": ""
+    },
+    "VICIOUS_POWER": {
+      "name": "凶恶",
+      "text": "每当你给予易伤, 抽1张牌。",
+      "rarity": ""
+    },
+    "VIGOR_POWER": {
+      "name": "活力",
+      "text": "This creature的下一张攻击牌伤害增加点。",
+      "rarity": ""
+    },
+    "VIOLENT_CHORD_POWER": {
+      "name": "暴力和弦",
+      "text": "每当你获得“哇”旋律时，对一名随机敌人造成7点伤害。",
+      "rarity": ""
+    },
+    "VITAL_SPARK_POWER": {
+      "name": "活力火花",
+      "text": "所有技能牌都拥有污染2。",
+      "rarity": ""
+    },
+    "VOID_FORM_POWER": {
+      "name": "虚空形态",
+      "text": "每回合你打出的前2张牌会免费打出。",
+      "rarity": ""
+    },
+    "VULNERABLE_POWER": {
+      "name": "易伤",
+      "text": "回合内，受到的攻击伤害增加50%。",
+      "rarity": ""
+    },
+    "WASTE_AWAY_POWER": {
+      "name": "衰朽",
+      "text": "每回合获得的能量减少1点。",
+      "rarity": ""
+    },
+    "WEAK_POWER": {
+      "name": "虚弱",
+      "text": "虚弱的生物造成的攻击伤害减少25%。",
+      "rarity": ""
+    },
+    "WELL_LAID_PLANS_POWER": {
+      "name": "计划妥当",
+      "text": "在你的回合结束时，你不再丢弃你的手牌。",
+      "rarity": ""
+    },
+    "WITHERING_PRESENCE_POWER": {
+      "name": "凋萎存在",
+      "text": "你每打出6张牌，将一张凋萎加入你的手牌。",
+      "rarity": ""
+    },
+    "WRAITH_FORM_POWER": {
+      "name": "幽魂形态",
+      "text": "在你的回合开始时，失去1点敏捷。",
+      "rarity": ""
+    },
+    "WUPPYS_LOYALTY_POWER": {
+      "name": "瓦皮的忠诚",
+      "text": "瓦皮会吸收所有攻击伤害。",
+      "rarity": ""
+    },
+    "YAH_POWER": {
+      "name": "呀！",
+      "text": "每次你让箭矢松脱时，获得1点能量。",
+      "rarity": ""
+    },
+    "YOU_ARE_MINE_POWER": {
+      "name": "你是我的了",
+      "text": "下回合，获得3层虚弱、易伤和脆弱。",
+      "rarity": ""
+    }
+  },
+  "event": {
+    "ABYSSAL_BATHS.pages.ALL.options.LINGER": {
+      "name": "沉溺",
+      "text": "获得2点最大生命值。受到3点伤害。",
+      "event": "深渊浴场"
+    },
+    "ABYSSAL_BATHS.pages.ALL.options.EXIT_BATHS": {
+      "name": "离开浴场",
+      "text": "",
+      "event": "深渊浴场"
+    },
+    "ABYSSAL_BATHS.pages.DEATH_WARNING.options.LINGER": {
+      "name": "沉溺",
+      "text": "再泡下去，你就死定了。",
+      "event": "深渊浴场"
+    },
+    "ABYSSAL_BATHS.pages.DEATH_WARNING.options.EXIT_BATHS": {
+      "name": "离开浴场",
+      "text": "",
+      "event": "深渊浴场"
+    },
+    "ABYSSAL_BATHS.pages.IMMERSE.options.LINGER": {
+      "name": "沉溺",
+      "text": "获得2点最大生命值。受到4点伤害。",
+      "event": "深渊浴场"
+    },
+    "ABYSSAL_BATHS.pages.IMMERSE.options.EXIT_BATHS": {
+      "name": "离开浴场",
+      "text": "",
+      "event": "深渊浴场"
+    },
+    "ABYSSAL_BATHS.pages.INITIAL.options.IMMERSE": {
+      "name": "投身其中",
+      "text": "获得2点最大生命值。受到3点伤害。",
+      "event": "深渊浴场"
+    },
+    "ABYSSAL_BATHS.pages.INITIAL.options.ABSTAIN": {
+      "name": "敬而远之",
+      "text": "回复10点生命。",
+      "event": "深渊浴场"
+    },
+    "ABYSSAL_BATHS.pages.LINGER1.options.LINGER": {
+      "name": "沉溺",
+      "text": "获得2点最大生命值。受到5点伤害。",
+      "event": "深渊浴场"
+    },
+    "ABYSSAL_BATHS.pages.LINGER1.options.EXIT_BATHS": {
+      "name": "离开浴场",
+      "text": "",
+      "event": "深渊浴场"
+    },
+    "ABYSSAL_BATHS.pages.LINGER2.options.LINGER": {
+      "name": "沉溺",
+      "text": "获得2点最大生命值。受到6点伤害。",
+      "event": "深渊浴场"
+    },
+    "ABYSSAL_BATHS.pages.LINGER2.options.EXIT_BATHS": {
+      "name": "离开浴场",
+      "text": "",
+      "event": "深渊浴场"
+    },
+    "ABYSSAL_BATHS.pages.LINGER3.options.LINGER": {
+      "name": "沉溺",
+      "text": "获得2点最大生命值。受到7点伤害。",
+      "event": "深渊浴场"
+    },
+    "ABYSSAL_BATHS.pages.LINGER3.options.EXIT_BATHS": {
+      "name": "离开浴场",
+      "text": "",
+      "event": "深渊浴场"
+    },
+    "ABYSSAL_BATHS.pages.LINGER4.options.LINGER": {
+      "name": "沉溺",
+      "text": "获得2点最大生命值。受到8点伤害。",
+      "event": "深渊浴场"
+    },
+    "ABYSSAL_BATHS.pages.LINGER4.options.EXIT_BATHS": {
+      "name": "离开浴场",
+      "text": "",
+      "event": "深渊浴场"
+    },
+    "ABYSSAL_BATHS.pages.LINGER5.options.LINGER": {
+      "name": "沉溺",
+      "text": "获得2点最大生命值。受到9点伤害。",
+      "event": "深渊浴场"
+    },
+    "ABYSSAL_BATHS.pages.LINGER5.options.EXIT_BATHS": {
+      "name": "离开浴场",
+      "text": "",
+      "event": "深渊浴场"
+    },
+    "ABYSSAL_BATHS.pages.LINGER6.options.LINGER": {
+      "name": "沉溺",
+      "text": "获得2点最大生命值。受到10点伤害。",
+      "event": "深渊浴场"
+    },
+    "ABYSSAL_BATHS.pages.LINGER6.options.EXIT_BATHS": {
+      "name": "离开浴场",
+      "text": "",
+      "event": "深渊浴场"
+    },
+    "ABYSSAL_BATHS.pages.LINGER7.options.LINGER": {
+      "name": "沉溺",
+      "text": "获得2点最大生命值。受到11点伤害。",
+      "event": "深渊浴场"
+    },
+    "ABYSSAL_BATHS.pages.LINGER7.options.EXIT_BATHS": {
+      "name": "离开浴场",
+      "text": "",
+      "event": "深渊浴场"
+    },
+    "ABYSSAL_BATHS.pages.LINGER8.options.LINGER": {
+      "name": "沉溺",
+      "text": "获得2点最大生命值。受到12点伤害。",
+      "event": "深渊浴场"
+    },
+    "ABYSSAL_BATHS.pages.LINGER8.options.EXIT_BATHS": {
+      "name": "离开浴场",
+      "text": "",
+      "event": "深渊浴场"
+    },
+    "ABYSSAL_BATHS.pages.LINGER9.options.LINGER": {
+      "name": "沉溺",
+      "text": "获得2点最大生命值。受到13点伤害。",
+      "event": "深渊浴场"
+    },
+    "ABYSSAL_BATHS.pages.LINGER9.options.EXIT_BATHS": {
+      "name": "离开浴场",
+      "text": "",
+      "event": "深渊浴场"
+    },
+    "ABYSSAL_BATHS.dialogue": {
+      "name": "继续与深渊浴场对话",
+      "text": "继续深渊浴场的对话，进入后续内容。",
+      "event": "深渊浴场"
+    },
+    "AMALGAMATOR.pages.INITIAL.options.COMBINE_STRIKES": {
+      "name": "融合打击",
+      "text": "移除2张打击。并将一张究极打击添加到你的牌组。",
+      "event": "熔合者"
+    },
+    "AMALGAMATOR.pages.INITIAL.options.COMBINE_DEFENDS": {
+      "name": "融合防御",
+      "text": "移除2张防御。并将一张究极防御添加到你的牌组。",
+      "event": "熔合者"
+    },
+    "AMALGAMATOR.dialogue": {
+      "name": "继续与熔合者对话",
+      "text": "继续熔合者的对话，进入后续内容。",
+      "event": "熔合者"
+    },
+    "AROMA_OF_CHAOS.pages.INITIAL.options.LET_GO": {
+      "name": "放任自流",
+      "text": "变化你牌组中的一张牌。",
+      "event": "混沌芳香"
+    },
+    "AROMA_OF_CHAOS.pages.INITIAL.options.MAINTAIN_CONTROL": {
+      "name": "维持理智",
+      "text": "升级你牌组中的一张牌。",
+      "event": "混沌芳香"
+    },
+    "AROMA_OF_CHAOS.dialogue": {
+      "name": "继续与混沌芳香对话",
+      "text": "继续混沌芳香的对话，进入后续内容。",
+      "event": "混沌芳香"
+    },
+    "BATTLEWORN_DUMMY.pages.INITIAL.options.SETTING_1": {
+      "name": "第1档",
+      "text": "与一个75点生命值的假人战斗。随机获取1瓶药水。",
+      "event": "战痕累累的训练假人"
+    },
+    "BATTLEWORN_DUMMY.pages.INITIAL.options.SETTING_2": {
+      "name": "第2档",
+      "text": "与一个150点生命值的假人战斗。随机升级2张牌。",
+      "event": "战痕累累的训练假人"
+    },
+    "BATTLEWORN_DUMMY.pages.INITIAL.options.SETTING_3": {
+      "name": "第3档",
+      "text": "与一个300点生命值的假人战斗。获取一件随机遗物。",
+      "event": "战痕累累的训练假人"
+    },
+    "BATTLEWORN_DUMMY.dialogue": {
+      "name": "继续与战痕累累的训练假人对话",
+      "text": "继续战痕累累的训练假人的对话，进入后续内容。",
+      "event": "战痕累累的训练假人"
+    },
+    "BRAIN_LEECH.pages.INITIAL.options.SHARE_KNOWLEDGE": {
+      "name": "分享知识",
+      "text": "从5张随机牌中选择1张加入你的牌组。",
+      "event": "脑蛭"
+    },
+    "BRAIN_LEECH.pages.INITIAL.options.RIP": {
+      "name": "把它扯下来",
+      "text": "失去5点生命。获得一次无色卡牌奖励。",
+      "event": "脑蛭"
+    },
+    "BRAIN_LEECH.dialogue": {
+      "name": "继续与脑蛭对话",
+      "text": "继续脑蛭的对话，进入后续内容。",
+      "event": "脑蛭"
+    },
+    "BUGSLAYER.pages.INITIAL.options.EXTERMINATION": {
+      "name": "学习杀灭的技巧",
+      "text": "将一张杀灭添加到你的牌组。",
+      "event": "害虫杀手"
+    },
+    "BUGSLAYER.pages.INITIAL.options.SQUASH": {
+      "name": "学习压扁的技巧",
+      "text": "将一张压扁添加到你的牌组",
+      "event": "害虫杀手"
+    },
+    "BUGSLAYER.dialogue": {
+      "name": "继续与害虫杀手对话",
+      "text": "继续害虫杀手的对话，进入后续内容。",
+      "event": "害虫杀手"
+    },
+    "BYRDONIS_NEST.pages.INITIAL.options.EAT": {
+      "name": "吃掉这颗蛋",
+      "text": "获得7点最大生命值。",
+      "event": "多尼斯异鸟巢"
+    },
+    "BYRDONIS_NEST.pages.INITIAL.options.TAKE": {
+      "name": "带走这颗蛋",
+      "text": "将一张多尼斯异鸟蛋加入你的牌组。",
+      "event": "多尼斯异鸟巢"
+    },
+    "BYRDONIS_NEST.dialogue": {
+      "name": "继续与多尼斯异鸟巢对话",
+      "text": "继续多尼斯异鸟巢的对话，进入后续内容。",
+      "event": "多尼斯异鸟巢"
+    },
+    "COLORFUL_PHILOSOPHERS.pages.INITIAL.options.DEFECT": {
+      "name": "蓝色",
+      "text": "获得3张故障机器人的卡牌。",
+      "event": "色彩哲学家"
+    },
+    "COLORFUL_PHILOSOPHERS.pages.INITIAL.options.FOOL": {
+      "name": "黄色",
+      "text": "获得3张愚者的卡牌。",
+      "event": "色彩哲学家"
+    },
+    "COLORFUL_PHILOSOPHERS.pages.INITIAL.options.IRONCLAD": {
+      "name": "红色",
+      "text": "获得3张铁甲战士的卡牌。",
+      "event": "色彩哲学家"
+    },
+    "COLORFUL_PHILOSOPHERS.pages.INITIAL.options.NECROBINDER": {
+      "name": "粉色",
+      "text": "获得3张亡灵契约师的卡牌。",
+      "event": "色彩哲学家"
+    },
+    "COLORFUL_PHILOSOPHERS.pages.INITIAL.options.REGENT": {
+      "name": "橙色",
+      "text": "获得3张储君的卡牌。",
+      "event": "色彩哲学家"
+    },
+    "COLORFUL_PHILOSOPHERS.pages.INITIAL.options.SILENT": {
+      "name": "绿色",
+      "text": "获得3张静默猎手的卡牌。",
+      "event": "色彩哲学家"
+    },
+    "COLORFUL_PHILOSOPHERS.dialogue": {
+      "name": "继续与色彩哲学家对话",
+      "text": "继续色彩哲学家的对话，进入后续内容。",
+      "event": "色彩哲学家"
+    },
+    "COLOSSAL_FLOWER.pages.INITIAL.options.EXTRACT_CURRENT_PRIZE_1": {
+      "name": "采集花蜜",
+      "text": "获得35金币。",
+      "event": "巨大花卉"
+    },
+    "COLOSSAL_FLOWER.pages.INITIAL.options.REACH_DEEPER_1": {
+      "name": "深入探索",
+      "text": "深入。失去5点生命。",
+      "event": "巨大花卉"
+    },
+    "COLOSSAL_FLOWER.pages.REACH_DEEPER_1.options.EXTRACT_CURRENT_PRIZE_2": {
+      "name": "采集花蜜",
+      "text": "获得75金币。",
+      "event": "巨大花卉"
+    },
+    "COLOSSAL_FLOWER.pages.REACH_DEEPER_1.options.REACH_DEEPER_2": {
+      "name": "深入探索",
+      "text": "再深入一点。失去6点生命。",
+      "event": "巨大花卉"
+    },
+    "COLOSSAL_FLOWER.pages.REACH_DEEPER_2.options.EXTRACT_INSTEAD": {
+      "name": "采集花蜜",
+      "text": "获得135金币。",
+      "event": "巨大花卉"
+    },
+    "COLOSSAL_FLOWER.pages.REACH_DEEPER_2.options.POLLINOUS_CORE": {
+      "name": "抵达核心",
+      "text": "失去7点生命。 获得花粉核心。",
+      "event": "巨大花卉"
+    },
+    "COLOSSAL_FLOWER.dialogue": {
+      "name": "继续与巨大花卉对话",
+      "text": "继续巨大花卉的对话，进入后续内容。",
+      "event": "巨大花卉"
+    },
+    "CRYSTAL_SPHERE.pages.INITIAL.options.UNCOVER_FUTURE": {
+      "name": "揭幕未来",
+      "text": "支付51-99金币。占卜3次。",
+      "event": "水晶球"
+    },
+    "CRYSTAL_SPHERE.pages.INITIAL.options.PAYMENT_PLAN": {
+      "name": "分期付款",
+      "text": "获得一张债务。占卜6次。",
+      "event": "水晶球"
+    },
+    "CRYSTAL_SPHERE.dialogue": {
+      "name": "继续与水晶球对话",
+      "text": "继续水晶球的对话，进入后续内容。",
+      "event": "水晶球"
+    },
+    "DARV.dialogue": {
+      "name": "继续与达弗对话",
+      "text": "继续达弗的对话，进入后续内容。",
+      "event": "达弗"
+    },
+    "DENSE_VEGETATION.pages.INITIAL.options.TRUDGE_ON": {
+      "name": "坚持跋涉",
+      "text": "获得61-99 金币。失去8点生命。",
+      "event": "茂密的植被"
+    },
+    "DENSE_VEGETATION.pages.INITIAL.options.REST": {
+      "name": "休息",
+      "text": "回复30% Max点生命。进入战斗。",
+      "event": "茂密的植被"
+    },
+    "DENSE_VEGETATION.pages.REST.options.FIGHT": {
+      "name": "战！",
+      "text": "",
+      "event": "茂密的植被"
+    },
+    "DENSE_VEGETATION.dialogue": {
+      "name": "继续与茂密的植被对话",
+      "text": "继续茂密的植被的对话，进入后续内容。",
+      "event": "茂密的植被"
+    },
+    "DOLL_ROOM.pages.INITIAL.options.RANDOM": {
+      "name": "随机拿走一尊",
+      "text": "获取一尊玩偶遗物。",
+      "event": "玩偶室"
+    },
+    "DOLL_ROOM.pages.INITIAL.options.TAKE_SOME_TIME": {
+      "name": "花点时间慢慢来",
+      "text": "失去5点生命。从2尊玩偶遗物中选择1尊带走。",
+      "event": "玩偶室"
+    },
+    "DOLL_ROOM.pages.INITIAL.options.EXAMINE": {
+      "name": "仔细检查然后挑选最好的那个",
+      "text": "失去15点生命。从3尊玩偶遗物中选择1尊带走。",
+      "event": "玩偶室"
+    },
+    "DOLL_ROOM.pages.TAKE.options.TAKE": {
+      "name": "TAKE",
+      "text": "获得一件随机遗物。",
+      "event": "玩偶室"
+    },
+    "DOLL_ROOM.dialogue": {
+      "name": "继续与玩偶室对话",
+      "text": "继续玩偶室的对话，进入后续内容。",
+      "event": "玩偶室"
+    },
+    "DOORS_OF_LIGHT_AND_DARK.pages.INITIAL.options.LIGHT": {
+      "name": "光之门",
+      "text": "升级一张牌。",
+      "event": "光与暗的门扉"
+    },
+    "DOORS_OF_LIGHT_AND_DARK.pages.INITIAL.options.DARK": {
+      "name": "暗之门",
+      "text": "从你的牌组中选择1张牌移除。",
+      "event": "光与暗的门扉"
+    },
+    "DOORS_OF_LIGHT_AND_DARK.dialogue": {
+      "name": "继续与光与暗的门扉对话",
+      "text": "继续光与暗的门扉的对话，进入后续内容。",
+      "event": "光与暗的门扉"
+    },
+    "DROWNING_BEACON.pages.INITIAL.options.BOTTLE": {
+      "name": "装瓶",
+      "text": "获得一瓶发光水。",
+      "event": "淹水灯塔"
+    },
+    "DROWNING_BEACON.pages.INITIAL.options.CLIMB": {
+      "name": "攀爬",
+      "text": "获得菲涅耳透镜。失去13点最大生命。",
+      "event": "淹水灯塔"
+    },
+    "DROWNING_BEACON.dialogue": {
+      "name": "继续与淹水灯塔对话",
+      "text": "继续淹水灯塔的对话，进入后续内容。",
+      "event": "淹水灯塔"
+    },
+    "ENDLESS_CONVEYOR.pages.ALL.options.LOCKED": {
+      "name": "破产了",
+      "text": "你还能吃得下更多，但是兜里没金币了。",
+      "event": "无尽传送带"
+    },
+    "ENDLESS_CONVEYOR.pages.ALL.options.CAVIAR": {
+      "name": "从传送带上拿份鱼子酱",
+      "text": "支付40金币。获得4点最大生命。接着吃！",
+      "event": "无尽传送带"
+    },
+    "ENDLESS_CONVEYOR.pages.ALL.options.CLAM_ROLL": {
+      "name": "从传送带上拿份蚌肉卷",
+      "text": "支付40金币。回复10点生命。接着吃！",
+      "event": "无尽传送带"
+    },
+    "ENDLESS_CONVEYOR.pages.ALL.options.FRIED_EEL": {
+      "name": "从传送带上拿份炸鳗鱼",
+      "text": "支付40金币。将一张随机无色牌添加到你的牌组。接着吃！",
+      "event": "无尽传送带"
+    },
+    "ENDLESS_CONVEYOR.pages.ALL.options.GOLDEN_FYSH": {
+      "name": "从传送带上拿份金色异鱼",
+      "text": "幸运头奖！获得75金币。",
+      "event": "无尽传送带"
+    },
+    "ENDLESS_CONVEYOR.pages.ALL.options.JELLY_LIVER": {
+      "name": "从传送带上拿份果冻肝",
+      "text": "支付40金币。变化一张牌。接着吃！",
+      "event": "无尽传送带"
+    },
+    "ENDLESS_CONVEYOR.pages.ALL.options.SEAPUNK_SALAD": {
+      "name": "从传送带上拿份海洋混混沙拉",
+      "text": "支付40金币。将一张疯狂进食添加到你的牌组。 接着吃！",
+      "event": "无尽传送带"
+    },
+    "ENDLESS_CONVEYOR.pages.ALL.options.SPICY_SNAPPY": {
+      "name": "从传送带上拿份香辣薄脆",
+      "text": "支付40金币。 随机升级一张牌。接着吃！",
+      "event": "无尽传送带"
+    },
+    "ENDLESS_CONVEYOR.pages.ALL.options.SUSPICIOUS_CONDIMENT": {
+      "name": "从传送带上拿份可疑调味料",
+      "text": "支付40金币。随机获得一瓶药水。接着吃！",
+      "event": "无尽传送带"
+    },
+    "ENDLESS_CONVEYOR.pages.GRAB_SOMETHING_OFF_THE_BELT.options.LEAVE": {
+      "name": "离开",
+      "text": "",
+      "event": "无尽传送带"
+    },
+    "ENDLESS_CONVEYOR.pages.INITIAL.options.OBSERVE_CHEF": {
+      "name": "观察主厨",
+      "text": "从牌组中随机升级一张牌。",
+      "event": "无尽传送带"
+    },
+    "ENDLESS_CONVEYOR.dialogue": {
+      "name": "继续与无尽传送带对话",
+      "text": "继续无尽传送带的对话，进入后续内容。",
+      "event": "无尽传送带"
+    },
+    "FAKE_MERCHANT.dialogue": {
+      "name": "继续与商人？？？对话",
+      "text": "继续商人？？？的对话，进入后续内容。",
+      "event": "商人？？？"
+    },
+    "FIELD_OF_MAN_SIZED_HOLES.pages.INITIAL.options.RESIST": {
+      "name": "抵抗诱惑",
+      "text": "从你的牌组中移除2张牌。将一张凡庸添加到你的牌组中。",
+      "event": "人形洞穴之地"
+    },
+    "FIELD_OF_MAN_SIZED_HOLES.pages.INITIAL.options.ENTER_YOUR_HOLE": {
+      "name": "进入你的洞",
+      "text": "为一张牌附魔：完美契合。",
+      "event": "人形洞穴之地"
+    },
+    "FIELD_OF_MAN_SIZED_HOLES.dialogue": {
+      "name": "继续与人形洞穴之地对话",
+      "text": "继续人形洞穴之地的对话，进入后续内容。",
+      "event": "人形洞穴之地"
+    },
+    "GRAVE_OF_THE_FORGOTTEN.pages.INITIAL.options.CONFRONT_LOCKED": {
+      "name": "已锁定",
+      "text": "你没有可被附魔的带有消耗的卡牌。",
+      "event": "遗忘之墓"
+    },
+    "GRAVE_OF_THE_FORGOTTEN.pages.INITIAL.options.CONFRONT": {
+      "name": "让它直面真相",
+      "text": "将一张腐朽到你的牌组。 为一张带有消耗的牌附魔：灵魂之力。",
+      "event": "遗忘之墓"
+    },
+    "GRAVE_OF_THE_FORGOTTEN.pages.INITIAL.options.ACCEPT": {
+      "name": "接受这颗遗忘之魂",
+      "text": "获得遗忘之魂。",
+      "event": "遗忘之墓"
+    },
+    "GRAVE_OF_THE_FORGOTTEN.dialogue": {
+      "name": "继续与遗忘之墓对话",
+      "text": "继续遗忘之墓的对话，进入后续内容。",
+      "event": "遗忘之墓"
+    },
+    "HUNGRY_FOR_MUSHROOMS.pages.INITIAL.options.BIG_MUSHROOM": {
+      "name": "大蘑菇",
+      "text": "Obtain 大蘑菇. 拾起时，将你的最大生命值提升20。在每场战斗开始时，少抽2张牌。",
+      "event": "蘑菇饥渴"
+    },
+    "HUNGRY_FOR_MUSHROOMS.pages.INITIAL.options.FRAGRANT_MUSHROOM": {
+      "name": "芳香蘑菇",
+      "text": "Obtain 芳香蘑菇. 拾起时，失去15点生命，然后随机升级2张牌。",
+      "event": "蘑菇饥渴"
+    },
+    "HUNGRY_FOR_MUSHROOMS.dialogue": {
+      "name": "继续与蘑菇饥渴对话",
+      "text": "继续蘑菇饥渴的对话，进入后续内容。",
+      "event": "蘑菇饥渴"
+    },
+    "INFESTED_AUTOMATON.pages.INITIAL.options.STUDY": {
+      "name": "学习",
+      "text": "随机获得一张能力牌。",
+      "event": "被寄生的自动机械"
+    },
+    "INFESTED_AUTOMATON.pages.INITIAL.options.TOUCH_CORE": {
+      "name": "触碰核心",
+      "text": "随机获得一张耗能为0的牌。",
+      "event": "被寄生的自动机械"
+    },
+    "INFESTED_AUTOMATON.dialogue": {
+      "name": "继续与被寄生的自动机械对话",
+      "text": "继续被寄生的自动机械的对话，进入后续内容。",
+      "event": "被寄生的自动机械"
+    },
+    "JUNGLE_MAZE_ADVENTURE.pages.INITIAL.options.SOLO_QUEST": {
+      "name": "独自挑战",
+      "text": "获得135-165金币。失去18点生命。",
+      "event": "丛林迷宫奇遇"
+    },
+    "JUNGLE_MAZE_ADVENTURE.pages.INITIAL.options.JOIN_FORCES": {
+      "name": "结伴同行",
+      "text": "获得35-65金币。",
+      "event": "丛林迷宫奇遇"
+    },
+    "JUNGLE_MAZE_ADVENTURE.dialogue": {
+      "name": "继续与丛林迷宫奇遇对话",
+      "text": "继续丛林迷宫奇遇的对话，进入后续内容。",
+      "event": "丛林迷宫奇遇"
+    },
+    "LOST_WISP.pages.INITIAL.options.CLAIM": {
+      "name": "抓住这团鬼火",
+      "text": "将一张腐朽添加到你的牌组。获得迷失鬼火。",
+      "event": "迷失鬼火"
+    },
+    "LOST_WISP.pages.INITIAL.options.SEARCH": {
+      "name": "搜索附近的区域",
+      "text": "获得45-75金币。",
+      "event": "迷失鬼火"
+    },
+    "LOST_WISP.dialogue": {
+      "name": "继续与迷失鬼火对话",
+      "text": "继续迷失鬼火的对话，进入后续内容。",
+      "event": "迷失鬼火"
+    },
+    "LUMINOUS_CHOIR.pages.INITIAL.options.REACH_INTO_THE_FLESH": {
+      "name": "探入菌肉",
+      "text": "从你的牌组移除2张牌。将一张孢子心灵添加到你的牌组。",
+      "event": "冷光合唱团"
+    },
+    "LUMINOUS_CHOIR.pages.INITIAL.options.OFFER_TRIBUTE": {
+      "name": "供奉",
+      "text": "支付100-149金币。获取一件随机遗物。",
+      "event": "冷光合唱团"
+    },
+    "LUMINOUS_CHOIR.pages.INITIAL.options.OFFER_TRIBUTE_LOCKED": {
+      "name": "已锁定",
+      "text": "需要100-149金币。",
+      "event": "冷光合唱团"
+    },
+    "LUMINOUS_CHOIR.dialogue": {
+      "name": "继续与冷光合唱团对话",
+      "text": "继续冷光合唱团的对话，进入后续内容。",
+      "event": "冷光合唱团"
+    },
+    "MORPHIC_GROVE.pages.INITIAL.options.GROUP": {
+      "name": "大群变形灵",
+      "text": "失去所有金币。变化2张牌。",
+      "event": "变形灵林谷"
+    },
+    "MORPHIC_GROVE.pages.INITIAL.options.LONER": {
+      "name": "落单变形灵",
+      "text": "获得5点最大生命。",
+      "event": "变形灵林谷"
+    },
+    "MORPHIC_GROVE.dialogue": {
+      "name": "继续与变形灵林谷对话",
+      "text": "继续变形灵林谷的对话，进入后续内容。",
+      "event": "变形灵林谷"
+    },
+    "MUSEUM_OF_TORTURE.pages.DISPLAY.options.TAKE": {
+      "name": "拿走",
+      "text": "获得一件随机遗物。将一张随机诅咒牌加入你的牌组。",
+      "event": "酷刑博物馆"
+    },
+    "MUSEUM_OF_TORTURE.pages.DISPLAY.options.BREAK_OUT": {
+      "name": "逃出",
+      "text": "失去10点最大生命值。",
+      "event": "酷刑博物馆"
+    },
+    "MUSEUM_OF_TORTURE.pages.INITIAL.options.CONTINUE": {
+      "name": "继续",
+      "text": "",
+      "event": "酷刑博物馆"
+    },
+    "MUSEUM_OF_TORTURE.pages.LOCKED.options.CONTINUE": {
+      "name": "继续",
+      "text": "",
+      "event": "酷刑博物馆"
+    },
+    "MUSEUM_OF_TORTURE.dialogue": {
+      "name": "继续与酷刑博物馆对话",
+      "text": "继续酷刑博物馆的对话，进入后续内容。",
+      "event": "酷刑博物馆"
+    },
+    "NEOW.dialogue": {
+      "name": "继续与涅奥对话",
+      "text": "继续涅奥的对话，进入后续内容。",
+      "event": "涅奥"
+    },
+    "NONUPEIPE.dialogue": {
+      "name": "继续与诺奴佩普对话",
+      "text": "继续诺奴佩普的对话，进入后续内容。",
+      "event": "诺奴佩普"
+    },
+    "OROBAS.dialogue": {
+      "name": "继续与欧洛巴斯对话",
+      "text": "继续欧洛巴斯的对话，进入后续内容。",
+      "event": "欧洛巴斯"
+    },
+    "PAEL.dialogue": {
+      "name": "继续与佩尔对话",
+      "text": "继续佩尔的对话，进入后续内容。",
+      "event": "佩尔"
+    },
+    "POTION_COURIER.pages.INITIAL.options.GRAB_POTIONS": {
+      "name": "拿走这批药水",
+      "text": "获得3瓶污浊药水。",
+      "event": "药水快递员"
+    },
+    "POTION_COURIER.pages.INITIAL.options.RANSACK": {
+      "name": "洗劫",
+      "text": "获得1瓶随机罕见药水。",
+      "event": "药水快递员"
+    },
+    "POTION_COURIER.dialogue": {
+      "name": "继续与药水快递员对话",
+      "text": "继续药水快递员的对话，进入后续内容。",
+      "event": "药水快递员"
+    },
+    "PUNCH_OFF.pages.INITIAL.options.NAB": {
+      "name": "顺走",
+      "text": "将一张受伤加入到你的牌组。获得一件随机遗物。",
+      "event": "重拳出击"
+    },
+    "PUNCH_OFF.pages.INITIAL.options.I_CAN_TAKE_THEM": {
+      "name": "我能打两个",
+      "text": "和它们战斗以得到更好的奖励。",
+      "event": "重拳出击"
+    },
+    "PUNCH_OFF.pages.I_CAN_TAKE_THEM.options.FIGHT": {
+      "name": "战斗",
+      "text": "",
+      "event": "重拳出击"
+    },
+    "PUNCH_OFF.dialogue": {
+      "name": "继续与重拳出击对话",
+      "text": "继续重拳出击的对话，进入后续内容。",
+      "event": "重拳出击"
+    },
+    "RANWID_THE_ELDER.pages.INITIAL.options.POTION": {
+      "name": "给他Potion",
+      "text": "获得一件随机遗物。",
+      "event": "长者兰伟德"
+    },
+    "RANWID_THE_ELDER.pages.INITIAL.options.POTION_LOCKED": {
+      "name": "锁定",
+      "text": "你没有任何可以给他的药水。",
+      "event": "长者兰伟德"
+    },
+    "RANWID_THE_ELDER.pages.INITIAL.options.GOLD": {
+      "name": "给他100金币",
+      "text": "获得一件随机遗物。",
+      "event": "长者兰伟德"
+    },
+    "RANWID_THE_ELDER.pages.INITIAL.options.RELIC": {
+      "name": "给他Relic",
+      "text": "获得2件随机遗物。",
+      "event": "长者兰伟德"
+    },
+    "RANWID_THE_ELDER.pages.INITIAL.options.RELIC_LOCKED": {
+      "name": "锁定",
+      "text": "你没有任何可以给他的遗物。",
+      "event": "长者兰伟德"
+    },
+    "RANWID_THE_ELDER.dialogue": {
+      "name": "继续与长者兰伟德对话",
+      "text": "继续长者兰伟德的对话，进入后续内容。",
+      "event": "长者兰伟德"
+    },
+    "REFLECTIONS.pages.INITIAL.options.TOUCH_A_MIRROR": {
+      "name": "触碰镜子",
+      "text": "降级2张随机卡牌。升级4张随机卡牌。",
+      "event": "镜中倒影  影倒中镜"
+    },
+    "REFLECTIONS.pages.INITIAL.options.SHATTER": {
+      "name": "打碎",
+      "text": "复制你的整个牌组。获得霉运。",
+      "event": "镜中倒影  影倒中镜"
+    },
+    "REFLECTIONS.dialogue": {
+      "name": "继续与镜中倒影  影倒中镜对话",
+      "text": "继续镜中倒影  影倒中镜的对话，进入后续内容。",
+      "event": "镜中倒影  影倒中镜"
+    },
+    "RELIC_TRADER.pages.INITIAL.options.TOP": {
+      "name": "拿上面那件",
+      "text": "用你的一件遗物换一件随机遗物。",
+      "event": "遗物交换商"
+    },
+    "RELIC_TRADER.pages.INITIAL.options.MIDDLE": {
+      "name": "拿中间这件",
+      "text": "用你的一件遗物换一件随机遗物。",
+      "event": "遗物交换商"
+    },
+    "RELIC_TRADER.pages.INITIAL.options.BOTTOM": {
+      "name": "拿下面那件",
+      "text": "用你的一件遗物换一件随机遗物。",
+      "event": "遗物交换商"
+    },
+    "RELIC_TRADER.dialogue": {
+      "name": "继续与遗物交换商对话",
+      "text": "继续遗物交换商的对话，进入后续内容。",
+      "event": "遗物交换商"
+    },
+    "ROOM_FULL_OF_CHEESE.pages.INITIAL.options.GORGE": {
+      "name": "大快朵颐",
+      "text": "从8张随机普通牌中选择2张加入到你的牌组。",
+      "event": "满屋芝士"
+    },
+    "ROOM_FULL_OF_CHEESE.pages.INITIAL.options.SEARCH": {
+      "name": "仔细翻找",
+      "text": "失去14点生命，获得天选芝士。",
+      "event": "满屋芝士"
+    },
+    "ROOM_FULL_OF_CHEESE.dialogue": {
+      "name": "继续与满屋芝士对话",
+      "text": "继续满屋芝士的对话，进入后续内容。",
+      "event": "满屋芝士"
+    },
+    "ROUND_TEA_PARTY.pages.INITIAL.options.ENJOY_TEA": {
+      "name": "喝杯好茶",
+      "text": "获得王室猛毒。回复全部生命。",
+      "event": "圆桌茶会"
+    },
+    "ROUND_TEA_PARTY.pages.INITIAL.options.PICK_FIGHT": {
+      "name": "挑事斗殴",
+      "text": "失去11点生命。获得一件随机遗物。",
+      "event": "圆桌茶会"
+    },
+    "ROUND_TEA_PARTY.pages.PICK_FIGHT.options.CONTINUE_FIGHT": {
+      "name": "继续",
+      "text": "",
+      "event": "圆桌茶会"
+    },
+    "ROUND_TEA_PARTY.dialogue": {
+      "name": "继续与圆桌茶会对话",
+      "text": "继续圆桌茶会的对话，进入后续内容。",
+      "event": "圆桌茶会"
+    },
+    "SAPPHIRE_SEED.pages.INITIAL.options.EAT": {
+      "name": "吃下",
+      "text": "回复9生命。升级你牌组中的一张牌。",
+      "event": "蓝宝石种子"
+    },
+    "SAPPHIRE_SEED.pages.INITIAL.options.PLANT": {
+      "name": "种植培育",
+      "text": "给一张牌附魔：播种。",
+      "event": "蓝宝石种子"
+    },
+    "SAPPHIRE_SEED.dialogue": {
+      "name": "继续与蓝宝石种子对话",
+      "text": "继续蓝宝石种子的对话，进入后续内容。",
+      "event": "蓝宝石种子"
+    },
+    "SELF_HELP_BOOK.pages.INITIAL.options.READ_THE_BACK": {
+      "name": "读下封底",
+      "text": "选择一张攻击牌附魔：锋利2。",
+      "event": "自助指南"
+    },
+    "SELF_HELP_BOOK.pages.INITIAL.options.READ_THE_BACK_LOCKED": {
+      "name": "锁定",
+      "text": "你没有任何可以附魔的攻击牌。",
+      "event": "自助指南"
+    },
+    "SELF_HELP_BOOK.pages.INITIAL.options.READ_PASSAGE": {
+      "name": "随便读个一段",
+      "text": "选择一张技能牌附魔：灵巧2。",
+      "event": "自助指南"
+    },
+    "SELF_HELP_BOOK.pages.INITIAL.options.READ_PASSAGE_LOCKED": {
+      "name": "锁定",
+      "text": "你没有任何可以附魔的技能牌。",
+      "event": "自助指南"
+    },
+    "SELF_HELP_BOOK.pages.INITIAL.options.READ_ENTIRE_BOOK": {
+      "name": "读完整本书",
+      "text": "选择一张能力牌附魔：迅速2。",
+      "event": "自助指南"
+    },
+    "SELF_HELP_BOOK.pages.INITIAL.options.READ_ENTIRE_BOOK_LOCKED": {
+      "name": "锁定",
+      "text": "你没有任何可以附魔的能力牌。",
+      "event": "自助指南"
+    },
+    "SELF_HELP_BOOK.pages.INITIAL.options.NO_OPTIONS": {
+      "name": "离开",
+      "text": "你没有任何可以附魔的牌。",
+      "event": "自助指南"
+    },
+    "SELF_HELP_BOOK.dialogue": {
+      "name": "继续与自助指南对话",
+      "text": "继续自助指南的对话，进入后续内容。",
+      "event": "自助指南"
+    },
+    "SHRINE_OF_THE_WARLORD.pages.INITIAL.options.TAKE_WEAPON": {
+      "name": "拿走武器",
+      "text": "将强悍武器加入你的牌组。",
+      "event": "战将神龛"
+    },
+    "SHRINE_OF_THE_WARLORD.pages.INITIAL.options.TAKE_SHIELD": {
+      "name": "拿走盾牌",
+      "text": "将强悍护盾加入你的牌组。",
+      "event": "战将神龛"
+    },
+    "SHRINE_OF_THE_WARLORD.pages.INITIAL.options.TAKE_WINGS": {
+      "name": "拿走翅膀",
+      "text": "将一张笨拙加入你的牌组。获得强悍翅膀。",
+      "event": "战将神龛"
+    },
+    "SHRINE_OF_THE_WARLORD.dialogue": {
+      "name": "继续与战将神龛对话",
+      "text": "继续战将神龛的对话，进入后续内容。",
+      "event": "战将神龛"
+    },
+    "SLIPPERY_BRIDGE.pages.HOLD_ON_0.options.HOLD_ON_1": {
+      "name": "再撑一会",
+      "text": "失去4点生命。重新随机上方选项中的卡牌。",
+      "event": "滑脚木桥"
+    },
+    "SLIPPERY_BRIDGE.pages.HOLD_ON_1.options.HOLD_ON_2": {
+      "name": "再撑一会",
+      "text": "失去5点生命。重新随机上方选项中的卡牌。",
+      "event": "滑脚木桥"
+    },
+    "SLIPPERY_BRIDGE.pages.HOLD_ON_2.options.HOLD_ON_3": {
+      "name": "再撑一会",
+      "text": "失去6点生命。重新随机上方选项中的卡牌。",
+      "event": "滑脚木桥"
+    },
+    "SLIPPERY_BRIDGE.pages.HOLD_ON_3.options.HOLD_ON_4": {
+      "name": "再撑一会",
+      "text": "失去7点生命。重新随机上方选项中的卡牌。",
+      "event": "滑脚木桥"
+    },
+    "SLIPPERY_BRIDGE.pages.HOLD_ON_4.options.HOLD_ON_5": {
+      "name": "再撑一会",
+      "text": "失去8点生命。重新随机上方选项中的卡牌。",
+      "event": "滑脚木桥"
+    },
+    "SLIPPERY_BRIDGE.pages.HOLD_ON_5.options.HOLD_ON_6": {
+      "name": "再撑一会",
+      "text": "失去9点生命。重新随机上方选项中的卡牌。",
+      "event": "滑脚木桥"
+    },
+    "SLIPPERY_BRIDGE.pages.HOLD_ON_6.options.HOLD_ON_LOOP": {
+      "name": "再撑一会",
+      "text": "失去10点生命。重新随机上方选项中的卡牌。",
+      "event": "滑脚木桥"
+    },
+    "SLIPPERY_BRIDGE.pages.HOLD_ON_LOOP.options.HOLD_ON_LOOP": {
+      "name": "再撑一会",
+      "text": "失去11+点生命。重新随机上方选项中的卡牌。",
+      "event": "滑脚木桥"
+    },
+    "SLIPPERY_BRIDGE.pages.INITIAL.options.OVERCOME": {
+      "name": "跨越",
+      "text": "一张随机卡牌将从你的牌组中被移除。",
+      "event": "滑脚木桥"
+    },
+    "SLIPPERY_BRIDGE.pages.INITIAL.options.HOLD_ON_0": {
+      "name": "再撑一会",
+      "text": "失去3点生命。重新随机上方选项中的卡牌。",
+      "event": "滑脚木桥"
+    },
+    "SLIPPERY_BRIDGE.dialogue": {
+      "name": "继续与滑脚木桥对话",
+      "text": "继续滑脚木桥的对话，进入后续内容。",
+      "event": "滑脚木桥"
+    },
+    "SPIRALING_WHIRLPOOL.pages.INITIAL.options.OBSERVE": {
+      "name": "观察",
+      "text": "为一张基础“打击”或“防御”附魔：涡旋。",
+      "event": "螺旋漩涡"
+    },
+    "SPIRALING_WHIRLPOOL.pages.INITIAL.options.DRINK": {
+      "name": "饮用",
+      "text": "回复33% Max点生命。",
+      "event": "螺旋漩涡"
+    },
+    "SPIRALING_WHIRLPOOL.dialogue": {
+      "name": "继续与螺旋漩涡对话",
+      "text": "继续螺旋漩涡的对话，进入后续内容。",
+      "event": "螺旋漩涡"
+    },
+    "SPIRIT_GRAFTER.pages.INITIAL.options.LET_IT_IN": {
+      "name": "接纳",
+      "text": "回复25点生命。将一张羽化添加到你的牌组。",
+      "event": "灵魂嫁接者"
+    },
+    "SPIRIT_GRAFTER.pages.INITIAL.options.REJECTION": {
+      "name": "拒绝",
+      "text": "失去10点生命。升级一张牌。",
+      "event": "灵魂嫁接者"
+    },
+    "SPIRIT_GRAFTER.dialogue": {
+      "name": "继续与灵魂嫁接者对话",
+      "text": "继续灵魂嫁接者的对话，进入后续内容。",
+      "event": "灵魂嫁接者"
+    },
+    "STONE_OF_ALL_TIME.pages.INITIAL.options.LIFT": {
+      "name": "喝药抬起",
+      "text": "失去一瓶随机药水。获得10最大生命。",
+      "event": "永恒之石"
+    },
+    "STONE_OF_ALL_TIME.pages.INITIAL.options.LIFT_LOCKED": {
+      "name": "锁定",
+      "text": "需要药水。",
+      "event": "永恒之石"
+    },
+    "STONE_OF_ALL_TIME.pages.INITIAL.options.PUSH_LOCKED": {
+      "name": "锁定",
+      "text": "需要一张攻击牌。",
+      "event": "永恒之石"
+    },
+    "STONE_OF_ALL_TIME.pages.INITIAL.options.PUSH": {
+      "name": "用力去推",
+      "text": "失去6点生命。附魔一张攻击牌：活力8。",
+      "event": "永恒之石"
+    },
+    "STONE_OF_ALL_TIME.dialogue": {
+      "name": "继续与永恒之石对话",
+      "text": "继续永恒之石的对话，进入后续内容。",
+      "event": "永恒之石"
+    },
+    "SUNKEN_STATUE.pages.INITIAL.options.GRAB_SWORD": {
+      "name": "拿起石剑",
+      "text": "获得石之剑。",
+      "event": "沉没雕像"
+    },
+    "SUNKEN_STATUE.pages.INITIAL.options.DIVE_INTO_WATER": {
+      "name": "潜水",
+      "text": "获得101-121金币。失去7点生命.",
+      "event": "沉没雕像"
+    },
+    "SUNKEN_STATUE.dialogue": {
+      "name": "继续与沉没雕像对话",
+      "text": "继续沉没雕像的对话，进入后续内容。",
+      "event": "沉没雕像"
+    },
+    "SUNKEN_TREASURY.pages.INITIAL.options.FIRST_CHEST": {
+      "name": "第一个箱子",
+      "text": "获得52-67金币。",
+      "event": "淹水金库"
+    },
+    "SUNKEN_TREASURY.pages.INITIAL.options.SECOND_CHEST": {
+      "name": "第二个箱子",
+      "text": "获得303-363金币。得到贪婪。",
+      "event": "淹水金库"
+    },
+    "SUNKEN_TREASURY.dialogue": {
+      "name": "继续与淹水金库对话",
+      "text": "继续淹水金库的对话，进入后续内容。",
+      "event": "淹水金库"
+    },
+    "SYMBIOTE.pages.INITIAL.options.APPROACH_LOCKED": {
+      "name": "锁定",
+      "text": "你没有可以附魔的攻击牌。",
+      "event": "共生体"
+    },
+    "SYMBIOTE.pages.INITIAL.options.APPROACH": {
+      "name": "靠近",
+      "text": "将一张攻击牌附魔：腐化。",
+      "event": "共生体"
+    },
+    "SYMBIOTE.pages.INITIAL.options.KILL_WITH_FIRE": {
+      "name": "用火烧杀",
+      "text": "选择一张牌变化。",
+      "event": "共生体"
+    },
+    "SYMBIOTE.dialogue": {
+      "name": "继续与共生体对话",
+      "text": "继续共生体的对话，进入后续内容。",
+      "event": "共生体"
+    },
+    "TABLET_OF_TRUTH.pages.DECIPHER.options.GIVE_UP": {
+      "name": "放弃",
+      "text": "停止阅读文字，就这样离开。",
+      "event": "真理石板"
+    },
+    "TABLET_OF_TRUTH.pages.DECIPHER_1.options.DECIPHER": {
+      "name": "继续解读",
+      "text": "失去3点最大生命。随机升级一张牌。",
+      "event": "真理石板"
+    },
+    "TABLET_OF_TRUTH.pages.DECIPHER_2.options.DECIPHER": {
+      "name": "继续解读",
+      "text": "失去3点最大生命。随机升级一张牌。",
+      "event": "真理石板"
+    },
+    "TABLET_OF_TRUTH.pages.DECIPHER_3.options.DECIPHER": {
+      "name": "继 续 解 读",
+      "text": "失去3点最大生命。随机升级一张牌。",
+      "event": "真理石板"
+    },
+    "TABLET_OF_TRUTH.pages.DECIPHER_4.options.DECIPHER": {
+      "name": "抛下一切",
+      "text": "Set Max HP to 1. Upgrade ALL cards.",
+      "event": "真理石板"
+    },
+    "TABLET_OF_TRUTH.pages.INITIAL.options.DECIPHER_1": {
+      "name": "解读",
+      "text": "失去3点最大生命。随机升级一张牌。",
+      "event": "真理石板"
+    },
+    "TABLET_OF_TRUTH.pages.INITIAL.options.SMASH": {
+      "name": "砸碎",
+      "text": "回复20点生命。",
+      "event": "真理石板"
+    },
+    "TABLET_OF_TRUTH.dialogue": {
+      "name": "继续与真理石板对话",
+      "text": "继续真理石板的对话，进入后续内容。",
+      "event": "真理石板"
+    },
+    "TANX.dialogue": {
+      "name": "继续与坦克斯对话",
+      "text": "继续坦克斯的对话，进入后续内容。",
+      "event": "坦克斯"
+    },
+    "TEA_MASTER.pages.INITIAL.options.BONE_TEA": {
+      "name": "骨茶",
+      "text": "支付50金币。在你接下来的1场战斗开始时，升级你的初始手牌。",
+      "event": "茶艺大师"
+    },
+    "TEA_MASTER.pages.INITIAL.options.BONE_TEA_LOCKED": {
+      "name": "锁定",
+      "text": "需要50金币。",
+      "event": "茶艺大师"
+    },
+    "TEA_MASTER.pages.INITIAL.options.EMBER_TEA": {
+      "name": "余烬茶",
+      "text": "支付150金币。在接下来的5场战斗开始时，获得2点力量。",
+      "event": "茶艺大师"
+    },
+    "TEA_MASTER.pages.INITIAL.options.EMBER_TEA_LOCKED": {
+      "name": "锁定",
+      "text": "需要150金币。",
+      "event": "茶艺大师"
+    },
+    "TEA_MASTER.pages.INITIAL.options.TEA_OF_DISCOURTESY": {
+      "name": "无礼之茶",
+      "text": "在下一场战斗开始时，将2张晕眩放入你的抽牌堆。",
+      "event": "茶艺大师"
+    },
+    "TEA_MASTER.dialogue": {
+      "name": "继续与茶艺大师对话",
+      "text": "继续茶艺大师的对话，进入后续内容。",
+      "event": "茶艺大师"
+    },
+    "TEZCATARA.dialogue": {
+      "name": "继续与特兹卡塔拉对话",
+      "text": "继续特兹卡塔拉的对话，进入后续内容。",
+      "event": "特兹卡塔拉"
+    },
+    "THE_ARCHITECT.dialogue": {
+      "name": "继续与建筑师对话",
+      "text": "继续建筑师的对话，进入后续内容。",
+      "event": "建筑师"
+    },
+    "THE_FUTURE_OF_POTIONS.pages.INITIAL.options.POTION_COMMON": {
+      "name": "放入普通药水",
+      "text": "失去一瓶药水。获得一张升级过的普通攻击/技能牌。",
+      "event": "药水的未来？"
+    },
+    "THE_FUTURE_OF_POTIONS.pages.INITIAL.options.POTION_UNCOMMON": {
+      "name": "放入罕见药水",
+      "text": "失去一瓶药水。获得一张升级过的罕见攻击/技能/能力牌。",
+      "event": "药水的未来？"
+    },
+    "THE_FUTURE_OF_POTIONS.pages.INITIAL.options.POTION_RARE": {
+      "name": "放入稀有药水",
+      "text": "失去一瓶药水。获得一张升级过的稀有攻击/技能/能力牌。",
+      "event": "药水的未来？"
+    },
+    "THE_FUTURE_OF_POTIONS.pages.INITIAL.options.POTION_EVENT": {
+      "name": "放入事件药水",
+      "text": "失去一瓶药水。获得一张升级过的稀有攻击/技能/能力牌。",
+      "event": "药水的未来？"
+    },
+    "THE_FUTURE_OF_POTIONS.pages.INITIAL.options.POTION_TOKEN": {
+      "name": "放入衍生药水",
+      "text": "失去一瓶药水。获得一张升级过的普通攻击/技能牌。",
+      "event": "药水的未来？"
+    },
+    "THE_FUTURE_OF_POTIONS.dialogue": {
+      "name": "继续与药水的未来？对话",
+      "text": "继续药水的未来？的对话，进入后续内容。",
+      "event": "药水的未来？"
+    },
+    "THE_LANTERN_KEY.pages.DONE.options.RETURN_THE_KEY": {
+      "name": "RETURN_THE_KEY",
+      "text": "陌生人感谢了你的帮助，给了你许多奖赏。",
+      "event": "灯火钥匙"
+    },
+    "THE_LANTERN_KEY.pages.INITIAL.options.RETURN_THE_KEY": {
+      "name": "交还钥匙",
+      "text": "获得100金币。",
+      "event": "灯火钥匙"
+    },
+    "THE_LANTERN_KEY.pages.INITIAL.options.KEEP_THE_KEY": {
+      "name": "留下钥匙",
+      "text": "战斗来取得钥匙。",
+      "event": "灯火钥匙"
+    },
+    "THE_LANTERN_KEY.pages.KEEP_THE_KEY.options.FIGHT": {
+      "name": "战斗",
+      "text": "",
+      "event": "灯火钥匙"
+    },
+    "THE_LANTERN_KEY.dialogue": {
+      "name": "继续与灯火钥匙对话",
+      "text": "继续灯火钥匙的对话，进入后续内容。",
+      "event": "灯火钥匙"
+    },
+    "THE_LEGENDS_WERE_TRUE.pages.INITIAL.options.NAB_THE_MAP": {
+      "name": "顺走地图",
+      "text": "获得藏宝图。",
+      "event": "传说是真的"
+    },
+    "THE_LEGENDS_WERE_TRUE.pages.INITIAL.options.SLOWLY_FIND_AN_EXIT": {
+      "name": "耐心寻找出口",
+      "text": "失去8点生命。获得1瓶随机药水。",
+      "event": "传说是真的"
+    },
+    "THE_LEGENDS_WERE_TRUE.dialogue": {
+      "name": "继续与传说是真的对话",
+      "text": "继续传说是真的的对话，进入后续内容。",
+      "event": "传说是真的"
+    },
+    "THERMAE_NONUPEIPE.pages.INITIAL.options.THERMAL_BATHS": {
+      "name": "地热浴池",
+      "text": "支付88金币。在每场战斗开始时，回复8点生命。",
+      "event": "诺奴佩普的浴场"
+    },
+    "THERMAE_NONUPEIPE.pages.INITIAL.options.PRIVATE_OASIS": {
+      "name": "私享绿洲",
+      "text": "失去你的所有金币。在下一场Boss战开始时，回复你的所有生命值。",
+      "event": "诺奴佩普的浴场"
+    },
+    "THERMAE_NONUPEIPE.pages.INITIAL.options.DRINK_WATERS": {
+      "name": "喝浴池里的水",
+      "text": "失去31点生命。将3张愧疚加入你的牌组。获得一件随机遗物。",
+      "event": "诺奴佩普的浴场"
+    },
+    "THERMAE_NONUPEIPE.dialogue": {
+      "name": "继续与诺奴佩普的浴场对话",
+      "text": "继续诺奴佩普的浴场的对话，进入后续内容。",
+      "event": "诺奴佩普的浴场"
+    },
+    "THIS_OR_THAT.pages.INITIAL.options.PLAIN": {
+      "name": "这个",
+      "text": "失去6点生命。获得41-68金币。",
+      "event": "这个还是那个？"
+    },
+    "THIS_OR_THAT.pages.INITIAL.options.ORNATE": {
+      "name": "那个",
+      "text": "将一张笨拙加入你的牌组。获得一件随机遗物。",
+      "event": "这个还是那个？"
+    },
+    "THIS_OR_THAT.dialogue": {
+      "name": "继续与这个还是那个？对话",
+      "text": "继续这个还是那个？的对话，进入后续内容。",
+      "event": "这个还是那个？"
+    },
+    "TINKER_TIME.pages.CHOOSE_CARD_TYPE.options.ATTACK": {
+      "name": "武器",
+      "text": "制作一张攻击牌。",
+      "event": "打造时间"
+    },
+    "TINKER_TIME.pages.CHOOSE_CARD_TYPE.options.SKILL": {
+      "name": "护具",
+      "text": "制作一张技能牌。",
+      "event": "打造时间"
+    },
+    "TINKER_TIME.pages.CHOOSE_CARD_TYPE.options.POWER": {
+      "name": "装置",
+      "text": "制作一张能力牌。",
+      "event": "打造时间"
+    },
+    "TINKER_TIME.pages.CHOOSE_RIDER.options.SAPPING": {
+      "name": "削弱",
+      "text": "给予2层虚弱。给予2层易伤。",
+      "event": "打造时间"
+    },
+    "TINKER_TIME.pages.CHOOSE_RIDER.options.VIOLENCE": {
+      "name": "暴力",
+      "text": "额外命中2次。",
+      "event": "打造时间"
+    },
+    "TINKER_TIME.pages.CHOOSE_RIDER.options.CHOKING": {
+      "name": "扼杀",
+      "text": "本回合，你每打出一张牌，该敌人失去6点生命。",
+      "event": "打造时间"
+    },
+    "TINKER_TIME.pages.CHOOSE_RIDER.options.ENERGIZED": {
+      "name": "充能",
+      "text": "获得2点能量。",
+      "event": "打造时间"
+    },
+    "TINKER_TIME.pages.CHOOSE_RIDER.options.WISDOM": {
+      "name": "智慧",
+      "text": "抽3张牌。",
+      "event": "打造时间"
+    },
+    "TINKER_TIME.pages.CHOOSE_RIDER.options.CHAOS": {
+      "name": "混沌",
+      "text": "将一张随机牌放入你的手牌。这张牌在本回合可以免费打出。",
+      "event": "打造时间"
+    },
+    "TINKER_TIME.pages.CHOOSE_RIDER.options.EXPERTISE": {
+      "name": "专长",
+      "text": "获得2点力量。获得2点敏捷。",
+      "event": "打造时间"
+    },
+    "TINKER_TIME.pages.CHOOSE_RIDER.options.CURIOUS": {
+      "name": "好奇",
+      "text": "能力牌的耗能减少11点能量。",
+      "event": "打造时间"
+    },
+    "TINKER_TIME.pages.CHOOSE_RIDER.options.IMPROVEMENT": {
+      "name": "精进",
+      "text": "在战斗结束时，随机升级一张牌。",
+      "event": "打造时间"
+    },
+    "TINKER_TIME.pages.INITIAL.options.CHOOSE_CARD_TYPE": {
+      "name": "接受",
+      "text": "制作一张定制卡牌加入你的牌组。",
+      "event": "打造时间"
+    },
+    "TINKER_TIME.dialogue": {
+      "name": "继续与打造时间对话",
+      "text": "继续打造时间的对话，进入后续内容。",
+      "event": "打造时间"
+    },
+    "TRASH_HEAP.pages.INITIAL.options.DIVE_IN": {
+      "name": "扎进垃圾堆",
+      "text": "失去8点生命。获得一件被遗忘的旧日遗物。",
+      "event": "垃圾堆"
+    },
+    "TRASH_HEAP.pages.INITIAL.options.GRAB": {
+      "name": "随便拿点垃圾",
+      "text": "获得100金币。获得一张被遗忘的旧日卡牌。",
+      "event": "垃圾堆"
+    },
+    "TRASH_HEAP.dialogue": {
+      "name": "继续与垃圾堆对话",
+      "text": "继续垃圾堆的对话，进入后续内容。",
+      "event": "垃圾堆"
+    },
+    "TRIAL.pages.INITIAL.options.ACCEPT": {
+      "name": "接受",
+      "text": "担当今天的判决者",
+      "event": "审判"
+    },
+    "TRIAL.pages.INITIAL.options.REJECT": {
+      "name": "拒绝",
+      "text": "拒绝是不被允许的。",
+      "event": "审判"
+    },
+    "TRIAL.pages.MERCHANT.options.GUILTY": {
+      "name": "判决：有罪",
+      "text": "将一张悔恨加入你的牌组。获得2件随机遗物。",
+      "event": "审判"
+    },
+    "TRIAL.pages.MERCHANT.options.INNOCENT": {
+      "name": "判决：无罪",
+      "text": "将一张羞耻加入你的牌组。升级2张牌。",
+      "event": "审判"
+    },
+    "TRIAL.pages.NOBLE.options.GUILTY": {
+      "name": "判决：有罪",
+      "text": "回复10点生命。",
+      "event": "审判"
+    },
+    "TRIAL.pages.NOBLE.options.INNOCENT": {
+      "name": "判决：无罪",
+      "text": "将一张悔恨加入你的牌组。获得300金币。",
+      "event": "审判"
+    },
+    "TRIAL.pages.NONDESCRIPT.options.GUILTY": {
+      "name": "判决：有罪",
+      "text": "将一张疑虑加入你的牌组。获得2次卡牌奖励。",
+      "event": "审判"
+    },
+    "TRIAL.pages.NONDESCRIPT.options.INNOCENT": {
+      "name": "判决：无罪",
+      "text": "将一张疑虑加入你的牌组。变化2张牌。",
+      "event": "审判"
+    },
+    "TRIAL.pages.REJECT.options.ACCEPT": {
+      "name": "接受",
+      "text": "放弃。担当今天的判决者。",
+      "event": "审判"
+    },
+    "TRIAL.pages.REJECT.options.DOUBLE_DOWN": {
+      "name": "坚持到底",
+      "text": "直面致命的后果。",
+      "event": "审判"
+    },
+    "TRIAL.dialogue": {
+      "name": "继续与审判对话",
+      "text": "继续审判的对话，进入后续内容。",
+      "event": "审判"
+    },
+    "UNREST_SITE.pages.INITIAL.options.REST": {
+      "name": "就这样休息",
+      "text": "回复全部生命值。获得睡眠不佳。",
+      "event": "无休之处"
+    },
+    "UNREST_SITE.pages.INITIAL.options.KILL": {
+      "name": "杀死树木",
+      "text": "失去8点最大生命。获得一件随机遗物。",
+      "event": "无休之处"
+    },
+    "UNREST_SITE.dialogue": {
+      "name": "继续与无休之处对话",
+      "text": "继续无休之处的对话，进入后续内容。",
+      "event": "无休之处"
+    },
+    "VAKUU.dialogue": {
+      "name": "继续与瓦库对话",
+      "text": "继续瓦库的对话，进入后续内容。",
+      "event": "瓦库"
+    },
+    "WAR_HISTORIAN_REPY.pages.INITIAL.options.UNLOCK_CAGE": {
+      "name": "打开笼子",
+      "text": "失去灯火钥匙。获得历史课。",
+      "event": "战史学家 付袭"
+    },
+    "WAR_HISTORIAN_REPY.pages.INITIAL.options.UNLOCK_CHEST": {
+      "name": "打开宝箱",
+      "text": "失去灯火钥匙。获得2瓶随机药水和2件随机遗物。",
+      "event": "战史学家 付袭"
+    },
+    "WAR_HISTORIAN_REPY.dialogue": {
+      "name": "继续与战史学家 付袭对话",
+      "text": "继续战史学家 付袭的对话，进入后续内容。",
+      "event": "战史学家 付袭"
+    },
+    "WATERFALL_OF_OBVIOUS_SECRETS.pages.ENTER.options.BE_NICE": {
+      "name": "温柔以待",
+      "text": "获得黯淡匕首。",
+      "event": "明显有秘密的瀑布"
+    },
+    "WATERFALL_OF_OBVIOUS_SECRETS.pages.ENTER.options.BEAT_UP": {
+      "name": "揍他一顿",
+      "text": "获得一件随机遗物。将2张愧疚加入你的牌组。",
+      "event": "明显有秘密的瀑布"
+    },
+    "WATERFALL_OF_OBVIOUS_SECRETS.pages.ENTER.options.NEGOTIATE_LOCKED": {
+      "name": "锁定",
+      "text": "需要70金币。",
+      "event": "明显有秘密的瀑布"
+    },
+    "WATERFALL_OF_OBVIOUS_SECRETS.pages.ENTER.options.NEGOTIATE": {
+      "name": "交涉",
+      "text": "失去70 金币，获得一张随机稀有牌。",
+      "event": "明显有秘密的瀑布"
+    },
+    "WATERFALL_OF_OBVIOUS_SECRETS.pages.INITIAL.options.ENTER": {
+      "name": "进入瀑布",
+      "text": "",
+      "event": "明显有秘密的瀑布"
+    },
+    "WATERFALL_OF_OBVIOUS_SECRETS.dialogue": {
+      "name": "继续与明显有秘密的瀑布对话",
+      "text": "继续明显有秘密的瀑布的对话，进入后续内容。",
+      "event": "明显有秘密的瀑布"
+    },
+    "WATERLOGGED_SCRIPTORIUM.pages.INITIAL.options.BLOODY_INK": {
+      "name": "血液墨水",
+      "text": "获得6点最大生命。",
+      "event": "水漫缮写室"
+    },
+    "WATERLOGGED_SCRIPTORIUM.pages.INITIAL.options.TENTACLE_QUILL": {
+      "name": "触手羽毛笔",
+      "text": "支付55金币。给一张牌附魔：稳定。",
+      "event": "水漫缮写室"
+    },
+    "WATERLOGGED_SCRIPTORIUM.pages.INITIAL.options.TENTACLE_QUILL_LOCKED": {
+      "name": "锁定",
+      "text": "需要55金币。",
+      "event": "水漫缮写室"
+    },
+    "WATERLOGGED_SCRIPTORIUM.pages.INITIAL.options.PRICKLY_SPONGE": {
+      "name": "扎手海绵",
+      "text": "支付120金币。给2张牌附魔：稳定。",
+      "event": "水漫缮写室"
+    },
+    "WATERLOGGED_SCRIPTORIUM.pages.INITIAL.options.PRICKLY_SPONGE_LOCKED": {
+      "name": "锁定",
+      "text": "需要120金币。",
+      "event": "水漫缮写室"
+    },
+    "WATERLOGGED_SCRIPTORIUM.dialogue": {
+      "name": "继续与水漫缮写室对话",
+      "text": "继续水漫缮写室的对话，进入后续内容。",
+      "event": "水漫缮写室"
+    },
+    "WELCOME_TO_WONGOS.pages.INITIAL.options.BARGAIN_BIN": {
+      "name": "旺购的打折货物",
+      "text": "支付100金币。获得1件随机普通遗物。",
+      "event": "欢迎来到旺购百货"
+    },
+    "WELCOME_TO_WONGOS.pages.INITIAL.options.BARGAIN_BIN_LOCKED": {
+      "name": "锁定",
+      "text": "需要100金币。",
+      "event": "欢迎来到旺购百货"
+    },
+    "WELCOME_TO_WONGOS.pages.INITIAL.options.FEATURED_ITEM": {
+      "name": "旺购的特选商品",
+      "text": "支付200金币。获得一件随机遗物。",
+      "event": "欢迎来到旺购百货"
+    },
+    "WELCOME_TO_WONGOS.pages.INITIAL.options.FEATURED_ITEM_LOCKED": {
+      "name": "锁定",
+      "text": "需要200金币。",
+      "event": "欢迎来到旺购百货"
+    },
+    "WELCOME_TO_WONGOS.pages.INITIAL.options.MYSTERY_BOX": {
+      "name": "旺购的神秘盲盒",
+      "text": "支付300金币。在5场战斗后获得3个随机遗物。",
+      "event": "欢迎来到旺购百货"
+    },
+    "WELCOME_TO_WONGOS.pages.INITIAL.options.MYSTERY_BOX_LOCKED": {
+      "name": "锁定",
+      "text": "需要300金币。",
+      "event": "欢迎来到旺购百货"
+    },
+    "WELCOME_TO_WONGOS.pages.INITIAL.options.LEAVE": {
+      "name": "离开",
+      "text": "随机降级一张牌。",
+      "event": "欢迎来到旺购百货"
+    },
+    "WELCOME_TO_WONGOS.dialogue": {
+      "name": "继续与欢迎来到旺购百货对话",
+      "text": "继续欢迎来到旺购百货的对话，进入后续内容。",
+      "event": "欢迎来到旺购百货"
+    },
+    "WELLSPRING.pages.INITIAL.options.BOTTLE": {
+      "name": "装瓶",
+      "text": "获得1瓶随机药水。",
+      "event": "泉水"
+    },
+    "WELLSPRING.pages.INITIAL.options.BATHE": {
+      "name": "沐浴",
+      "text": "从你的牌组中移除1张牌。将1张愧疚添加到你的牌组。",
+      "event": "泉水"
+    },
+    "WELLSPRING.dialogue": {
+      "name": "继续与泉水对话",
+      "text": "继续泉水的对话，进入后续内容。",
+      "event": "泉水"
+    },
+    "WHISPERING_HOLLOW.pages.INITIAL.options.GOLD": {
+      "name": "交换金币",
+      "text": "失去26-44金币。获得2瓶随机药水。",
+      "event": "低语空谷"
+    },
+    "WHISPERING_HOLLOW.pages.INITIAL.options.HUG": {
+      "name": "拥抱树木",
+      "text": "失去9点生命。选择一张牌变化。",
+      "event": "低语空谷"
+    },
+    "WHISPERING_HOLLOW.dialogue": {
+      "name": "继续与低语空谷对话",
+      "text": "继续低语空谷的对话，进入后续内容。",
+      "event": "低语空谷"
+    },
+    "WOOD_CARVINGS.pages.INITIAL.options.BIRD": {
+      "name": "鸟",
+      "text": "选择1张初始牌变化为啄击。",
+      "event": "木雕"
+    },
+    "WOOD_CARVINGS.pages.INITIAL.options.SNAKE": {
+      "name": "蛇",
+      "text": "给1张牌附魔：蛇行。",
+      "event": "木雕"
+    },
+    "WOOD_CARVINGS.pages.INITIAL.options.SNAKE_LOCKED": {
+      "name": "锁定",
+      "text": "你没有任何牌可以添加附魔：蛇行。",
+      "event": "木雕"
+    },
+    "WOOD_CARVINGS.pages.INITIAL.options.TORUS": {
+      "name": "圆环",
+      "text": "选择1张初始牌变化为坚韧之环。",
+      "event": "木雕"
+    },
+    "WOOD_CARVINGS.dialogue": {
+      "name": "继续与木雕对话",
+      "text": "继续木雕的对话，进入后续内容。",
+      "event": "木雕"
+    },
+    "WUPPY_IN_TROUBLE.pages.INITIAL.options.HELP_IMMEDIATELY": {
+      "name": "立即救助",
+      "text": "将一张受伤加入你的牌组。获得一只拥有60点生命的瓦皮。",
+      "event": "落难瓦皮"
+    },
+    "WUPPY_IN_TROUBLE.pages.INITIAL.options.BE_CAUTIOUS": {
+      "name": "谨慎行事",
+      "text": "失去0点生命。获得拥有30生命的瓦皮。",
+      "event": "落难瓦皮"
+    },
+    "WUPPY_IN_TROUBLE.pages.INITIAL.options.IGNORE": {
+      "name": "无视",
+      "text": "获得一瓶随机药水。",
+      "event": "落难瓦皮"
+    },
+    "WUPPY_IN_TROUBLE.dialogue": {
+      "name": "继续与落难瓦皮对话",
+      "text": "继续落难瓦皮的对话，进入后续内容。",
+      "event": "落难瓦皮"
+    },
+    "ZEN_WEAVER.pages.INITIAL.options.BREATHING_TECHNIQUES": {
+      "name": "呼吸技法",
+      "text": "支付25金币。将一张开悟加入到你的牌组。",
+      "event": "修禅织网者"
+    },
+    "ZEN_WEAVER.pages.INITIAL.options.EMOTIONAL_AWARENESS": {
+      "name": "情绪觉察",
+      "text": "支付125金币。从你的牌组中移除1张牌。",
+      "event": "修禅织网者"
+    },
+    "ZEN_WEAVER.pages.INITIAL.options.ARACHNID_ACUPUNCTURE": {
+      "name": "蜘蛛针灸",
+      "text": "支付250金币。从你的牌组中移除2张牌。",
+      "event": "修禅织网者"
+    },
+    "ZEN_WEAVER.pages.INITIAL.options.LOCKED": {
+      "name": "锁定",
+      "text": "金币不足。",
+      "event": "修禅织网者"
+    },
+    "ZEN_WEAVER.dialogue": {
+      "name": "继续与修禅织网者对话",
+      "text": "继续修禅织网者的对话，进入后续内容。",
+      "event": "修禅织网者"
+    },
+    "COLORFUL_PHILOSOPHERS.pages.INITIAL.options.EQUALITY": {
+      "name": "平等",
+      "text": "获得棱镜碎片。",
+      "event": "色彩哲学家"
+    },
+    "LOST_WISP.pages.INITIAL.options.CLAIM_LOCKED": {
+      "name": "已锁定",
+      "text": "你的最大生命值太低了。",
+      "event": "迷失鬼火"
+    },
+    "OROBAS.pages.INITIAL.options.OPTION_POOL_3_LOCKED": {
+      "name": "锁定",
+      "text": "你没有初始遗物或卡牌。",
+      "event": "欧洛巴斯"
+    },
+    "PROCEED": {
+      "name": "继续",
+      "text": "结束当前这一段，继续前进。",
+      "event": ""
+    }
+  },
+  "events": {
+    "ABYSSAL_BATHS": "深渊浴场",
+    "AMALGAMATOR": "熔合者",
+    "AROMA_OF_CHAOS": "混沌芳香",
+    "BATTLEWORN_DUMMY": "战痕累累的训练假人",
+    "BRAIN_LEECH": "脑蛭",
+    "BUGSLAYER": "害虫杀手",
+    "BYRDONIS_NEST": "多尼斯异鸟巢",
+    "COLORFUL_PHILOSOPHERS": "色彩哲学家",
+    "COLOSSAL_FLOWER": "巨大花卉",
+    "CRYSTAL_SPHERE": "水晶球",
+    "DARV": "达弗",
+    "DENSE_VEGETATION": "茂密的植被",
+    "DOLL_ROOM": "玩偶室",
+    "DOORS_OF_LIGHT_AND_DARK": "光与暗的门扉",
+    "DROWNING_BEACON": "淹水灯塔",
+    "ENDLESS_CONVEYOR": "无尽传送带",
+    "FAKE_MERCHANT": "商人？？？",
+    "FIELD_OF_MAN_SIZED_HOLES": "人形洞穴之地",
+    "GRAVE_OF_THE_FORGOTTEN": "遗忘之墓",
+    "HUNGRY_FOR_MUSHROOMS": "蘑菇饥渴",
+    "INFESTED_AUTOMATON": "被寄生的自动机械",
+    "JUNGLE_MAZE_ADVENTURE": "丛林迷宫奇遇",
+    "LOST_WISP": "迷失鬼火",
+    "LUMINOUS_CHOIR": "冷光合唱团",
+    "MORPHIC_GROVE": "变形灵林谷",
+    "MUSEUM_OF_TORTURE": "酷刑博物馆",
+    "NEOW": "涅奥",
+    "NONUPEIPE": "诺奴佩普",
+    "OROBAS": "欧洛巴斯",
+    "PAEL": "佩尔",
+    "POTION_COURIER": "药水快递员",
+    "PUNCH_OFF": "重拳出击",
+    "RANWID_THE_ELDER": "长者兰伟德",
+    "REFLECTIONS": "镜中倒影  影倒中镜",
+    "RELIC_TRADER": "遗物交换商",
+    "ROOM_FULL_OF_CHEESE": "满屋芝士",
+    "ROUND_TEA_PARTY": "圆桌茶会",
+    "SAPPHIRE_SEED": "蓝宝石种子",
+    "SELF_HELP_BOOK": "自助指南",
+    "SHRINE_OF_THE_WARLORD": "战将神龛",
+    "SLIPPERY_BRIDGE": "滑脚木桥",
+    "SPIRALING_WHIRLPOOL": "螺旋漩涡",
+    "SPIRIT_GRAFTER": "灵魂嫁接者",
+    "STONE_OF_ALL_TIME": "永恒之石",
+    "SUNKEN_STATUE": "沉没雕像",
+    "SUNKEN_TREASURY": "淹水金库",
+    "SYMBIOTE": "共生体",
+    "TABLET_OF_TRUTH": "真理石板",
+    "TANX": "坦克斯",
+    "TEA_MASTER": "茶艺大师",
+    "TEZCATARA": "特兹卡塔拉",
+    "THE_ARCHITECT": "建筑师",
+    "THE_FUTURE_OF_POTIONS": "药水的未来？",
+    "THE_LANTERN_KEY": "灯火钥匙",
+    "THE_LEGENDS_WERE_TRUE": "传说是真的",
+    "THERMAE_NONUPEIPE": "诺奴佩普的浴场",
+    "THIS_OR_THAT": "这个还是那个？",
+    "TINKER_TIME": "打造时间",
+    "TRASH_HEAP": "垃圾堆",
+    "TRIAL": "审判",
+    "UNREST_SITE": "无休之处",
+    "VAKUU": "瓦库",
+    "WAR_HISTORIAN_REPY": "战史学家 付袭",
+    "WATERFALL_OF_OBVIOUS_SECRETS": "明显有秘密的瀑布",
+    "WATERLOGGED_SCRIPTORIUM": "水漫缮写室",
+    "WELCOME_TO_WONGOS": "欢迎来到旺购百货",
+    "WELLSPRING": "泉水",
+    "WHISPERING_HOLLOW": "低语空谷",
+    "WOOD_CARVINGS": "木雕",
+    "WUPPY_IN_TROUBLE": "落难瓦皮",
+    "ZEN_WEAVER": "修禅织网者"
+  },
+  "options": {
+    "REST_OPTION:CLONE": {
+      "name": "克隆",
+      "template": "将所有带有{EnchantmentName}附魔的牌复制一次。"
+    },
+    "REST_OPTION:COOK": {
+      "name": "烹饪",
+      "template": "从牌组中移除{Cards}张牌并获得{MaxHp}点最大生命值。",
+      "text": "从牌组中移除一些牌并获得最大生命值。"
+    },
+    "REST_OPTION:DIG": {
+      "name": "挖掘",
+      "template": "挖掘一件遗物。"
+    },
+    "REST_OPTION:EVOLVE": {
+      "name": "进化",
+      "template": "进化你的异鸟宝宝。"
+    },
+    "REST_OPTION:HATCH": {
+      "name": "孵化",
+      "template": "孵化你的多尼斯异鸟蛋。"
+    },
+    "REST_OPTION:HEAL": {
+      "name": "休息",
+      "template": "回复最大生命值的30%（{Heal}）。{ExtraText}"
+    },
+    "REST_OPTION:KINDLE": {
+      "name": "添火",
+      "template": "为{RelicName}添加{RekindleAmount}层充能。",
+      "text": "为相关遗物添加充能。"
+    },
+    "REST_OPTION:LIFT": {
+      "name": "锻炼",
+      "template": "在战斗开始时拥有+1力量。（剩余{LiftsLeft}次）",
+      "text": "之后每场战斗开始时拥有额外力量。"
+    },
+    "REST_OPTION:MEND": {
+      "name": "愈合",
+      "template": "回复{HasTarget, select, true {{Name}} other {其他角色}}最大生命值的30%{HasTarget, select, true {（{Heal}）} other {}}。{ExtraText}"
+    },
+    "REST_OPTION:RESTORE": {
+      "name": "回复",
+      "template": "回复瓦皮的所有生命值。"
+    },
+    "REST_OPTION:SMITH": {
+      "name": "锻造",
+      "template": "升级你牌组中的1张牌。"
+    },
+    "REWARD_ITEM:Card": {
+      "name": "卡牌奖励",
+      "text": "打开后可以从提供的卡牌中挑选一张加入卡组。"
+    },
+    "REWARD_ITEM:Gold": {
+      "name": "金币",
+      "text": "获得金币，之后可以在商店购买商品或删牌。"
+    },
+    "REWARD_ITEM:Potion": {
+      "name": "药水",
+      "text": "获得一瓶药水，可以在战斗中使用。"
+    },
+    "REWARD_ITEM:Relic": {
+      "name": "遗物",
+      "text": "获得一件遗物。"
+    },
+    "REWARD_ITEM:RemoveCard": {
+      "name": "删除卡牌",
+      "text": "从卡组中删除一张牌。"
+    },
+    "REWARD_ITEM:UpgradeCard": {
+      "name": "升级卡牌",
+      "text": "升级一张卡牌。"
+    },
+    "REWARD_ITEM:SpecialCard": {
+      "name": "特殊卡牌",
+      "text": "领取这张额外卡牌并加入卡组。"
+    },
+    "SHOP_ENTRY:CARD_REMOVAL": {
+      "name": "删除卡牌",
+      "text": "支付金币，从卡组中删除一张牌，让剩下的牌更容易被抽到。"
+    },
+    "SHOP_ENTRY:CHARACTER_CARD": {
+      "name": "角色卡牌",
+      "text": "购买一张角色卡牌，加入卡组。"
+    },
+    "SHOP_ENTRY:COLORLESS_CARD": {
+      "name": "无色卡牌",
+      "text": "购买一张无色卡牌，加入卡组。"
+    },
+    "SHOP_ENTRY:POTION": {
+      "name": "药水",
+      "text": "购买一瓶药水。"
+    },
+    "SHOP_ENTRY:RELIC": {
+      "name": "遗物",
+      "text": "购买一件遗物。"
+    },
+    "CARD_REWARD_ALT:SACRIFICE": {
+      "name": "献祭",
+      "text": "放弃这次卡牌奖励，选择献祭。"
+    },
+    "CONFIRM_CHOICE:YES": {
+      "name": "是",
+      "text": "确认这次操作。"
+    },
+    "CONFIRM_CHOICE:NO": {
+      "name": "否",
+      "text": "取消这次操作。"
+    },
+    "CONFIRM_CHOICE:main_menu_ui/ABANDON_RUN_CONFIRMATION.header": {
+      "name": "放弃本局的确认",
+      "text": "放弃游戏会被视为本局失败。"
+    },
+    "CONFIRM_CHOICE:trial_double_down": {
+      "name": "审判：加倍下注",
+      "text": "在审判事件中选择加倍下注。"
+    }
+  },
+  "fallbacks": {
+    "specific": "第 {n} 个选项",
+    "reasons": {
+      "no_id": "当前局面没有提供这个选项的具体编号",
+      "no_translation": "当前中文数据没有收录{name}"
+    },
+    "kind_names": {
+      "EVENT_OPTION": "事件选项",
+      "REST_OPTION": "营地选项",
+      "REWARD_ITEM": "奖励",
+      "SHOP_ENTRY": "商店商品",
+      "CARD_REWARD_ALT": "卡牌奖励其他选项",
+      "TREASURE_RELIC": "宝箱遗物",
+      "BUNDLE": "卡牌礼包",
+      "CONFIRM_CHOICE": "确认选项"
+    },
+    "fallback": "{kind}第 {n} 个",
+    "fallback_detail": "（{reason}，暂时无法确定具体名称）"
+  },
+  "text": {
+    "choose": "选择「{name}」",
+    "buy": "购买「{name}」",
+    "bundle": "第 {n} 组卡牌：{cards}",
+    "bundle_effect": "获得这一组卡牌：{cards}。",
+    "relic_persistent": "遗物拿到后会一直跟着你，后面整局都能用上",
+    "potion_use": "药水只能用一次，留到真正需要的战斗再用",
+    "heal": "你现在有 {hp}/{max_hp} 点血量，回复生命可以减少当前的压力",
+    "cost_hp": "这个选项需要承受伤害或生命损失，你现在有 {hp}/{max_hp} 点血量",
+    "gold": "拿到金币后，去商店能买的东西会更多",
+    "shop_price": "价格 {price} 金币，你现在有 {gold} 金币，买完后还剩 {left} 金币",
+    "shop_price_only": "价格 {price} 金币",
+    "shop_card": "购买后加入卡组",
+    "amount_gold": "获得 {amount} 金币。",
+    "related": "相关内容：{items}。",
+    "deck": "当前卡组比较缺{gaps}",
+    "fills": "这个效果能提供当前较少的{roles}",
+    "fit_default": "这个效果和现在的卡组挺搭的",
+    "recommend": "「{name}」（{kind}）：{effect}",
+    "card_buy_skip": "",
+    "context": "结合你现在的情况：{details}。",
+    "alternative": "另一个选项是「{name}」：{effect}",
+    "compare": "相比之下，推荐的「{name}」{difference}",
+    "compare_default": "另一个选项的效果见上一条，这里推荐的还是「{name}」。",
+    "cheaper": "比它便宜 {diff} 金币",
+    "no_effect": "当前数据没有记录这个选项更详细的效果。",
+    "unknown_effect": "当前数据没有记录具体效果，可以对照游戏画面上的第 {n} 个选项。",
+    "proceed": "继续往下走，卡组不会变",
+    "owned": "你已经拥有这些相关遗物中的{names}",
+    "other_prefix": "另一个选项是",
+    "cheaper_compare": "和「{other}」相比，「{name}」便宜 {diff} 金币，可以多留一些金币给后面。",
+    "safer_compare": "和「{other}」相比，「{name}」的说明里没有直接失去生命或受到伤害的代价，「{other}」则有。",
+    "different_compare": "「{name}」和「{other}」各有各的用处，可以看看现在的卡组更需要哪一种。",
+    "same_compare": "这次更合适的是「{name}」。"
+  },
+  "patterns": {
+    "heal": "回复[^。；]*生命|恢复[^。；]*生命|获得[^。；]*最大生命",
+    "damage_self": "受到[^。；]*伤害|失去[^。；]*生命",
+    "gold": "获得[^。；]*金币",
+    "traits": {
+      "防御": [
+        "获得[^。；]*格挡",
+        "敏捷",
+        "覆甲"
+      ],
+      "输出": [
+        "造成[^。；]*伤害",
+        "力量",
+        "中毒"
+      ],
+      "过牌": [
+        "抽[^。；]*张",
+        "手牌"
+      ],
+      "能量": [
+        "获得[^。；]*(能量|辉星)"
+      ]
+    }
+  },
+  "role_traits": {
+    "block": "防御",
+    "damage": "输出",
+    "draw": "过牌",
+    "energy": "能量"
+  },
+  "relic_option_keys": [
+    "RELIC_OPTION"
+  ],
+  "category_names": {
+    "relic": "遗物",
+    "potion": "药水",
+    "card": "卡牌"
+  },
+  "template_fallbacks": {
+    "回复{HasTarget, select, true {{Name}} other {其他角色}}最大生命值的30%{HasTarget, select, true {（{Heal}）} other {}}。{ExtraText}": "回复一名其他角色最大生命值的30%（{Heal}）。"
+  },
+  "variable_defaults": {
+    "ExtraText": "",
+    "EnchantmentName": "克隆",
+    "RelicName": "相关遗物"
+  },
+  "unknown_items": {
+    "card": "一张暂时没有中文名的牌",
+    "potion": "一瓶暂时没有中文名的药水"
+  }
+}
