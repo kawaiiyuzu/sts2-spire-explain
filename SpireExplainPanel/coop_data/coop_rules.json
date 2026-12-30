@@ -1,0 +1,438 @@
+{
+  "meta": {
+    "version": "1.0.0",
+    "game_version": "v0.115.0",
+    "note": "联机队友评估和局外建议的规则。roles、deck_assess 与讲解模组 explain_rules.json 是同一套标准；卡牌评分在 card_ratings.json。平衡补丁后可以只改这些数据文件，不用改代码。",
+    "score_note": "卡组评分 = 卡组里有评分的牌的平均分（0 到 5，越高越值得留在卡组里），和讲解模组卡组评估用的是同一份评分。"
+  },
+  "score": {
+    "scale_max": 5,
+    "good_avg": 3.2,
+    "low_avg": 2.6
+  },
+  "status_density": {
+    "_说明": "异常状态浓度：按卡组里能给敌人施加该状态的牌数判断。low_max 张及以下算偏少，good_min 张及以上算充足，中间算一般。focus 里的三项（易伤、虚弱、减力量）总览里每次都写，其他状态有才写。遗物和药水另算补充来源。",
+    "focus": [
+      "vulnerable",
+      "weak",
+      "strength_down"
+    ],
+    "low_max": 1,
+    "good_min": 3,
+    "statuses": {
+      "vulnerable": {
+        "name": "易伤",
+        "effect": "易伤的敌人受到的攻击伤害更高",
+        "apply_patterns": [
+          "(给予|施加)[^。]*易伤",
+          "易伤和虚弱",
+          "虚弱和易伤",
+          "虚弱与易伤"
+        ],
+        "apply_exclude_patterns": [
+          "你的回合结束时[^。]*获得[^。]*易伤",
+          "获得[0-9一二两三]*层易伤",
+          "给予易伤时",
+          "获得[^。]*易伤"
+        ],
+        "payoff_patterns": [
+          "(有|处于)易伤状态的敌人",
+          "敌人身上[^。]*易伤",
+          "给予易伤时"
+        ],
+        "team_benefit": "damage"
+      },
+      "weak": {
+        "name": "虚弱",
+        "effect": "虚弱的敌人造成的伤害更低，全队都少挨打",
+        "apply_patterns": [
+          "(给予|施加)[^。]*虚弱",
+          "易伤和虚弱",
+          "虚弱和易伤",
+          "虚弱与易伤"
+        ],
+        "apply_exclude_patterns": [
+          "你的回合结束时[^。]*获得[^。]*虚弱",
+          "获得[0-9一二两三]*层虚弱",
+          "获得[^。]*虚弱"
+        ],
+        "payoff_patterns": [
+          "(有|处于)虚弱状态的敌人"
+        ],
+        "team_benefit": "defense"
+      },
+      "strength_down": {
+        "name": "减力量",
+        "effect": "敌人失去力量后，打出来的伤害会变低",
+        "apply_patterns": [
+          "敌人[^。]*失去[0-9X一二两三四五六七八九十]*点力量"
+        ],
+        "apply_exclude_patterns": [],
+        "payoff_patterns": [],
+        "team_benefit": "defense",
+        "need_label": "能让敌人失去力量的牌"
+      },
+      "poison": {
+        "name": "中毒",
+        "effect": "中毒的敌人每回合都会掉血",
+        "apply_patterns": [
+          "给予[^。]*中毒"
+        ],
+        "apply_exclude_patterns": [],
+        "payoff_patterns": [
+          "中毒会额外触发",
+          "敌方拥有中毒",
+          "中毒层数总和",
+          "立即触发中毒"
+        ],
+        "team_benefit": "damage"
+      },
+      "doom": {
+        "name": "灾厄",
+        "effect": "灾厄层数达到敌人生命值时敌人会被消灭",
+        "apply_patterns": [
+          "给予[^。]*灾厄"
+        ],
+        "apply_exclude_patterns": [
+          "给予自身[^。]*灾厄",
+          "给予灾厄时"
+        ],
+        "payoff_patterns": [
+          "灾厄大于等于",
+          "曾给予过灾厄",
+          "每当你给予灾厄",
+          "敌人身上的灾厄层数",
+          "敌人身上每有[0-9]+层灾厄"
+        ],
+        "team_benefit": "damage"
+      }
+    },
+    "item_apply_patterns": {
+      "vulnerable": [
+        "易伤"
+      ],
+      "weak": [
+        "虚弱"
+      ],
+      "poison": [
+        "中毒"
+      ],
+      "doom": [
+        "灾厄"
+      ],
+      "strength_down": [
+        "敌人失去"
+      ]
+    },
+    "item_payoff_patterns": {
+      "vulnerable": [
+        "易伤状态的敌人"
+      ],
+      "weak": [
+        "虚弱状态的敌人"
+      ],
+      "poison": [
+        "给予敌人中毒时"
+      ],
+      "doom": [
+        "灾厄"
+      ],
+      "strength_down": []
+    }
+  },
+  "coop_cards": {
+    "_说明": "联机专属、能帮到队友的牌按作用分类。卡名不写在代码里，补丁新增时在这里补编号。",
+    "ally_block": [
+      "LIFT",
+      "INTERCEPT",
+      "DEMONIC_SHIELD",
+      "COVERING_FIRE",
+      "HIBERNATE",
+      "RALLY",
+      "BEACON_OF_HOPE",
+      "CONSTELLATION",
+      "TANK",
+      "MIMIC"
+    ],
+    "ally_draw": [
+      "HUDDLE_UP",
+      "PLOT",
+      "TUTOR",
+      "CONSTELLATION",
+      "GLIMPSE_BEYOND",
+      "SOULBOUND"
+    ],
+    "ally_energy": [
+      "ENERGY_SURGE",
+      "BELIEVE_IN_YOU",
+      "ENSEMBLE",
+      "COMPOST",
+      "CONSTELLATION"
+    ],
+    "ally_buff": [
+      "COORDINATE",
+      "BLAZE",
+      "ENRAPTURE",
+      "FADE",
+      "YOGA",
+      "BLADE_SYMPHONY",
+      "LARGESSE",
+      "SELF_DEPRECATE"
+    ],
+    "ally_damage": [
+      "FLANKING",
+      "KNOCKDOWN",
+      "TAG_TEAM",
+      "CONCOCT",
+      "GANG_UP"
+    ],
+    "ally_summon": [
+      "LEGION_OF_BONE"
+    ]
+  },
+  "advice": {
+    "rating_weight": 1,
+    "self_gap_bonus": 0.6,
+    "team_status_need_bonus": 1,
+    "payoff_when_team_applies_bonus": 0.6,
+    "ally_support_bonus": 0.8,
+    "teammate_gap_bonus": 0.5,
+    "coop_card_bonus": 0.3,
+    "skip_below_rating": 2,
+    "skip_margin_below_avg": 0.3,
+    "max_reasons": 3,
+    "rest_low_hp_ratio": 0.5,
+    "rest_team_low_hp_ratio": 0.4,
+    "removal_weak_rating_max": 2,
+    "shop_min_rating": 3,
+    "upgrade_list_limit": 3,
+    "mp_card_base": 2,
+    "_说明_mp_card_base": "联机专属牌在评分表里都是 0（单人删牌规则的结果）。v5.9.5 起，评估待选牌和商店卡牌时从 2 分起算（此前为 3 分），再加配合加分。配置缺少此项时，程序也按 2 分计算。",
+    "mend_hint_hp_ratio": 0.4,
+    "_说明_mend_hint_hp_ratio": "v5.9.6：营地里模型不会推荐「治疗队友」。有队友当前生命不高于最大生命的这个比例时，本地推荐里提醒一句。"
+  },
+  "event_keywords": {
+    "_说明": "事件选项按选项文字里的关键词归类，只做提示，不替玩家决定。",
+    "rules": [
+      {
+        "id": "curse",
+        "patterns": [
+          "诅咒"
+        ],
+        "note": "会带来诅咒，诅咒会占掉抽牌"
+      },
+      {
+        "id": "hp_loss",
+        "patterns": [
+          "失去[0-9]+点生命",
+          "受到[0-9]+点伤害",
+          "损失[0-9]+点生命"
+        ],
+        "note": "要付出生命"
+      },
+      {
+        "id": "remove",
+        "patterns": [
+          "移除一张牌",
+          "移除[0-9]+张牌",
+          "删除"
+        ],
+        "note": "可以删牌，适合删掉评分低的牌"
+      },
+      {
+        "id": "upgrade",
+        "patterns": [
+          "升级"
+        ],
+        "note": "可以升级牌"
+      },
+      {
+        "id": "transform",
+        "patterns": [
+          "变化",
+          "转化"
+        ],
+        "note": "会把牌变成别的牌"
+      },
+      {
+        "id": "relic",
+        "patterns": [
+          "遗物"
+        ],
+        "note": "能拿到遗物"
+      },
+      {
+        "id": "card",
+        "patterns": [
+          "加入你的牌组",
+          "获得一张",
+          "卡牌奖励",
+          "选择一张牌"
+        ],
+        "note": "会得到牌"
+      },
+      {
+        "id": "heal",
+        "patterns": [
+          "回复[0-9]+点生命",
+          "恢复[0-9]+点生命",
+          "回复全部生命"
+        ],
+        "note": "能回复生命"
+      },
+      {
+        "id": "gold",
+        "patterns": [
+          "金币"
+        ],
+        "note": "和金币有关"
+      },
+      {
+        "id": "fight",
+        "patterns": [
+          "战斗",
+          "敌人"
+        ],
+        "note": "可能要战斗"
+      }
+    ]
+  },
+  "roles": {
+    "damage": {
+      "name": "输出",
+      "short": "输出牌",
+      "fields": [],
+      "types": [
+        "Attack"
+      ],
+      "powers": [
+        "中毒",
+        "灾厄"
+      ],
+      "patterns": [
+        "造成[^。]*伤害",
+        "给予[^。]*中毒"
+      ],
+      "low_share": 0.3,
+      "good_share": 0.4,
+      "low": "正面输出的手段不多",
+      "strong": "直接造成伤害的牌比较多",
+      "need": "稳定的输出牌",
+      "benefit": "伤害可以更快结束战斗"
+    },
+    "block": {
+      "name": "防御",
+      "short": "格挡牌",
+      "fields": [],
+      "powers": [
+        "敏捷",
+        "覆甲"
+      ],
+      "patterns": [
+        "获得[^。]*格挡"
+      ],
+      "low_share": 0.35,
+      "good_share": 0.4,
+      "low": "能提供格挡的牌不多",
+      "strong": "能提供格挡的牌不少，挡下伤害比较稳",
+      "need": "额外的格挡牌",
+      "benefit": "格挡可以减少掉血"
+    },
+    "draw": {
+      "name": "过牌",
+      "short": "能过牌的牌",
+      "fields": [],
+      "patterns": [
+        "抽[0-9一二两三四五六七八九十X]+张",
+        "抽牌直到",
+        "抽相同数量的牌",
+        "抽你的[^。]*张牌",
+        "从(?:你的)?抽牌堆中选择[^。]*放入你的手牌",
+        "将你抽牌堆中的一张牌放入你的手牌"
+      ],
+      "low_share": 0.12,
+      "good_share": 0.2,
+      "low": "过牌手段少，抽到关键牌的机会有限",
+      "strong": "过牌手段充足，比较容易抽到需要的牌",
+      "need": "能抽牌的牌",
+      "benefit": "抽牌能让你更快找到需要的牌"
+    },
+    "energy": {
+      "name": "能量",
+      "short": "加能量的牌",
+      "fields": [],
+      "powers": [],
+      "patterns": [
+        "获得[0-9X一二两三]+点能量",
+        "获得[0-9X一二两三]+颗辉星"
+      ],
+      "low_share": 0,
+      "good_share": 0.15,
+      "low": "几乎没有额外获得能量的手段",
+      "strong": "有额外获得能量的手段",
+      "need": "额外能量",
+      "benefit": "多出来的能量可以用来打更多牌"
+    },
+    "debuff": {
+      "name": "削弱敌人",
+      "short": "能削弱敌人的牌",
+      "fields": [],
+      "powers": [
+        "易伤",
+        "虚弱"
+      ],
+      "patterns": [],
+      "low_share": 0,
+      "good_share": 0.15,
+      "low": "目前没有削弱敌人的手段",
+      "strong": "有不少能削弱敌人的牌",
+      "need": "削弱敌人的牌",
+      "benefit": "易伤能放大伤害，虚弱能降低敌人的输出"
+    },
+    "scale": {
+      "name": "持续成长",
+      "short": "能持续强化的牌",
+      "fields": [],
+      "types": [
+        "Power"
+      ],
+      "powers": [
+        "力量",
+        "集中"
+      ],
+      "patterns": [],
+      "low_share": 0.05,
+      "good_share": 0.15,
+      "low": "缺少能在整场战斗里持续发挥作用的牌",
+      "strong": "已经有几张能在战斗中持续发挥作用的牌",
+      "need": "能力牌",
+      "benefit": "这类效果能让后面的回合更强"
+    }
+  },
+  "deck_assess": {
+    "weak_rating_max": 3,
+    "strong_rating_min": 4,
+    "list_limit": 5,
+    "thick_deck_min": 35,
+    "basics_ratio_or_count": {
+      "ratio": 0.333,
+      "min_count": 6
+    },
+    "min_deck_for_composition_notes": 12,
+    "comment": "官方删牌评分：越低越容易被删牌规则优先删除。strong_rating_min 以上视为保留价值较高。"
+  },
+  "unremovable_keywords": [
+    "永恒"
+  ],
+  "dead_types": [
+    "Curse",
+    "Status",
+    "Quest"
+  ],
+  "non_basic_focus_roles": [
+    "block",
+    "damage"
+  ],
+  "basics_high_ratio": 0.5,
+  "few_nonbasic_max": 2
+}

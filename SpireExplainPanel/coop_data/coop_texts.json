@@ -1,0 +1,301 @@
+{
+  "meta": {
+    "note": "联机面板的预设文字。花括号里的内容会按当前局面填入。改这里的句子就能改面板显示，不用改代码。"
+  },
+  "panel": {
+    "title": "联机队友评估",
+    "tab_team": "队友评估",
+    "tab_advice": "局外建议",
+    "hide": "收起",
+    "mini": "联机评估",
+    "hint": "按 {key} 显示或隐藏 · 按住标题可拖动",
+    "footer": "以上是按卡牌评分和配合规则在本地算出的判断，只作参考。",
+    "combat_note": "战斗中显示的是战斗开始前的评估，战斗结束后会更新。",
+    "waiting": "正在读取队友的卡组…",
+    "no_teammate": "这一局没有读到其他玩家。",
+    "read_error": "暂时读不到联机玩家的数据：{error}",
+    "page_overview": "总览",
+    "page_self": "自己",
+    "page_mate": "队友{n}",
+    "summary_title": "卡组评分",
+    "summary_line": "{who}（{character}）：{score} / {max}（{total} 张），{quality}",
+    "switch_hint": "上方可切换总览和每位玩家的卡组评估。",
+    "api_button": "让 API 分析",
+    "api_waiting": "正在用接口分析联机局面…",
+    "api_title": "接口分析",
+    "api_failed": "这次没有完成接口分析，下面仍是本地预设判断。",
+    "api_local_mode": "当前是本地模式，没有调用接口。下面仍是本地预设判断。",
+    "api_hint": "默认显示本地预设。点这个按钮才会调用接口，不会自动一直调用。",
+    "page_mate_id": "队友·{tail}",
+    "self_tag": "你",
+    "self_tag_named": "你·{label}",
+    "summary_none": "{who}：暂时没有可评分的牌"
+  },
+  "team": {
+    "header": "{n} 号位队友：{character}",
+    "header_self": "你：{character}",
+    "score": "卡组评分 {score} / {max}（共 {total} 张，已升级 {upgraded} 张）",
+    "score_none": "卡组评分：暂时没有可评分的牌",
+    "score_good": "整体质量不错。",
+    "score_mid": "整体质量一般。",
+    "score_low": "整体质量偏低。",
+    "strong_roles": "强的地方：{items}。",
+    "strong_cards": "评分较高的牌：{cards}。",
+    "strong_none": "目前还没有特别突出的方面。",
+    "weak_roles": "弱的地方：{items}。",
+    "weak_cards": "评分偏低、可以考虑删掉的牌：{cards}。",
+    "weak_none": "从现有的牌看，没有明显的短板。",
+    "basics_high": "基础打击和防御有 {basics} 张，占比偏高",
+    "dead_cards": "有 {dead} 张诅咒或状态牌",
+    "thick": "卡组已有 {total} 张，偏厚",
+    "relics": "遗物：{items}",
+    "relics_none": "遗物：无",
+    "potions": "药水：{items}",
+    "potions_none": "药水：无",
+    "items_status": "另外，{items}也能施加{statuses}。",
+    "items_payoff": "其中{items}能让{statuses}的效果更好。",
+    "coop": "配合建议：{items}。",
+    "coop_none": "配合建议：队友各方面比较均衡，你按自己卡组的需要选牌就好。",
+    "coop_status_missing": "队伍里{status}偏少，你拿到能施加{status}的牌会很有帮助",
+    "coop_status_use": "队友能施加{status}，你拿输出牌或能利用{status}的牌，收益会更高",
+    "coop_gap": "队友{gap}，你可以留意{need}",
+    "coop_ally_cards": "如果看到{cards}这类能帮队友的牌，可以考虑拿",
+    "deck_list": "卡组：{cards}",
+    "header_named": "{label}：{character}",
+    "header_self_named": "{label}（你）：{character}",
+    "overview": "卡组总览：共 {total} 张，攻击 {atk} · 技能 {skl} · 能力 {pow}，已升级 {upgraded} 张。",
+    "score_short": "卡组评分 {score} / {max}，",
+    "quality_good": [
+      "整体质量不错。",
+      "整体已经比较成型。",
+      "牌的质量在线，可以开始挑着拿了。"
+    ],
+    "quality_mid": [
+      "整体质量一般。",
+      "整体中规中矩，还有提升空间。",
+      "能打，但还没到成型的程度。"
+    ],
+    "quality_low": [
+      "整体质量偏低。",
+      "现在还比较依赖基础牌。",
+      "整体偏弱，选牌时要多补强。"
+    ],
+    "strong_title": "强在哪",
+    "weak_title": "弱在哪",
+    "advice_title": "建议",
+    "need_title": "需要补",
+    "strong_status": "能稳定施加{status}：{cards}。",
+    "advice_use_vuln": [
+      "{who}能挂易伤，你多带输出牌，伤害会被放大。",
+      "{who}负责挂易伤，你的攻击牌打在易伤上收益更高。"
+    ],
+    "advice_picky": [
+      "基础牌偏多，选牌时可以更挑剔，不必每次都拿。",
+      "基础牌占比高，宁可跳过一般的牌，也别把卡组撑厚。"
+    ],
+    "advice_remove": [
+      "有删牌机会时，优先删掉{cards}。",
+      "商店或事件能删牌时，可以先处理{cards}。"
+    ],
+    "advice_ally": [
+      "看到{cards}这类支援牌可以拿，能补队友的短板。",
+      "{cards}能直接帮到队友，遇到可以优先考虑。"
+    ],
+    "advice_mate_vuln": [
+      "{who}能挂易伤，你的输出牌跟在后面打，效果更好。",
+      "和{who}配合时，先让对方挂上易伤再出攻击牌。"
+    ],
+    "advice_help_mate": [
+      "你遇到{cards}时可以拿，能帮{who}补上短板。",
+      "{cards}正好能照顾{who}，看到可以留意。"
+    ],
+    "advice_mate_picky": [
+      "{who}的基础牌还多，接下来的牌更要挑着拿。",
+      "{who}的卡组还没成型，选牌宁缺毋滥。"
+    ],
+    "advice_none_self": [
+      "按卡组现有方向继续选强牌就好。",
+      "现在比较均衡，优先选评分高、能和现有牌配合的牌。"
+    ],
+    "advice_none_mate": [
+      "{who}各方面比较均衡，你按自己卡组的需要选牌就好。",
+      "{who}现在不缺什么，你专心补自己的卡组即可。"
+    ],
+    "need_line": "{items}。",
+    "need_none": "暂时没有急需补的方向。",
+    "need_status": "能施加{status}的牌"
+  },
+  "status": {
+    "title": "异常状态浓度",
+    "player": "{who}：易伤 {vuln_count} 张（{vuln_level}）{vuln_cards}；虚弱 {weak_count} 张（{weak_level}）{weak_cards}",
+    "cards_part": "：{cards}",
+    "level_none": "没有",
+    "level_low": "偏少",
+    "level_mid": "一般",
+    "level_good": "充足",
+    "item_part": "另有{items}",
+    "team_line": "全队合计：易伤 {vuln} 张，虚弱 {weak} 张。{comment}",
+    "team_vuln_low": "易伤偏少，输出不容易放大。",
+    "team_weak_low": "虚弱偏少，全队承受的伤害会多一些。",
+    "team_both_ok": "两种状态都有人负责。",
+    "team_both_low": "两种状态都偏少，后面选牌时可以优先补。",
+    "other_title": "其他状态",
+    "other_line": "{status}：{items}",
+    "other_player": "{who} {count} 张",
+    "focus_line": "{status}：全队 {count} 张（{level}）。{who}{comment}",
+    "focus_who": "能施加的是{items}。",
+    "focus_nobody": "目前没有人能施加。"
+  },
+  "link": {
+    "title": "互相配合的卡牌",
+    "vuln_ok": "易伤：{appliers}负责挂易伤，{users}的输出能吃到易伤加成。",
+    "vuln_ok_payoff": "易伤：{appliers}负责挂易伤，{users}的输出能吃到易伤加成，其中 {payoff}有专门利用易伤的牌。",
+    "vuln_no_applier": "易伤：目前没有人能稳定挂易伤，{users}的输出缺少这个加成。",
+    "vuln_no_user": "易伤：{appliers}能挂易伤，但其他人的输出牌不多，加成用得不充分。",
+    "vuln_none": "易伤：目前没有人挂易伤，输出也还没成型。",
+    "weak_ok": "虚弱：{appliers}负责挂虚弱，全队受到的伤害都会降低。",
+    "weak_none": "虚弱：目前没有人挂虚弱，全队要靠各自的格挡来扛伤害。",
+    "weak_low_block": "虚弱：目前没有人挂虚弱，而且{low_block}的格挡偏少，承伤压力会比较大。",
+    "other_ok": "{status}：{appliers}负责施加{status}{payoff}。",
+    "other_payoff": "，{payoff}能进一步利用{status}",
+    "other_none": "{status}：目前没有人施加{status}。",
+    "cross": "{applier}挂上的{status}，{users}也能用上，这是队友之间的联动。",
+    "ally_line": "{who}：{items}，可以照顾到{mates}。",
+    "cat_ally_block": "（给队友格挡）",
+    "cat_ally_draw": "（帮队友抽牌）",
+    "cat_ally_energy": "（给队友能量）",
+    "cat_ally_buff": "（给队友增益）",
+    "cat_ally_damage": "（和队友一起打输出）",
+    "cat_ally_summon": "（召唤帮手）",
+    "cat_mp": "（联机专属牌）",
+    "cross_line": "{appliers}挂上的{status}，{users}也能吃到收益{extra}。",
+    "cross_payoff": "，尤其是{cards}",
+    "none": [
+      "目前还没有联机专属牌或跨人的状态联动，看到联机专属牌可以留意。",
+      "队伍之间暂时没有直接配合的牌，各打各的也行，但联机牌会更强。"
+    ]
+  },
+  "advice": {
+    "title_card_reward": "选牌奖励",
+    "title_shop": "商店",
+    "title_rest": "营地",
+    "title_event": "事件",
+    "title_none": "当前没有需要选择的局外选项。可以先看看队友评估。",
+    "card_line": "{name}：评分 {rating}。{reasons}",
+    "card_line_norating": "{name}。{reasons}",
+    "card_best": "建议拿{name}。{reason}",
+    "card_skip": "这几张对你和队友的帮助都不大，可以考虑跳过。",
+    "card_tie": "{name}和{other}都可以考虑。{reason}",
+    "reason_rating_high": "评分高于你卡组的平均 {avg}",
+    "reason_rating_low": "评分低于你卡组的平均 {avg}",
+    "reason_self_gap": "能补上你缺少的{role}",
+    "reason_team_status": "队伍里{status}偏少，这张能施加{status}",
+    "reason_payoff": "队友能挂{status}，这张能利用{status}",
+    "reason_ally": "能帮队友{what}",
+    "reason_teammate_gap": "能配合队友缺少的{role}",
+    "reason_coop": "联机专属牌，适合配合队友",
+    "reason_curse": "这是诅咒或状态牌",
+    "ally_block": "挡伤害",
+    "ally_draw": "抽牌",
+    "ally_energy": "获得能量",
+    "ally_buff": "提升能力",
+    "ally_damage": "放大伤害",
+    "ally_summon": "召唤",
+    "shop_card": "{name}（{cost} 金币）：评分 {rating}。{reasons}",
+    "shop_card_buy": "值得考虑买{name}。{reason}",
+    "shop_relic": "遗物{name}（{cost} 金币）{note}",
+    "shop_relic_status": "，能补充{status}",
+    "shop_potion": "药水{name}（{cost} 金币）{note}",
+    "shop_removal": "删牌服务（{cost} 金币）：{note}",
+    "shop_removal_ok": "可以删掉{card}这类评分低的牌",
+    "shop_removal_none": "目前没有特别值得删的牌",
+    "shop_unaffordable": "（金币不够）",
+    "shop_none": "商店里没有特别值得买的东西，可以留着金币。",
+    "rest_heal": "建议休息回血。{reason}",
+    "rest_heal_self": "你的生命只剩 {hp}/{max_hp}",
+    "rest_heal_team": "{who}生命偏低",
+    "rest_smith": "建议锻造升级。{reason}",
+    "rest_smith_cards": "可以优先升级{cards}",
+    "rest_other": "还可以选择：{options}",
+    "event_line": "{option}：{notes}",
+    "event_no_note": "按选项说明决定即可",
+    "event_hint": "事件选项只按文字提示利弊，具体选哪个还要看当时的生命和卡组。"
+  },
+  "status_comment": {
+    "vulnerable_none": [
+      "输出放大不起来，后面选牌要优先补。",
+      "打精英和首领会比较吃力。"
+    ],
+    "vulnerable_low": [
+      "偶尔才挂得上，输出不太稳定。",
+      "数量偏少，关键回合不一定有。"
+    ],
+    "vulnerable_mid": [
+      "够用，但还谈不上稳定。",
+      "大部分战斗能挂上。"
+    ],
+    "vulnerable_good": [
+      "很充足，输出可以放心堆。",
+      "基本每场都挂得上。"
+    ],
+    "weak_none": [
+      "全队要靠各自的格挡扛伤害。",
+      "敌人的攻击得硬吃，格挡压力大。"
+    ],
+    "weak_low": [
+      "偶尔能压一下敌人的伤害。",
+      "数量偏少，承伤会多一些。"
+    ],
+    "weak_mid": [
+      "能帮全队少挨一些打。",
+      "大部分战斗能减轻承伤。"
+    ],
+    "weak_good": [
+      "很充足，全队承伤压力小。",
+      "敌人的伤害基本都能压下来。"
+    ],
+    "strength_down_none": [
+      "没有直接压敌人力量的手段，遇到多段攻击要多留格挡。",
+      ""
+    ],
+    "strength_down_low": [
+      "关键回合能压一下敌人的伤害。",
+      "能应付一两次大招。"
+    ],
+    "strength_down_mid": [
+      "遇到敌人蓄力大招时比较好应付。",
+      "能在关键回合明显降低承伤。"
+    ],
+    "strength_down_good": [
+      "很充足，敌人的大招也能压下来。",
+      "压力量的手段很多，承伤压力小。"
+    ]
+  },
+  "advice_team": {
+    "title": "团队建议补充",
+    "status_vulnerable": [
+      "能施加易伤的牌：{count_text}，输出放大不起来。",
+      "挂易伤的牌：{count_text}，打首领会偏慢。"
+    ],
+    "status_weak": [
+      "能施加虚弱的牌：{count_text}，大家都要多挨打。",
+      "挂虚弱的牌：{count_text}，承伤压力偏大。"
+    ],
+    "status_strength_down": [
+      "能让敌人失去力量的牌：{count_text}，遇到蓄力大招不好压。",
+      "减力量的牌：{count_text}，可以留一张应付首领的大招。"
+    ],
+    "role": "{need}：{who}都偏少，{benefit}。",
+    "no_ally": [
+      "联机专属的支援牌：队里还没有，遇到给队友格挡、抽牌、能量的牌可以拿。",
+      "支援队友的联机牌：目前一张都没有，这是联机最容易拉开差距的地方。"
+    ],
+    "fine": [
+      "团队在状态和基本职能上没有明显缺口，按各自卡组需要选牌就好。",
+      "整体比较均衡，接下来各自挑强牌即可。"
+    ],
+    "mend_hint": "{who}的血量偏低。模型数据不会考虑「治疗队友」，需要的话可以自己选择。",
+    "count_zero": "全队一张都没有",
+    "count_some": "全队只有 {count} 张"
+  }
+}
