@@ -267,5 +267,22 @@
     "overview_rating": "，平均评分 {avg:g}",
     "overview_basics": "基础牌有 {basics} 张。",
     "next_rating": "之后优先考虑评分高于当前平均 {avg:g} 的牌。"
+  },
+  "deck_tiers": {
+    "_说明": "v5.9.8 单人卡组评估的四档：低于 strength_min 为还没成型；strength_min 起、低于 formed_min 为有一定战力；formed_min 起、低于 excellent_min 为基本成型；excellent_min 及以上为优秀。依据是进阶 10 单人胜场的平均评分。",
+    "strength_min": 2.6,
+    "formed_min": 2.85,
+    "excellent_min": 3.1,
+    "line": "卡组评分 {avg} / 5，{text}",
+    "excellent": "卡组质量优秀，这样的分数很少见。",
+    "formed": "卡组基本成型，可以开始追求上限更高的牌。",
+    "strength": "卡组已经有一定的战力。",
+    "unformed": "卡组还没有成型，需要继续补强。",
+    "styles": {
+      "excellent": "good",
+      "formed": "good",
+      "strength": "text",
+      "unformed": "bad"
+    }
   }
 }

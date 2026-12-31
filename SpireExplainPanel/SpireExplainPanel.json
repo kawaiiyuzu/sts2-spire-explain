@@ -3,7 +3,7 @@
   "name": "SpireExplain — 思路讲解与联机评估",
   "author": "SpireExplain",
   "description": "独立游戏内模组：单人思路讲解与卡组评估；联机时卡组评估分总览和每位玩家，思路讲解也能显示模型数据的推荐（本地预设，可点按钮调用 API）。不修改官方 SpireAdvisor。",
-  "version": "5.9.7",
+  "version": "5.9.8",
   "has_pck": false,
   "has_dll": true,
   "dependencies": [],

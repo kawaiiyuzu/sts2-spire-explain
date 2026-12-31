@@ -378,3 +378,23 @@ def _plain_notes(d: DeckAssessment, rules: dict, thick_min: int, basics_ratio: f
                     out[i] = note.rstrip("。") + "。" + extra
                 break
     return out
+
+
+def score_tier(avg: float | None) -> dict[str, str] | None:
+    """v5.9.8：单人卡组评分四档。门槛和文字都在 explain_rules.json 的 deck_tiers 里。"""
+    if avg is None:
+        return None
+    cfg = load_explain_rules().get("deck_tiers") or {}
+    a = float(avg)
+    if a >= float(cfg.get("excellent_min", 3.1)):
+        key = "excellent"
+    elif a >= float(cfg.get("formed_min", 2.85)):
+        key = "formed"
+    elif a >= float(cfg.get("strength_min", 2.6)):
+        key = "strength"
+    else:
+        key = "unformed"
+    styles = cfg.get("styles") or {}
+    text = str(cfg.get(key) or "")
+    line = str(cfg.get("line") or "卡组评分 {avg} / 5，{text}").format(avg=f"{a:.2f}", text=text)
+    return {"key": key, "style": str(styles.get(key) or "text"), "text": line}

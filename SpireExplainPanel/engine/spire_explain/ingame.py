@@ -107,6 +107,17 @@ def model_data_wording(text: Any) -> str:
     return t
 
 
+def _deck_score(deck: Any) -> dict[str, str] | None:
+    """v5.9.8：单人卡组评估顶部的评分档位（两位小数，带颜色）。"""
+    if deck is None or getattr(deck, "total", 0) <= 0:
+        return None
+    from .deck_assess import score_tier
+    tier = score_tier(getattr(deck, "avg_removal_rating", None))
+    if tier is None:
+        return None
+    return {"key": tier["key"], "style": tier["style"], "text": tier["text"]}
+
+
 def _score_lines(exp: Any) -> list[str]:
     """每张可选卡牌的评分，以及拿了之后卡组平均评分是升还是降。本地预设特色，API 不改写。"""
     from . import reasons
@@ -338,6 +349,7 @@ def build_panel(exp: Any) -> dict[str, Any]:
         "why": result,
         "deck_title": t["deck_title"].format(total=deck.total) if deck is not None else "",
         "deck": sections,
+        "deck_score": _deck_score(deck),
         "disclaimer": disclaimer,
         "persona": persona_name,
         "tab_explain": t.get("tab_explain") or "思路讲解",
