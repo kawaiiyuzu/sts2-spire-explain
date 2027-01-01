@@ -90,6 +90,17 @@ class Engine:
             if req.get("coop_local"):
                 # v5.9.6：联机思路讲解固定只用本地预设，不调用 API；只有联机「让 API 分析」按钮会走 coop_api_once。
                 panel["coop_local"] = True
+                # 联机思路讲解不调用 API，但也要像单人一样补上黄条里的位置（地图从左往右第几个）。
+                # 只补文字位置，不改推荐的是哪一项。
+                try:
+                    from spire_explain.ai_api import attach_meta
+                    keep_row = panel.get("recommended_row")
+                    meta_panel = attach_meta(panel, exp, frame)
+                    if meta_panel.get("recommended_row", keep_row) == keep_row:
+                        panel = meta_panel
+                        panel["coop_local"] = True
+                except Exception:
+                    pass
             else:
               try:
                   from spire_explain.ai_api import enhance_panel

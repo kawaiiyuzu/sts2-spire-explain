@@ -271,7 +271,17 @@
     "pick_ref_rating": "评分 {rating}",
     "pick_ref_good": "{roles}",
     "pick_ref_skip": "{skip}",
-    "pick_ref_coop": "{coop}"
+    "pick_ref_coop": "{coop}",
+    "map_line_pos": "从左往右第{n}个：{room}",
+    "map_pos_one": "（从左往右第{n}个）",
+    "map_pos_many": "（从左往右{list}）",
+    "map_pos_item": "第{n}个",
+    "bundle_line_cards": "卡包 {n}：{cards}",
+    "bundle_line_plain": "卡包 {n}",
+    "reward_special_card": "卡牌：{name}",
+    "reward_card_removal": "移除一张牌",
+    "reward_card_upgrade": "升级一张牌",
+    "reward_other": "其他奖励"
   },
   "status_comment": {
     "vulnerable_none": [
