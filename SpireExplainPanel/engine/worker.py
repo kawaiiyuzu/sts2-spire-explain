@@ -60,6 +60,20 @@ class Engine:
         f = self.fields
         rid = req.get(f["id"])
         try:
+            if req.get("run_list"):
+                # v6.0.0：赛后复盘的对局列表（只读本地 history 目录）
+                from spire_explain.run_review import list_runs
+                rl = req.get("run_list") or {}
+                return {"id": rid, "ok": True, "runs": list_runs(str(rl.get("dir") or ""), int(rl.get("limit") or 10), rl.get("result"), rl.get("mode"), rl.get("character"))}
+            if req.get("run_review"):
+                # v6.0.0：赛后复盘。默认只用本地预设；只有玩家点「让 API 分析」时才带 api=true。
+                from spire_explain.run_review import review_file
+                rv = req.get("run_review") or {}
+                review = review_file(str(rv.get("path") or ""), rv.get("me"), rv.get("names") or {})
+                if rv.get("api"):
+                    from spire_explain.ai_api import analyze_review
+                    review.update(analyze_review(review))
+                return {"id": rid, "ok": True, "review": review}
             if req.get("coop_api_once"):
                 from spire_explain.ai_api import analyze_coop
                 snap = req.get("coop_snapshot") or {}

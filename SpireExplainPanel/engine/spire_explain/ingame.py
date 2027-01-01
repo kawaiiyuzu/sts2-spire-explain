@@ -364,4 +364,12 @@ def build_panel(exp: Any) -> dict[str, Any]:
         "preset_scores": scores,
         "preset_title": "预设讲解（含卡牌评分）",
     }
+    # v6.0 补充：单人选牌奖励附上通用选牌参考。只补充说明，不改变推荐。
+    try:
+        from .pick_guide import build_pick_ref
+        ref = build_pick_ref(exp)
+        if ref:
+            panel["pick_ref"] = ref
+    except Exception:
+        pass
     return _reword_panel(panel)

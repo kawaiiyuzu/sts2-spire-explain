@@ -7,7 +7,7 @@
   },
   "score": {
     "scale_max": 5,
-    "_说明_tiers": "v5.9.8 联机按单人线约 95% 定档（联机常抓小卡组靠队友兜底）。四档：低于 strength_min 为没有成型；strength_min 起、低于 formed_min 为有一定战力；formed_min 起、低于 excellent_min 为基本成型；excellent_min 及以上为优秀。",
+    "_说明_tiers": "v6.0 联机档位约按单人线的 95%。文案不暗示评分高就一定能赢。",
     "strength_min": 2.45,
     "formed_min": 2.7,
     "excellent_min": 2.95

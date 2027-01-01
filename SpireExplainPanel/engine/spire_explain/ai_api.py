@@ -2285,3 +2285,58 @@ def _polish_panel(panel: dict[str, Any], exp: Any, frame: Any = None) -> dict[st
                     cleaned.append(line2)
             out["why"] = cleaned
     return _shorten_forced_single_step(out, exp, frame)
+
+
+def analyze_review(review: dict[str, Any]) -> dict[str, Any]:
+    """v6.0.0 赛后复盘：只在玩家点击「让 API 分析」后调用。只发这局的摘要数据，不发密钥以外的任何本地文件。"""
+    cfg = load_config()
+    text = cfg.get("text") or {}
+    out: dict[str, Any] = {"api_lines": [], "token_line": ""}
+    try:
+        from .run_review import res as _rr
+        rtext = _rr().t
+    except Exception:
+        rtext = {}
+    if str(cfg.get("mode") or "local").strip().lower() != "api":
+        out["api_lines"] = [str(rtext.get("api_local_mode") or text.get("coop_api_local_mode") or "当前是本地模式，没有调用接口。")]
+        return out
+    try:
+        if cfg.get("_broken"):
+            raise ApiError("config")
+        provider = resolve(cfg)
+        key = find_api_key(cfg, provider)
+        if not key and not provider.get("key_optional"):
+            raise ApiError("no_key")
+        facts = {
+            "局面": "赛后复盘",
+            "结果": review.get("title"),
+            "数据": review.get("facts") or {},
+            "要求": [
+                "用简洁中文指出这局最关键的 2～4 个转折点（输在哪或赢在哪）",
+                "给出下局可以直接照做的建议",
+                "不要建议删除永恒牌，不要输出无法删除",
+                "不要逐条复述数据",
+            ],
+        }
+        system, user = build_prompts(cfg, facts, None)
+        system = system + "\n这是赛后复盘。请只输出 analysis 字符串数组，每条不超过60字。"
+        parsed, usage = _call_prepared(cfg, provider, key, system, user)
+        try:
+            note_api_usage(None, usage)
+        except Exception:
+            pass
+        lines = parsed.get("analysis") or parsed.get("why") or []
+        if isinstance(lines, str):
+            lines = [lines]
+        cleaned = [x for x in (_clean(l, 90) for l in lines if l) if x and "无法删除" not in x]
+        if not cleaned:
+            raise ApiError("bad_response")
+        out["api_lines"] = cleaned
+        try:
+            out["token_line"] = token_line()
+        except Exception:
+            pass
+        return out
+    except Exception:
+        out["api_lines"] = [str(rtext.get("api_failed") or "这次没有完成接口分析。")]
+        return out

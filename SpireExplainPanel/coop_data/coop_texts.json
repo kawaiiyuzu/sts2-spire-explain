@@ -18,7 +18,7 @@
     "page_self": "自己",
     "page_mate": "队友{n}",
     "summary_title": "卡组评分",
-    "summary_line": "{who}（{character}）：{score} / {max}（{total} 张），{quality}",
+    "summary_line": "{who}（{character}）：评分：{score}（{total} 张），{quality}",
     "switch_hint": "上方可切换总览和每位玩家的卡组评估。",
     "api_button": "让 API 分析",
     "api_waiting": "正在用接口分析联机局面…",
@@ -34,12 +34,12 @@
   "team": {
     "header": "{n} 号位队友：{character}",
     "header_self": "你：{character}",
-    "score": "卡组评分 {score} / {max}（共 {total} 张，已升级 {upgraded} 张）",
-    "score_none": "卡组评分：暂时没有可评分的牌",
-    "score_excellent": "卡组质量优秀，这样的分数很少见。",
-    "score_formed": "卡组基本成型，可以开始追求上限更高的牌。",
-    "score_strength": "卡组已经有一定的战力。",
-    "score_unformed": "卡组还没有成型，需要继续补强。",
+    "score": "评分：{score}（共 {total} 张，已升级 {upgraded} 张）。",
+    "score_none": "暂时没有可评分的牌",
+    "score_excellent": "这套牌的评分很高，整体质量不错。",
+    "score_formed": "这套牌已经基本成型，可以开始留意上限更高的牌。",
+    "score_strength": "这套牌已经有一定战力。",
+    "score_unformed": "这套牌还比较散，建议继续补强。",
     "strong_roles": "强的地方：{items}。",
     "strong_cards": "评分较高的牌：{cards}。",
     "strong_none": "目前还没有特别突出的方面。",
@@ -65,26 +65,26 @@
     "header_named": "{label}：{character}",
     "header_self_named": "{label}（你）：{character}",
     "overview": "卡组总览：共 {total} 张，攻击 {atk} · 技能 {skl} · 能力 {pow}，已升级 {upgraded} 张。",
-    "score_short": "卡组评分 {score} / {max}，",
+    "score_short": "评分：{score}，",
     "quality_excellent": [
-      "卡组质量优秀，这样的分数很少见。",
-      "非常出色的一套卡组，强度已经拉满。",
-      "优秀的卡组，照现在的方向继续打磨就好。"
+      "这套牌的评分很高，整体质量不错。",
+      "评分已经很高了，照现在的方向微调就好。",
+      "这套牌质量不错，可以更从容地选上限牌。"
     ],
     "quality_formed": [
-      "卡组基本成型，可以开始追求上限更高的牌。",
-      "基本成型了，接下来可以多留意能抬高上限的牌。",
-      "基本成型，之后选牌可以偏向更能提升上限的牌。"
+      "这套牌已经基本成型，可以开始留意上限更高的牌。",
+      "基本成型了，后面可以多看看抬上限的选择。",
+      "成型得差不多了，选牌可以更挑一点。"
     ],
     "quality_strength": [
-      "卡组已经有一定的战力。",
-      "已经能打出一些强度，再补强一些就能基本成型。",
-      "有一定战力了，继续补强会更稳。"
+      "这套牌已经有一定战力。",
+      "已经能打出一些强度，再补几张会更稳。",
+      "有一定战力了，继续补强会舒服很多。"
     ],
     "quality_unformed": [
-      "卡组还没有成型，需要继续补强。",
-      "还没有成型，接下来选牌要多补强。",
-      "整体偏弱，还没有成型，选牌时优先补强。"
+      "这套牌还比较散，建议继续补强。",
+      "整体还偏弱，选牌时优先补缺口。",
+      "还没成型，先把输出、防御和过牌补齐。"
     ],
     "strong_title": "强在哪",
     "weak_title": "弱在哪",
@@ -264,7 +264,14 @@
     "card_select_pick_transform": "更建议变化「{name}」（优先处理评分偏低的牌）。",
     "card_select_pick_enchant": "更建议附魔「{name}」（优先强化高价值牌）。",
     "card_select_pick": "更建议选择「{name}」。",
-    "card_select_skip": "如果可以跳过且没有合适的牌，可以考虑跳过。"
+    "card_select_skip": "如果可以跳过且没有合适的牌，可以考虑跳过。",
+    "pick_ref_title": "选牌参考（基于单人进阶 10 统计，只作参考，不改变上面的建议）",
+    "pick_ref_line": "{name}：{parts}",
+    "pick_ref_sep": "；",
+    "pick_ref_rating": "评分 {rating}",
+    "pick_ref_good": "{roles}",
+    "pick_ref_skip": "{skip}",
+    "pick_ref_coop": "{coop}"
   },
   "status_comment": {
     "vulnerable_none": [
